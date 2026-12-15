@@ -1,0 +1,22 @@
+{
+  "world": [
+    "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "https://www.aljazeera.com/xml/rss/all.xml",
+    "https://www.theguardian.com/world/rss",
+    "https://feeds.npr.org/1004/rss.xml",
+    "https://rss.dw.com/rdf/rss-en-world"
+  ],
+  "turkey": [
+    "https://www.hurriyetdailynews.com/rss/turkey",
+    "https://www.dailysabah.com/rss/turkey",
+    "https://www.duvarenglish.com/rss",
+    "https://www.turkishminute.com/feed/",
+    "https://www.aa.com.tr/en/rss/default?cat=turkiye"
+  ],
+  "interesting": [
+    "https://rss.upi.com/news/odd_news.rss",
+    "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+    "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "https://www.theguardian.com/science/rss"
+  ]
+}
