@@ -2,7 +2,7 @@
 // daily 03:00 GMT refresh shows up as soon as the user is online.
 const CACHE = "gundem-v1";
 const SHELL = [
-  "./", "index.html", "css/styles.css", "js/config.js", "js/i18n.js",
+  "./", "index.html", "css/styles.css", "js/compat.js", "js/config.js", "js/i18n.js",
   "js/comments.js", "js/gifs.js", "js/app.js", "manifest.webmanifest", "icons/icon.svg",
 ];
 
