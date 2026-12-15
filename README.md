@@ -1,6 +1,6 @@
 # Gündem: daily news, argued 🗞️💬
 
-A mobile-first web app (installable as a PWA, ready to wrap for iOS and Android) that:
+A plain HTML/CSS/JS **website** (works in any browser, desktop or phone; no build step) that:
 
 - collects **global politics**, **Turkey** and **weird & interesting** news from several RSS sources,
 - uses Claude to group headlines into events and **summarise each one in 2–4 sentences** (English + Turkish),
@@ -60,9 +60,9 @@ Create an app at https://developers.giphy.com, copy its API key into `GIPHY_API_
 
 > Keys in `config.js` are public by design (they run in the browser). Only use the Supabase **anon** key and a GIPHY key there, never the Anthropic key.
 
-## 5. Make it an iOS / Android app
+## 5. Later: make it an iOS / Android app
 
-It already works as an installable app: open the site on a phone → Share → *Add to Home Screen* (iOS) or *Install app* (Android).
+For now this is a website. On phones it can already be added to the home screen: open the site on a phone → Share → *Add to Home Screen* (iOS) or *Install app* (Android).
 
 For App Store / Play Store builds, wrap `web/` with [Capacitor](https://capacitorjs.com):
 
