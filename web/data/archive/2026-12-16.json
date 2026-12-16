@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T14:07:00.867867+00:00",
+ "next_refresh": "2026-12-17T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "title_tr": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "summary_en": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+   "summary_tr": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-16-b6a86a0a38",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "G20 exposes rifts between Trump and allies on Russia",
+   "title_tr": "G20 exposes rifts between Trump and allies on Russia",
+   "summary_en": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+   "summary_tr": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-16-0332649256",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+     "title": "G20 exposes rifts between Trump and allies on Russia"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "title_tr": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "summary_en": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+   "summary_tr": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-16-22ecd3d700",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+     "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "US immigration agent charged with murder over Alex Pretti shooting",
+   "title_tr": "US immigration agent charged with murder over Alex Pretti shooting",
+   "summary_en": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+   "summary_tr": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-16-975fb2d4b7",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+     "title": "US immigration agent charged with murder over Alex Pretti shooting"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+   "title_tr": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+   "summary_en": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+   "summary_tr": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-16-8f46366dc0",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+     "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+   "title_tr": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+   "summary_en": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+   "summary_tr": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-16-3b16769961",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+     "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+   "title_tr": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+   "summary_en": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+   "summary_tr": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-16-ef9a8209aa",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+     "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Bomb threats against two Russian flights to Antalya prove false",
+   "title_tr": "Bomb threats against two Russian flights to Antalya prove false",
+   "summary_en": "Authorities evacuated 299 people from two Russian passenger planes at separate airports in the southern province of Antalya on Dec. 16 following bomb threats that proved false.",
+   "summary_tr": "Authorities evacuated 299 people from two Russian passenger planes at separate airports in the southern province of Antalya on Dec. 16 following bomb threats that proved false.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-16-bdbe6709d9",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/bomb-threats-against-two-russian-flights-to-antalya-prove-false-230655",
+     "title": "Bomb threats against two Russian flights to Antalya prove false"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Magnitude 4.7 earthquake strikes eastern Türkiye",
+   "title_tr": "Magnitude 4.7 earthquake strikes eastern Türkiye",
+   "summary_en": "A magnitude 4.7 earthquake struck the eastern province of Malatya on Dec. 16, with no immediate reports of injuries or damage.",
+   "summary_tr": "A magnitude 4.7 earthquake struck the eastern province of Malatya on Dec. 16, with no immediate reports of injuries or damage.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-16-bb0458426a",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/magnitude-4-7-earthquake-strikes-eastern-turkiye-230652",
+     "title": "Magnitude 4.7 earthquake strikes eastern Türkiye"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Erdoğan calls for peace in Middle East to boost energy security",
+   "title_tr": "Erdoğan calls for peace in Middle East to boost energy security",
+   "summary_en": "President Recep Tayyip Erdoğan has reiterated his call for peace and stability in the Middle East to pave the way for social and economic development during the G20 summit in Florida.",
+   "summary_tr": "President Recep Tayyip Erdoğan has reiterated his call for peace and stability in the Middle East to pave the way for social and economic development during the G20 summit in Florida.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-16-1f151da0ed",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/erdogan-calls-for-peace-in-middle-east-to-boost-energy-security-230651",
+     "title": "Erdoğan calls for peace in Middle East to boost energy security"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "New reports challenge account of Dink assassination",
+   "title_tr": "New reports challenge account of Dink assassination",
+   "summary_en": "Two new independent forensic reports submitted to Istanbul prosecutors have challenged the established account of the 2007 assassination of Armenian-Turkish journalist Hrant Dink, raising questions about whether convicted gunman Ogün Samast acted alone or fired the shots that killed him.",
+   "summary_tr": "Two new independent forensic reports submitted to Istanbul prosecutors have challenged the established account of the 2007 assassination of Armenian-Turkish journalist Hrant Dink, raising questions about whether convicted gunman Ogün Samast acted alone or fired the shots that killed him.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-16-8555fcac19",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/new-reports-challenge-account-of-dink-assassination-230650",
+     "title": "New reports challenge account of Dink assassination"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "No obstacles left for Zangezur corridor: Minister",
+   "title_tr": "No obstacles left for Zangezur corridor: Minister",
+   "summary_en": "Türkiye’s transportation minister said on Dec. 16 that no obstacles remained to starting construction of a strategic transit corridor through the South Caucasus, after six countries signed a joint declaration supporting the project on the sidelines of the G20 summit in Miami.",
+   "summary_tr": "Türkiye’s transportation minister said on Dec. 16 that no obstacles remained to starting construction of a strategic transit corridor through the South Caucasus, after six countries signed a joint declaration supporting the project on the sidelines of the G20 summit in Miami.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-16-42e9dec30a",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/no-obstacles-left-for-zangezur-corridor-minister-230649",
+     "title": "No obstacles left for Zangezur corridor: Minister"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Israel PM vows crackdown on ‘racist’ anti-Arab protests",
+   "title_tr": "Israel PM vows crackdown on ‘racist’ anti-Arab protests",
+   "summary_en": "Israeli Prime Minister Gadi Eisenkot vowed on Dec. 16 to crack down on “racist” violence against Arab citizens during right-wing protests against his new government.",
+   "summary_tr": "Israeli Prime Minister Gadi Eisenkot vowed on Dec. 16 to crack down on “racist” violence against Arab citizens during right-wing protests against his new government.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-16-f993081ddc",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/israel-pm-vows-crackdown-on-racist-anti-arab-protests-230647",
+     "title": "Israel PM vows crackdown on ‘racist’ anti-Arab protests"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Turkish Cypriot leader-in-waiting outlines financial deal with Türkiye",
+   "title_tr": "Turkish Cypriot leader-in-waiting outlines financial deal with Türkiye",
+   "summary_en": "Turkish Cypriot opposition leader Sıla Usar İncirli on Dec. 15 said that she has reached an understanding with Turkish officials to replace annual economic cooperation agreements with a three-year financial protocol covering 2028-2030, following talks in Ankara.",
+   "summary_tr": "Turkish Cypriot opposition leader Sıla Usar İncirli on Dec. 15 said that she has reached an understanding with Turkish officials to replace annual economic cooperation agreements with a three-year financial protocol covering 2028-2030, following talks in Ankara.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-16-478515249e",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkish-cypriot-leader-in-waiting-outlines-financial-deal-with-turkiye-230645",
+     "title": "Turkish Cypriot leader-in-waiting outlines financial deal with Türkiye"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Manatee showing signs of cold stress rescued in Georgia",
+   "title_tr": "Watch: Manatee showing signs of cold stress rescued in Georgia",
+   "summary_en": "Wildlife officials came to the rescue of an 875-pound manatee that declined to go south for the winter and wound up showing signs of cold stress.",
+   "summary_tr": "Wildlife officials came to the rescue of an 875-pound manatee that declined to go south for the winter and wound up showing signs of cold stress.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-16-a11a9c902f",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/16/manatee-rescue-savannah-georgia/8741797429389/",
+     "title": "Watch: Manatee showing signs of cold stress rescued in Georgia"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Firefighters rescue woman and her dog from frozen pond",
+   "title_tr": "Watch: Firefighters rescue woman and her dog from frozen pond",
+   "summary_en": "Firefighters in Colorado ended up conducting a double rescue when a dog fell through the ice on a frozen pond, and its owner followed.",
+   "summary_tr": "Firefighters in Colorado ended up conducting a double rescue when a dog fell through the ice on a frozen pond, and its owner followed.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-16-24b4bf2969",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/16/aurora-colorado-frozen-pond-woman-dog/8231797428385/",
+     "title": "Watch: Firefighters rescue woman and her dog from frozen pond"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Red fox makes rare visit to New York's Upper West Side",
+   "title_tr": "Watch: Red fox makes rare visit to New York's Upper West Side",
+   "summary_en": "Multiple New Yorkers have reported rare encounters with a red fox in Manhattan, including two sightings that were caught on camera.",
+   "summary_tr": "Multiple New Yorkers have reported rare encounters with a red fox in Manhattan, including two sightings that were caught on camera.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-16-c8dff399c9",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/15/red-fox-manhattan-upper-west-side-rare/1771797351290/",
+     "title": "Watch: Red fox makes rare visit to New York's Upper West Side"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Michigan man with 'time to kill' wins $500,000 lottery prize",
+   "title_tr": "Michigan man with 'time to kill' wins $500,000 lottery prize",
+   "summary_en": "A Michigan man who \"had some time to kill\" before picking up his son ended up winning a $500,000 lottery prize in his spare time.",
+   "summary_tr": "A Michigan man who \"had some time to kill\" before picking up his son ended up winning a $500,000 lottery prize in his spare time.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-16-37adde1131",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/15/lotto-Michigan-lottery-time-to-kill/5931797350621/",
+     "title": "Michigan man with 'time to kill' wins $500,000 lottery prize"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Look: Chinese water deer fished out of reservoir hole in England",
+   "title_tr": "Look: Chinese water deer fished out of reservoir hole in England",
+   "summary_en": "Animal rescuers and firefighters in Britain teamed up to rescue a Chinese water deer trapped in a reservoir hole on a farm.",
+   "summary_tr": "Animal rescuers and firefighters in Britain teamed up to rescue a Chinese water deer trapped in a reservoir hole on a farm.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-16-4f602c9e7e",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/15/rspca-chinese-water-deer-reservoir-hole/2361797346222/",
+     "title": "Look: Chinese water deer fished out of reservoir hole in England"
+    }
+   ]
+  }
+ ]
+}
