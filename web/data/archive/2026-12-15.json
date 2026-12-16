@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T03:00:00+00:00",
+ "next_refresh": "2026-12-16T03:00:00+00:00",
+ "ai_summaries": true,
+ "sample": true,
+ "chaos": {
+  "score": 4,
+  "quip_en": "Sample day: the only crisis is that the real news hasn't loaded yet.",
+  "quip_tr": "Örnek gün: tek kriz, gerçek haberlerin henüz yüklenmemiş olması."
+ },
+ "stories": [
+  {
+   "id": "sample-world-1",
+   "section": "world",
+   "title_en": "Sample: How a world story will look here",
+   "title_tr": "Örnek: Bir dünya haberi burada nasıl görünecek",
+   "summary_en": "Every day at 03:00 GMT the app reads several international outlets and groups their headlines into events. Each event gets a short, neutral summary of what happened, who is involved and why it matters. Links to the original articles sit under each story.",
+   "summary_tr": "Uygulama her gün 03:00 GMT'de birçok uluslararası kaynağı okuyup manşetleri olaylara göre gruplar. Her olay için ne olduğunu, kimin dahil olduğunu ve neden önemli olduğunu anlatan kısa ve tarafsız bir özet yazılır. Orijinal haberlerin bağlantıları her haberin altında yer alır.",
+   "hot_take_en": "Diplomats when the summit buffet runs out: suddenly very motivated to reach an agreement.",
+   "hot_take_tr": "Zirvede büfe bitince diplomatlar: birden anlaşmaya çok istekli.",
+   "spice": 3,
+   "gif_query": "diplomacy handshake",
+   "emoji": "🌍",
+   "tags": ["sample", "diplomacy"],
+   "sources": [{"name": "Example source", "url": "https://github.com/fequee/news", "title": "Project repository"}]
+  },
+  {
+   "id": "sample-turkey-1",
+   "section": "turkey",
+   "title_en": "Sample: Turkey's news, from several sides",
+   "title_tr": "Örnek: Türkiye gündemi, farklı açılardan",
+   "summary_en": "Turkey stories are built from outlets with different editorial lines, so the summary can note where they disagree. Read the summary, check the sources, then head to the comments.",
+   "summary_tr": "Türkiye haberleri farklı yayın çizgilerine sahip kaynaklardan derlenir, böylece özet nerede ayrıştıklarını belirtebilir. Özeti oku, kaynaklara bak, sonra yorumlara geç.",
+   "hot_take_en": "Everyone's an economist until the simit price changes.",
+   "hot_take_tr": "Simidin fiyatı değişene kadar herkes ekonomist.",
+   "spice": 5,
+   "gif_query": "shocked cat",
+   "emoji": "🇹🇷",
+   "tags": ["sample", "economy"],
+   "sources": [{"name": "Example source", "url": "https://github.com/fequee/news", "title": "Project repository"}]
+  },
+  {
+   "id": "sample-weird-1",
+   "section": "interesting",
+   "title_en": "Sample: The weird and wonderful corner",
+   "title_tr": "Örnek: Tuhaf ve harika köşe",
+   "summary_en": "Odd news, science and tech stories land here: the things you'll want to send to the group chat.",
+   "summary_tr": "Tuhaf haberler, bilim ve teknoloji burada: grup sohbetine atmak isteyeceğin şeyler.",
+   "hot_take_en": "Scientists discover something new; the internet immediately turns it into a meme.",
+   "hot_take_tr": "Bilim insanları yeni bir şey keşfeder; internet hemen meme'e çevirir.",
+   "spice": 1,
+   "gif_query": "mind blown",
+   "emoji": "🤯",
+   "tags": ["sample", "science"],
+   "sources": [{"name": "Example source", "url": "https://github.com/fequee/news", "title": "Project repository"}]
+  }
+ ]
+}

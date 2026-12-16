@@ -1,0 +1,2 @@
+anthropic>=2.21.0
+feedparser>=6.0.11

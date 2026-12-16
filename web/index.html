@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14121f">
+  <meta name="description" content="The day's world and Turkey news in a few sentences, plus a comment section to argue about it.">
+  <title>Gündem: daily news, argued</title>
+  <meta name="claude:search" content="A daily news website with short summaries of world, Turkey and odd news in English and Turkish. Readers open a story and argue in a forum-style comment thread with votes, flairs, stickers and GIFs. Dark, playful card layout with a chaos meter and a countdown to the next edition.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🗞️</span>
+      <div>
+        <h1>Gündem</h1>
+        <p class="tagline" data-i18n="tagline">The news, briefly. The arguments, endlessly.</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <select id="day-select" aria-label="Choose a day"></select>
+      <button id="lang-toggle" class="pill" aria-label="Switch language">TR</button>
+    </div>
+  </header>
+
+  <section class="dashboard">
+    <div class="chaos card">
+      <div class="chaos-head">
+        <span data-i18n="chaos">Chaos meter</span>
+        <strong id="chaos-score">–/10</strong>
+      </div>
+      <div class="meter"><div id="chaos-bar"></div></div>
+      <p id="chaos-quip" class="quip"></p>
+    </div>
+    <div class="refresh card">
+      <span data-i18n="nextRefresh">Next refresh (03:00 GMT)</span>
+      <strong id="countdown">--:--:--</strong>
+      <small id="updated-at"></small>
+    </div>
+  </section>
+
+  <div id="notice" class="notice" hidden></div>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-section="all" data-i18n="all">All</button>
+    <button class="tab" data-section="world" data-i18n="world">🌍 World</button>
+    <button class="tab" data-section="turkey" data-i18n="turkey">🇹🇷 Türkiye</button>
+    <button class="tab" data-section="interesting" data-i18n="interesting">🤯 Weird &amp; Wow</button>
+  </nav>
+
+  <main id="feed" class="feed" aria-live="polite">
+    <p class="loading">Loading today's chaos…</p>
+  </main>
+
+  <!-- Discussion sheet -->
+  <div id="thread" class="sheet" hidden>
+    <div class="sheet-inner">
+      <header class="sheet-head">
+        <button id="thread-close" class="icon-btn" aria-label="Back">←</button>
+        <h2 id="thread-title"></h2>
+      </header>
+      <div class="sheet-body">
+        <article id="thread-story" class="thread-story"></article>
+        <div class="thread-toolbar">
+          <strong id="thread-count"></strong>
+          <div class="sort">
+            <button class="pill active" data-sort="hot">🔥 <span data-i18n="hot">Hot</span></button>
+            <button class="pill" data-sort="new">🆕 <span data-i18n="new">New</span></button>
+          </div>
+        </div>
+        <ul id="comments" class="comments"></ul>
+      </div>
+
+      <form id="composer" class="composer" autocomplete="off">
+        <div id="replying" class="replying" hidden>
+          <span></span><button type="button" id="cancel-reply" class="link">✕</button>
+        </div>
+        <div id="gif-preview" class="gif-preview" hidden>
+          <img alt="Selected GIF"><button type="button" id="gif-remove" class="icon-btn" aria-label="Remove GIF">✕</button>
+        </div>
+        <div class="composer-row">
+          <button type="button" id="avatar-btn" class="avatar-btn" title="Change avatar">🙂</button>
+          <input id="nickname" maxlength="32" aria-label="Nickname">
+          <select id="flair" aria-label="Flair">
+            <option value="" data-i18n="noFlair">No flair</option>
+          </select>
+        </div>
+        <div class="composer-row">
+          <textarea id="comment-body" rows="2" maxlength="1000" data-i18n-placeholder="placeholder"
+                    placeholder="Drop your hot take…"></textarea>
+        </div>
+        <div class="composer-row actions">
+          <div class="stickers" id="stickers"></div>
+          <button type="button" id="gif-btn" class="pill gif">GIF</button>
+          <button type="submit" class="pill primary" data-i18n="post">Post</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- GIF picker -->
+  <div id="gif-picker" class="sheet gif-sheet" hidden>
+    <div class="sheet-inner">
+      <header class="sheet-head">
+        <button id="gif-close" class="icon-btn" aria-label="Close">✕</button>
+        <input id="gif-search" type="search" data-i18n-placeholder="searchGifs" placeholder="Search GIFs">
+      </header>
+      <div id="gif-results" class="gif-grid"></div>
+      <p class="giphy-credit">Powered by GIPHY</p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="js/compat.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/comments.js"></script>
+  <script src="js/gifs.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
