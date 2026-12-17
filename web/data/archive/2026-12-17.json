@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T09:28:54.692529+00:00",
+ "next_refresh": "2026-12-18T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "Trump vetoes Epstein files bill minutes before deadline",
+   "title_tr": "Trump vetoes Epstein files bill minutes before deadline",
+   "summary_en": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+   "summary_tr": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-17-44ee2215e1",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump vetoes Epstein files bill minutes before deadline"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "title_tr": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "summary_en": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+   "summary_tr": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-17-cd7b2a2d3a",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "title_tr": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "summary_en": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "summary_tr": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-17-a040a7c355",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "title_tr": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "summary_en": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "summary_tr": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-17-3bea39d8af",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "title_tr": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "summary_en": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "summary_tr": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-17-718bf20ac7",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Nigeria hit by nationwide blackout after power grid collapse",
+   "title_tr": "Nigeria hit by nationwide blackout after power grid collapse",
+   "summary_en": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+   "summary_tr": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-17-8acf04966e",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+     "title": "Nigeria hit by nationwide blackout after power grid collapse"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Former Bachelor Australia star pleads guilty to strangling wife",
+   "title_tr": "Former Bachelor Australia star pleads guilty to strangling wife",
+   "summary_en": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+   "summary_tr": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-17-1feb893bed",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+     "title": "Former Bachelor Australia star pleads guilty to strangling wife"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Court frees TV actors in Kozinoğlu death inquiry",
+   "title_tr": "Court frees TV actors in Kozinoğlu death inquiry",
+   "summary_en": "Two actors from “Kurtlar Vadisi Pusu” (Valley of the Wolves: Ambush) were released under judicial supervision in the reopened investigation into former intelligence officer Kaşif Kozinoğlu’s 2011 death at Istanbul’s Silivri Prison.",
+   "summary_tr": "Two actors from “Kurtlar Vadisi Pusu” (Valley of the Wolves: Ambush) were released under judicial supervision in the reopened investigation into former intelligence officer Kaşif Kozinoğlu’s 2011 death at Istanbul’s Silivri Prison.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-17-952e4a14f8",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/court-frees-tv-actors-in-kozinoglu-death-inquiry-230672",
+     "title": "Court frees TV actors in Kozinoğlu death inquiry"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye condemns Israeli attack on UN observer force in southern Syria",
+   "title_tr": "Türkiye condemns Israeli attack on UN observer force in southern Syria",
+   "summary_en": "Türkiye's Foreign Ministry said on Dec. 16 that an attack targeting an observation post belonging to the United Nations Disengagement Observer Force (UNDOF) in southern Syria is another example of Israel's actions in disregard of international law.",
+   "summary_tr": "Türkiye's Foreign Ministry said on Dec. 16 that an attack targeting an observation post belonging to the United Nations Disengagement Observer Force (UNDOF) in southern Syria is another example of Israel's actions in disregard of international law.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-17-53648b14f4",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-condemns-israeli-attack-on-un-observer-force-in-southern-syria-230664",
+     "title": "Türkiye condemns Israeli attack on UN observer force in southern Syria"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Lawmakers OK budgets of two ministries",
+   "title_tr": "Lawmakers OK budgets of two ministries",
+   "summary_en": "The Turkish parliament on Dec. 15 approved the 2027 budgets of the Justice Ministry and the Youth and Sports Ministry, along with the budgets of several affiliated judicial institutions.",
+   "summary_tr": "The Turkish parliament on Dec. 15 approved the 2027 budgets of the Justice Ministry and the Youth and Sports Ministry, along with the budgets of several affiliated judicial institutions.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-17-dbaaffd334",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/lawmakers-ok-budgets-of-two-ministries-230661",
+     "title": "Lawmakers OK budgets of two ministries"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Kurtulmuş meets with families of fallen soldiers",
+   "title_tr": "Kurtulmuş meets with families of fallen soldiers",
+   "summary_en": "Parliament Speaker Numan Kurtulmuş met with representatives of civil society organizations representing families of soldiers killed in the fight against PKK and military veterans on Dec. 16 as part of what the government calls the “terror-free Türkiye” initiative.",
+   "summary_tr": "Parliament Speaker Numan Kurtulmuş met with representatives of civil society organizations representing families of soldiers killed in the fight against PKK and military veterans on Dec. 16 as part of what the government calls the “terror-free Türkiye” initiative.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-17-1a83a720b5",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/kurtulmus-meets-with-families-of-fallen-soldiers-230660",
+     "title": "Kurtulmuş meets with families of fallen soldiers"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Erdoğan confirms S-400 contacts with Indonesia",
+   "title_tr": "Erdoğan confirms S-400 contacts with Indonesia",
+   "summary_en": "President Recep Tayyip Erdoğan has confirmed contacts with Indonesia over Türkiye’s Russian-made S-400 air defense systems, whose acquisition led to Ankara’s removal from the U.S.-led F-35 fighter jet program in 2019.",
+   "summary_tr": "President Recep Tayyip Erdoğan has confirmed contacts with Indonesia over Türkiye’s Russian-made S-400 air defense systems, whose acquisition led to Ankara’s removal from the U.S.-led F-35 fighter jet program in 2019.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-17-c444f01355",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/erdogan-confirms-s-400-contacts-with-indonesia-230658",
+     "title": "Erdoğan confirms S-400 contacts with Indonesia"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye to scrap credit card surcharges in taxis",
+   "title_tr": "Türkiye to scrap credit card surcharges in taxis",
+   "summary_en": "Taxis across Türkiye will adopt a new digital payment and tax system under which passengers will no longer be charged extra fees for paying by credit card, according to an agreement between Istanbul’s taxi drivers’ association and payment services provider Ödeal.",
+   "summary_tr": "Taxis across Türkiye will adopt a new digital payment and tax system under which passengers will no longer be charged extra fees for paying by credit card, according to an agreement between Istanbul’s taxi drivers’ association and payment services provider Ödeal.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-17-0ce79d7337",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-to-scrap-credit-card-surcharges-in-taxis-230628",
+     "title": "Türkiye to scrap credit card surcharges in taxis"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Bomb threats against two Russian flights to Antalya prove false",
+   "title_tr": "Bomb threats against two Russian flights to Antalya prove false",
+   "summary_en": "Authorities evacuated 299 people from two Russian passenger planes at separate airports in the southern province of Antalya on Dec. 16 following bomb threats that proved false.",
+   "summary_tr": "Authorities evacuated 299 people from two Russian passenger planes at separate airports in the southern province of Antalya on Dec. 16 following bomb threats that proved false.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-17-32964bed8c",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/bomb-threats-against-two-russian-flights-to-antalya-prove-false-230655",
+     "title": "Bomb threats against two Russian flights to Antalya prove false"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Moose fight interrupted by Christmas light entanglement",
+   "title_tr": "Watch: Moose fight interrupted by Christmas light entanglement",
+   "summary_en": "A tussle between two bull moose in an Alaska family's yard came to a temporary halt when one of the animals got tangled in Christmas lights.",
+   "summary_tr": "A tussle between two bull moose in an Alaska family's yard came to a temporary halt when one of the animals got tangled in Christmas lights.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-17-1845367bab",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/16/alaska-moose-fight-christmas-lights/2951797442465/",
+     "title": "Watch: Moose fight interrupted by Christmas light entanglement"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Man's anniversary numbers earn him a $50,000 lottery prize",
+   "title_tr": "Man's anniversary numbers earn him a $50,000 lottery prize",
+   "summary_en": "A Maryland man used his wedding anniversary date as lottery numbers and ended up winning $50,000 -- his second big Pick 5 payout.",
+   "summary_tr": "A Maryland man used his wedding anniversary date as lottery numbers and ended up winning $50,000 -- his second big Pick 5 payout.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-17-0da16c9b5e",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/16/lotto-maryland-lottery-anniversary-numbers/4311797441979/",
+     "title": "Man's anniversary numbers earn him a $50,000 lottery prize"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Runaway ram on the lam visits New Jersey Turnpike",
+   "title_tr": "Watch: Runaway ram on the lam visits New Jersey Turnpike",
+   "summary_en": "A ram on the lam for weeks in New Jersey was caught on camera when he paid a visit to a New Jersey Turnpike off-ramp in Middlesex County.",
+   "summary_tr": "A ram on the lam for weeks in New Jersey was caught on camera when he paid a visit to a New Jersey Turnpike off-ramp in Middlesex County.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-17-151746bd4c",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/16/loose-ram-middlesex-county-new-jersey/1401797437556/",
+     "title": "Watch: Runaway ram on the lam visits New Jersey Turnpike"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Seattle woman boasts collection of 12,209 rubber ducks",
+   "title_tr": "Watch: Seattle woman boasts collection of 12,209 rubber ducks",
+   "summary_en": "The Seattle woman who has held the Guinness World Record for the largest collection of rubber ducks since 2003 has grown her collection to 12,209.",
+   "summary_tr": "The Seattle woman who has held the Guinness World Record for the largest collection of rubber ducks since 2003 has grown her collection to 12,209.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-17-795a48ac83",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/16/guinness-world-records-rubber-ducks/6281797436916/",
+     "title": "Watch: Seattle woman boasts collection of 12,209 rubber ducks"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Manatee showing signs of cold stress rescued in Georgia",
+   "title_tr": "Watch: Manatee showing signs of cold stress rescued in Georgia",
+   "summary_en": "Wildlife officials came to the rescue of an 875-pound manatee that declined to go south for the winter and wound up showing signs of cold stress.",
+   "summary_tr": "Wildlife officials came to the rescue of an 875-pound manatee that declined to go south for the winter and wound up showing signs of cold stress.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-17-31482f9e62",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/16/manatee-rescue-savannah-georgia/8741797429389/",
+     "title": "Watch: Manatee showing signs of cold stress rescued in Georgia"
+    }
+   ]
+  }
+ ]
+}
