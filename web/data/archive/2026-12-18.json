@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T09:19:56.172555+00:00",
+ "next_refresh": "2026-12-19T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "title_tr": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "summary_en": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "summary_tr": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-18-d4f8d20d89",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "title_tr": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "summary_en": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+   "summary_tr": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-18-fc2238a6a0",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+     "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "title_tr": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "summary_en": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+   "summary_tr": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-18-81104d1fe1",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Luigi Mangione faces up to life in prison at Friday sentencing",
+   "title_tr": "Luigi Mangione faces up to life in prison at Friday sentencing",
+   "summary_en": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+   "summary_tr": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-18-325d2e4b12",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+     "title": "Luigi Mangione faces up to life in prison at Friday sentencing"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "We've never seen this many cyber-attacks. This is why they're happening",
+   "title_tr": "We've never seen this many cyber-attacks. This is why they're happening",
+   "summary_en": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "summary_tr": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-18-4169ac5842",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "title": "We've never seen this many cyber-attacks. This is why they're happening"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "title_tr": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "summary_en": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+   "summary_tr": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-18-1e9f580b52",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+     "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "title_tr": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "summary_en": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "summary_tr": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-18-7061f7bd93",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+     "title": "Anthropic unveils hundreds of potential biological AI discoveries"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Istanbul to host international TV and film content market in 2027",
+   "title_tr": "Istanbul to host international TV and film content market in 2027",
+   "summary_en": "Istanbul will host a new international television and film industry event in May 2027, bringing together producers, distributors, broadcasters and digital streaming platforms to facilitate content sales and international partnerships.",
+   "summary_tr": "Istanbul will host a new international television and film industry event in May 2027, bringing together producers, distributors, broadcasters and digital streaming platforms to facilitate content sales and international partnerships.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-18-984fddea2c",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/istanbul-to-host-international-tv-and-film-content-market-in-2027-230693",
+     "title": "Istanbul to host international TV and film content market in 2027"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "At least 217 women killed in Türkiye this year despite reported drop: Ministry",
+   "title_tr": "At least 217 women killed in Türkiye this year despite reported drop: Ministry",
+   "summary_en": "Gender-based killings in Türkiye fell by 17 percent between Jan. 1 and Dec. 14 compared with the same period last year, though at least 217 women still lost their lives, according to the Interior Ministry.",
+   "summary_tr": "Gender-based killings in Türkiye fell by 17 percent between Jan. 1 and Dec. 14 compared with the same period last year, though at least 217 women still lost their lives, according to the Interior Ministry.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-18-3431829ab9",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/at-least-217-women-killed-in-turkiye-this-year-despite-reported-drop-ministry-230692",
+     "title": "At least 217 women killed in Türkiye this year despite reported drop: Ministry"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "‘Atatürk pharmacy’ reopens as museum in Ankara",
+   "title_tr": "‘Atatürk pharmacy’ reopens as museum in Ankara",
+   "summary_en": "The historic Istanbul Pharmacy has reopened as a museum in the capital Ankara’s Ulus district, showcasing records of the medicines it once prepared for modern Türkiye founder Mustafa Kemal Atatürk.",
+   "summary_tr": "The historic Istanbul Pharmacy has reopened as a museum in the capital Ankara’s Ulus district, showcasing records of the medicines it once prepared for modern Türkiye founder Mustafa Kemal Atatürk.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-18-24a3fda093",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/ataturk-pharmacy-reopens-as-museum-in-ankara-230691",
+     "title": "‘Atatürk pharmacy’ reopens as museum in Ankara"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye to raise plastic bag price by 30 percent",
+   "title_tr": "Türkiye to raise plastic bag price by 30 percent",
+   "summary_en": "Türkiye will raise the price of plastic shopping bags from 1 Turkish Lira ($0.019) to 1.30 liras ($0.025) on Jan. 1, 2027, to curb plastic waste.",
+   "summary_tr": "Türkiye will raise the price of plastic shopping bags from 1 Turkish Lira ($0.019) to 1.30 liras ($0.025) on Jan. 1, 2027, to curb plastic waste.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-18-438b8c4ad0",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-to-raise-plastic-bag-price-by-30-percent-230690",
+     "title": "Türkiye to raise plastic bag price by 30 percent"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Ankara voices concern as Tunisia upholds Ghannouchi’s life sentence",
+   "title_tr": "Ankara voices concern as Tunisia upholds Ghannouchi’s life sentence",
+   "summary_en": "Parliament Speaker Numan Kurtulmuş on Dec. 17 called for the release of Rached Ghannouchi, the leader of Tunisia’s Ennahda party, after an appeals court upheld his life sentence.",
+   "summary_tr": "Parliament Speaker Numan Kurtulmuş on Dec. 17 called for the release of Rached Ghannouchi, the leader of Tunisia’s Ennahda party, after an appeals court upheld his life sentence.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-18-82e3c9c23d",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/ankara-voices-concern-as-tunisia-upholds-ghannouchis-life-sentence-230702",
+     "title": "Ankara voices concern as Tunisia upholds Ghannouchi’s life sentence"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Fidan to press for US-Iran dialogue at Berlin talks",
+   "title_tr": "Fidan to press for US-Iran dialogue at Berlin talks",
+   "summary_en": "Foreign Minister Hakan Fidan will meet seven of his counterparts in Berlin on Dec. 18 for talks on diplomatic efforts to end the U.S.-Iran war, the humanitarian crisis in Gaza and maritime security.",
+   "summary_tr": "Foreign Minister Hakan Fidan will meet seven of his counterparts in Berlin on Dec. 18 for talks on diplomatic efforts to end the U.S.-Iran war, the humanitarian crisis in Gaza and maritime security.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-18-ddf4502a98",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/fidan-to-press-for-us-iran-dialogue-at-berlin-talks-230701",
+     "title": "Fidan to press for US-Iran dialogue at Berlin talks"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Questions on İmamoğlu’s diploma sent to Belgium",
+   "title_tr": "Questions on İmamoğlu’s diploma sent to Belgium",
+   "summary_en": "Turkish prosecutors have submitted a request for judicial assistance to Belgian authorities as part of an investigation into Istanbul Mayor Ekrem İmamoğlu’s diploma from a university in Belgium, seeking answers to 19 questions concerning the degree, media reports said on Dec. 17.",
+   "summary_tr": "Turkish prosecutors have submitted a request for judicial assistance to Belgian authorities as part of an investigation into Istanbul Mayor Ekrem İmamoğlu’s diploma from a university in Belgium, seeking answers to 19 questions concerning the degree, media reports said on Dec. 17.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-18-69f4f7527f",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/questions-on-imamoglus-diploma-sent-to-belgium-230689",
+     "title": "Questions on İmamoğlu’s diploma sent to Belgium"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Overdue book returned to Maine library after nearly 20 years",
+   "title_tr": "Overdue book returned to Maine library after nearly 20 years",
+   "summary_en": "A public library in Maine said there will be no late fees levied against the patron who recently returned a book that was nearly 20 years overdue.",
+   "summary_tr": "A public library in Maine said there will be no late fees levied against the patron who recently returned a book that was nearly 20 years overdue.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-18-9defccdf57",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/17/turner-public-library-overdue/9971797529687/",
+     "title": "Overdue book returned to Maine library after nearly 20 years"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Loose horse leads Texas police on early morning chase",
+   "title_tr": "Watch: Loose horse leads Texas police on early morning chase",
+   "summary_en": "Police in Texas responded to an early morning call involving an escaped horse that found its way into an intersection.",
+   "summary_tr": "Police in Texas responded to an early morning call involving an escaped horse that found its way into an intersection.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-18-1f036197e7",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/17/plano-texas-loose-horse/1921797529118/",
+     "title": "Watch: Loose horse leads Texas police on early morning chase"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "New Jersey man collects 7,009 different Pez dispensers",
+   "title_tr": "New Jersey man collects 7,009 different Pez dispensers",
+   "summary_en": "The New Jersey man with the world's largest collection of Pez candy dispensers has grown his collection to 7,009 pieces.",
+   "summary_tr": "The New Jersey man with the world's largest collection of Pez candy dispensers has grown his collection to 7,009 pieces.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-18-378e9852df",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/17/guinness-world-records-pez-dispensers/2921797522161/",
+     "title": "New Jersey man collects 7,009 different Pez dispensers"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Loose bull leads to impromptu rodeo in Massachusetts town",
+   "title_tr": "Loose bull leads to impromptu rodeo in Massachusetts town",
+   "summary_en": "Police in Massachusetts attempted to wrangle a loose bull and quickly learned \"watching five seasons of 'Yellowstone' does not make you a cowboy.\"",
+   "summary_tr": "Police in Massachusetts attempted to wrangle a loose bull and quickly learned \"watching five seasons of 'Yellowstone' does not make you a cowboy.\"",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-18-6b490c5bed",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/17/loose-bull-rochester-massachusetts/1081797519480/",
+     "title": "Loose bull leads to impromptu rodeo in Massachusetts town"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Odd 2026: The 10 oddest Guinness World Records of the year",
+   "title_tr": "Odd 2026: The 10 oddest Guinness World Records of the year",
+   "summary_en": "The oddest Guinness World Records of 2026 include a motorized shoe, human foosball, a driving goldfish, a dexterous dog and a bizarre balloon trick.",
+   "summary_tr": "The oddest Guinness World Records of 2026 include a motorized shoe, human foosball, a driving goldfish, a dexterous dog and a bizarre balloon trick.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-18-d477e4c2b6",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/17/odd-2026-oddest-guinness-world-records-of-the-year/9961797448158/",
+     "title": "Odd 2026: The 10 oddest Guinness World Records of the year"
+    }
+   ]
+  }
+ ]
+}
