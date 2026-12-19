@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T08:59:16.744195+00:00",
+ "next_refresh": "2026-12-20T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "title_tr": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "summary_en": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+   "summary_tr": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-19-92db41eb99",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Chinese premiere of Dune: Part Three cancelled",
+   "title_tr": "Chinese premiere of Dune: Part Three cancelled",
+   "summary_en": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "summary_tr": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-19-1413c23f81",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "title": "Chinese premiere of Dune: Part Three cancelled"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "US says thousands of Somali refugees could be deported",
+   "title_tr": "US says thousands of Somali refugees could be deported",
+   "summary_en": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "summary_tr": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-19-658eabdda9",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "title": "US says thousands of Somali refugees could be deported"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "title_tr": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "summary_en": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "summary_tr": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-19-99cce27b83",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "title_tr": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "summary_en": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+   "summary_tr": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-19-bfaa816cd0",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+     "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "title_tr": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "summary_en": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+   "summary_tr": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-19-afd94f3341",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Fiji extends state of disaster as El Niño fuels severe drought",
+   "title_tr": "Fiji extends state of disaster as El Niño fuels severe drought",
+   "summary_en": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+   "summary_tr": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-19-6e54bacd97",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+     "title": "Fiji extends state of disaster as El Niño fuels severe drought"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Turkish Cyprus buries 12 victims 52 years after massacre",
+   "title_tr": "Turkish Cyprus buries 12 victims 52 years after massacre",
+   "summary_en": "Turkish Cyprus buried 12 Turkish Cypriot victims of a 1974 massacre, including five children, in Atlılar near Famagusta on Dec. 17 after the Committee on Missing Persons in Cyprus identified their remains 52 years later.",
+   "summary_tr": "Turkish Cyprus buried 12 Turkish Cypriot victims of a 1974 massacre, including five children, in Atlılar near Famagusta on Dec. 17 after the Committee on Missing Persons in Cyprus identified their remains 52 years later.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-19-4ae7e0244e",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkish-cyprus-buries-12-victims-52-years-after-massacre-230736",
+     "title": "Turkish Cyprus buries 12 victims 52 years after massacre"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye moves to protect cinemas with new film release rules",
+   "title_tr": "Türkiye moves to protect cinemas with new film release rules",
+   "summary_en": "Türkiye is planning to introduce a mandatory waiting period before films can be made available on digital and television platforms after their theatrical release, as part of a proposed legislative package aimed at protecting the cinema industry and introducing new rules for the tourism sector.",
+   "summary_tr": "Türkiye is planning to introduce a mandatory waiting period before films can be made available on digital and television platforms after their theatrical release, as part of a proposed legislative package aimed at protecting the cinema industry and introducing new rules for the tourism sector.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-19-d1f760323a",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-moves-to-protect-cinemas-with-new-film-release-rules-230735",
+     "title": "Türkiye moves to protect cinemas with new film release rules"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Cancer screening blood test launched in Türkiye",
+   "title_tr": "Cancer screening blood test launched in Türkiye",
+   "summary_en": "A blood test designed to detect signals from more than 50 types of cancer has begun to be administered in Türkiye for the first time, offering a new approach to identifying cancers that often go unnoticed until advanced stages.",
+   "summary_tr": "A blood test designed to detect signals from more than 50 types of cancer has begun to be administered in Türkiye for the first time, offering a new approach to identifying cancers that often go unnoticed until advanced stages.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-19-0b35ad5b03",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/cancer-screening-blood-test-launched-in-turkiye-230734",
+     "title": "Cancer screening blood test launched in Türkiye"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "TasteAtlas names Türkiye’s ‘Beyti kebab’ world’s best dish",
+   "title_tr": "TasteAtlas names Türkiye’s ‘Beyti kebab’ world’s best dish",
+   "summary_en": "“Beyti kebab,” a Turkish dish of grilled meat wrapped in flatbread, has topped TasteAtlas’s 2026-2027 list of the world’s 100 best dishes, which features eight entries from Türkiye.",
+   "summary_tr": "“Beyti kebab,” a Turkish dish of grilled meat wrapped in flatbread, has topped TasteAtlas’s 2026-2027 list of the world’s 100 best dishes, which features eight entries from Türkiye.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-19-4a132790b8",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/tasteatlas-names-turkiyes-beyti-kebab-worlds-best-dish-230733",
+     "title": "TasteAtlas names Türkiye’s ‘Beyti kebab’ world’s best dish"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye, Syria advance plans for Damascus university",
+   "title_tr": "Türkiye, Syria advance plans for Damascus university",
+   "summary_en": "Turkish and Syrian officials discussed plans for a joint Syria-Türkiye University in Damascus at their first university forum in the southeastern Turkish province of Gaziantep on Dec. 17.",
+   "summary_tr": "Turkish and Syrian officials discussed plans for a joint Syria-Türkiye University in Damascus at their first university forum in the southeastern Turkish province of Gaziantep on Dec. 17.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-19-639ba41a0b",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-syria-advance-plans-for-damascus-university-230732",
+     "title": "Türkiye, Syria advance plans for Damascus university"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Turkish bill proposes fines to protect cinemas",
+   "title_tr": "Turkish bill proposes fines to protect cinemas",
+   "summary_en": "A bill before parliament would impose fines for showing films on pay TV or paid streaming services less than five months after their release in Turkish cinemas. Free channels and streaming services would have to wait six months.",
+   "summary_tr": "A bill before parliament would impose fines for showing films on pay TV or paid streaming services less than five months after their release in Turkish cinemas. Free channels and streaming services would have to wait six months.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-19-3b473186e4",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkish-bill-proposes-fines-to-protect-cinema-230761",
+     "title": "Turkish bill proposes fines to protect cinemas"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye outlines steps toward F-35 return as S-400 talks continue",
+   "title_tr": "Türkiye outlines steps toward F-35 return as S-400 talks continue",
+   "summary_en": "Defense Minister Yaşar Güler has said Türkiye wants to give up its Russian-made S-400 air defense systems as Ankara seeks to rejoin the U.S.-led F-35 fighter jet program.",
+   "summary_tr": "Defense Minister Yaşar Güler has said Türkiye wants to give up its Russian-made S-400 air defense systems as Ankara seeks to rejoin the U.S.-led F-35 fighter jet program.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-19-7aea6e27f4",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-outlines-steps-toward-f-35-return-as-s-400-talks-continue-230760",
+     "title": "Türkiye outlines steps toward F-35 return as S-400 talks continue"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Pilots spot mysterious, 'large object' in the sky over Chicago",
+   "title_tr": "Pilots spot mysterious, 'large object' in the sky over Chicago",
+   "summary_en": "The flight crew of a plane preparing to land in Chicago reported spotting a mysterious and \"rather large object\" they could not identify.",
+   "summary_tr": "The flight crew of a plane preparing to land in Chicago reported spotting a mysterious and \"rather large object\" they could not identify.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-19-0016a325c8",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/18/chicago-midway-airport-mysterious-object/1901797613937/",
+     "title": "Pilots spot mysterious, 'large object' in the sky over Chicago"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Woman wins $100,000 lottery prize while Christmas shopping",
+   "title_tr": "Woman wins $100,000 lottery prize while Christmas shopping",
+   "summary_en": "An Ohio woman was out doing her Christmas shopping when a feeling in her hand led her to buy a scratch-off lottery ticket worth $100,000.",
+   "summary_tr": "An Ohio woman was out doing her Christmas shopping when a feeling in her hand led her to buy a scratch-off lottery ticket worth $100,000.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-19-b16f093e06",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/18/lotto-ohio-lottery-christmas-shopping/7911797613398/",
+     "title": "Woman wins $100,000 lottery prize while Christmas shopping"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Gallstone 'Christmas tree' draws attention at Taiwan hospital",
+   "title_tr": "Gallstone 'Christmas tree' draws attention at Taiwan hospital",
+   "summary_en": "An unusual \"Christmas tree\" at a Taiwan hospital is going viral due to the materials used to make it: more than 3,000 surgically removed gallstones.",
+   "summary_tr": "An unusual \"Christmas tree\" at a Taiwan hospital is going viral due to the materials used to make it: more than 3,000 surgically removed gallstones.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-19-daff593594",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/",
+     "title": "Gallstone 'Christmas tree' draws attention at Taiwan hospital"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Look: Red fox making rare Manhattan visit captured by police",
+   "title_tr": "Look: Red fox making rare Manhattan visit captured by police",
+   "summary_en": "A red fox repeatedly sighted wandering in New York's Manhattan borough this month has been captured and turned over to animal rescuers.",
+   "summary_tr": "A red fox repeatedly sighted wandering in New York's Manhattan borough this month has been captured and turned over to animal rescuers.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-19-1b2cacf353",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/18/red-fox-captured-manhattan/9351797604037/",
+     "title": "Look: Red fox making rare Manhattan visit captured by police"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "One escaped capybara found, one still missing in Thailand",
+   "title_tr": "One escaped capybara found, one still missing in Thailand",
+   "summary_en": "A rescue organization in Thailand said one capybara on the loose since Wednesday has been found, while another remains on the loose.",
+   "summary_tr": "A rescue organization in Thailand said one capybara on the loose since Wednesday has been found, while another remains on the loose.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-19-9dfc19a200",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/18/thailand-two-escaped-capybaras-one-still-missing/9241797602675/",
+     "title": "One escaped capybara found, one still missing in Thailand"
+    }
+   ]
+  }
+ ]
+}
