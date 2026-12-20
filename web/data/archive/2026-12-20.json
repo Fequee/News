@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T09:10:39.008228+00:00",
+ "next_refresh": "2026-12-21T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "Dozens injured as Israel anti-government protests turn violent",
+   "title_tr": "Dozens injured as Israel anti-government protests turn violent",
+   "summary_en": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "summary_tr": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-20-497f9f9c62",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "title": "Dozens injured as Israel anti-government protests turn violent"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Serbia seeks international help to investigate factory explosion",
+   "title_tr": "Serbia seeks international help to investigate factory explosion",
+   "summary_en": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "summary_tr": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-20-7f9cbdaba3",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "title": "Serbia seeks international help to investigate factory explosion"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "title_tr": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "summary_en": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+   "summary_tr": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-20-a3dfc28824",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Vance calls out hecklers as he's booed at conservative conference",
+   "title_tr": "Vance calls out hecklers as he's booed at conservative conference",
+   "summary_en": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "summary_tr": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-20-f48da0ae98",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "title": "Vance calls out hecklers as he's booed at conservative conference"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "title_tr": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "summary_en": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+   "summary_tr": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-20-15e611b899",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+     "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "title_tr": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "summary_en": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "summary_tr": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-20-2f0c8c5a2f",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "title_tr": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "summary_en": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "summary_tr": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-20-1132093bf9",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Ukraine war, Iran talks, Gaza discussed at R4 and E4 meetings: Fidan",
+   "title_tr": "Ukraine war, Iran talks, Gaza discussed at R4 and E4 meetings: Fidan",
+   "summary_en": "Türkiye’s Foreign Minister Hakan Fidan said the Ukraine war, negotiations with Iran, and developments in Gaza were discussed during meetings of the Regional Four (R4) and European Four (E4) foreign ministers in Berlin.",
+   "summary_tr": "Türkiye’s Foreign Minister Hakan Fidan said the Ukraine war, negotiations with Iran, and developments in Gaza were discussed during meetings of the Regional Four (R4) and European Four (E4) foreign ministers in Berlin.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-20-caeb8350e4",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/ukraine-war-iran-talks-gaza-discussed-at-r4-and-e4-meetings-fidan-230772",
+     "title": "Ukraine war, Iran talks, Gaza discussed at R4 and E4 meetings: Fidan"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Magnitude 5.7 tremor shakes Van, aftershocks continue",
+   "title_tr": "Magnitude 5.7 tremor shakes Van, aftershocks continue",
+   "summary_en": "Residents in the eastern province of Van were jolted awake in the wee hours on Dec. 20 by a magnitude 5.7 earthquake that left five people injured and damaged several buildings, prompting ongoing search and assessment efforts following dozens of aftershocks.",
+   "summary_tr": "Residents in the eastern province of Van were jolted awake in the wee hours on Dec. 20 by a magnitude 5.7 earthquake that left five people injured and damaged several buildings, prompting ongoing search and assessment efforts following dozens of aftershocks.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-20-cfb825cf7f",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/magnitude-5-7-earthquake-injures-5-in-eastern-turkiye-230768",
+     "title": "Magnitude 5.7 tremor shakes Van, aftershocks continue"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye helps students continue education disrupted by war",
+   "title_tr": "Türkiye helps students continue education disrupted by war",
+   "summary_en": "Students whose education was interrupted by war in Gaza and Sudan are continuing their studies at Turkish universities, the Council of Higher Education (YÖK) said on Dec. 19.",
+   "summary_tr": "Students whose education was interrupted by war in Gaza and Sudan are continuing their studies at Turkish universities, the Council of Higher Education (YÖK) said on Dec. 19.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-20-8539d4ff4b",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-helps-students-continue-education-disrupted-by-war-230765",
+     "title": "Türkiye helps students continue education disrupted by war"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye holds 17th Ambassadors Conference in Antalya",
+   "title_tr": "Türkiye holds 17th Ambassadors Conference in Antalya",
+   "summary_en": "The Turkish Foreign Ministry will hold its 17th Ambassadors Conference in Antalya from Saturday through Dec. 23, according to diplomatic sources.",
+   "summary_tr": "The Turkish Foreign Ministry will hold its 17th Ambassadors Conference in Antalya from Saturday through Dec. 23, according to diplomatic sources.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-20-1691fb88b4",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-holds-17th-ambassadors-conference-in-antalya-230764",
+     "title": "Türkiye holds 17th Ambassadors Conference in Antalya"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye secures extradition of crime boss from Argentina",
+   "title_tr": "Türkiye secures extradition of crime boss from Argentina",
+   "summary_en": "Lider Camgöz, wanted in Türkiye on murder and drug charges, is being extradited from Argentina, the Interior Ministry said on Dec. 19.",
+   "summary_tr": "Lider Camgöz, wanted in Türkiye on murder and drug charges, is being extradited from Argentina, the Interior Ministry said on Dec. 19.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-20-675bb34a10",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-secures-extradition-of-crime-boss-from-argentina-230763",
+     "title": "Türkiye secures extradition of crime boss from Argentina"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Turkish Cyprus buries 12 victims 52 years after massacre",
+   "title_tr": "Turkish Cyprus buries 12 victims 52 years after massacre",
+   "summary_en": "Turkish Cyprus buried 12 Turkish Cypriot victims of a 1974 massacre, including five children, in Atlılar near Famagusta on Dec. 17 after the Committee on Missing Persons in Cyprus identified their remains 52 years later.",
+   "summary_tr": "Turkish Cyprus buried 12 Turkish Cypriot victims of a 1974 massacre, including five children, in Atlılar near Famagusta on Dec. 17 after the Committee on Missing Persons in Cyprus identified their remains 52 years later.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-20-dfe9ec569c",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkish-cyprus-buries-12-victims-52-years-after-massacre-230736",
+     "title": "Turkish Cyprus buries 12 victims 52 years after massacre"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye moves to protect cinemas with new film release rules",
+   "title_tr": "Türkiye moves to protect cinemas with new film release rules",
+   "summary_en": "Türkiye is planning to introduce a mandatory waiting period before films can be made available on digital and television platforms after their theatrical release, as part of a proposed legislative package aimed at protecting the cinema industry and introducing new rules for the tourism sector.",
+   "summary_tr": "Türkiye is planning to introduce a mandatory waiting period before films can be made available on digital and television platforms after their theatrical release, as part of a proposed legislative package aimed at protecting the cinema industry and introducing new rules for the tourism sector.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-20-8d991c07cb",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-moves-to-protect-cinemas-with-new-film-release-rules-230735",
+     "title": "Türkiye moves to protect cinemas with new film release rules"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Discovering birdsong's secret language during my painful year",
+   "title_tr": "Discovering birdsong's secret language during my painful year",
+   "summary_en": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+   "summary_tr": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-20-78ce7fd9d0",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+     "title": "Discovering birdsong's secret language during my painful year"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Wales' longest drought in 20 years comes to an end",
+   "title_tr": "Wales' longest drought in 20 years comes to an end",
+   "summary_en": "Parts of the country were under drought status for a total of 148 days.",
+   "summary_tr": "Parts of the country were under drought status for a total of 148 days.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-20-95d28eb807",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+     "title": "Wales' longest drought in 20 years comes to an end"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Ancient woodland purchase expands nature reserve",
+   "title_tr": "Ancient woodland purchase expands nature reserve",
+   "summary_en": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+   "summary_tr": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-20-809d66524a",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+     "title": "Ancient woodland purchase expands nature reserve"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Designs sought for new public art trail",
+   "title_tr": "Designs sought for new public art trail",
+   "summary_en": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+   "summary_tr": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-20-6a7917b27f",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+     "title": "Designs sought for new public art trail"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "I asked an AI bot to make my phone calls. Here's what happened",
+   "title_tr": "I asked an AI bot to make my phone calls. Here's what happened",
+   "summary_en": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "summary_tr": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-20-4b6168b473",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+     "title": "I asked an AI bot to make my phone calls. Here's what happened"
+    }
+   ]
+  }
+ ]
+}
