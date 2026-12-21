@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T10:17:42.694820+00:00",
+ "next_refresh": "2026-12-22T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "Four Seasons singer Frankie Valli dies aged 92",
+   "title_tr": "Four Seasons singer Frankie Valli dies aged 92",
+   "summary_en": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+   "summary_tr": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-21-dd957b2b40",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+     "title": "Four Seasons singer Frankie Valli dies aged 92"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "European investigators to help Serbia establish cause of deadly explosion",
+   "title_tr": "European investigators to help Serbia establish cause of deadly explosion",
+   "summary_en": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+   "summary_tr": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-21-7f9e515d08",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+     "title": "European investigators to help Serbia establish cause of deadly explosion"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "title_tr": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "summary_en": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "summary_tr": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-21-fa84649869",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "title_tr": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "summary_en": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+   "summary_tr": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-21-4845f55890",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+     "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Many at Stanford want to know why a student charged with rape returned to class",
+   "title_tr": "Many at Stanford want to know why a student charged with rape returned to class",
+   "summary_en": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+   "summary_tr": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-21-6b53bef986",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+     "title": "Many at Stanford want to know why a student charged with rape returned to class"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "title_tr": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "summary_en": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "summary_tr": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-21-6ccd749459",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+   "title_tr": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+   "summary_en": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+   "summary_tr": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-21-dce2716e79",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+     "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye emerges as key mediator in international conflicts",
+   "title_tr": "Türkiye emerges as key mediator in international conflicts",
+   "summary_en": "Türkiye was one of five countries that led efforts to mediate armed conflicts worldwide in the year to June, according to the International Institute for Strategic Studies (IISS).",
+   "summary_tr": "Türkiye was one of five countries that led efforts to mediate armed conflicts worldwide in the year to June, according to the International Institute for Strategic Studies (IISS).",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-21-467808d95e",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-emerges-as-key-mediator-in-international-conflicts-230816",
+     "title": "Türkiye emerges as key mediator in international conflicts"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Parliament approves 2027 budget after 14 days of debate",
+   "title_tr": "Parliament approves 2027 budget after 14 days of debate",
+   "summary_en": "Türkiye’s parliament approved the 2027 central government budget early on Dec. 21, setting spending at 27.31 trillion Turkish Liras.",
+   "summary_tr": "Türkiye’s parliament approved the 2027 central government budget early on Dec. 21, setting spending at 27.31 trillion Turkish Liras.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-21-73a37d7cd1",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/parliament-approves-2027-budget-after-14-days-of-debate-230813",
+     "title": "Parliament approves 2027 budget after 14 days of debate"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Turkish Cyprus to begin work on four new crossings",
+   "title_tr": "Turkish Cyprus to begin work on four new crossings",
+   "summary_en": "Turkish Cypriot President Tufan Erhürman said on Dec. 20 that his side would begin preparations for four new crossings on the divided island as soon as a new government was formed.",
+   "summary_tr": "Turkish Cypriot President Tufan Erhürman said on Dec. 20 that his side would begin preparations for four new crossings on the divided island as soon as a new government was formed.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-21-9dedc48ad8",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkish-cyprus-to-begin-work-on-four-new-crossings-230812",
+     "title": "Turkish Cyprus to begin work on four new crossings"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Erdoğan to chair year’s final Cabinet meeting",
+   "title_tr": "Erdoğan to chair year’s final Cabinet meeting",
+   "summary_en": "President Recep Tayyip Erdoğan is due to chair the year’s final Cabinet meeting in Ankara on Dec. 21, with the economy, regional security and the outcome of his talks at last week’s G20 summit expected to top the agenda.",
+   "summary_tr": "President Recep Tayyip Erdoğan is due to chair the year’s final Cabinet meeting in Ankara on Dec. 21, with the economy, regional security and the outcome of his talks at last week’s G20 summit expected to top the agenda.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-21-7d05225c85",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/erdogan-to-chair-years-final-cabinet-meeting-230811",
+     "title": "Erdoğan to chair year’s final Cabinet meeting"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye denies reports its F-16s bombed Somali forces",
+   "title_tr": "Türkiye denies reports its F-16s bombed Somali forces",
+   "summary_en": "Türkiye on Dec. 20 denied that its F-16s had accidentally bombed Somali federal forces, saying no Turkish fighter jets had flown in the area recently.",
+   "summary_tr": "Türkiye on Dec. 20 denied that its F-16s had accidentally bombed Somali federal forces, saying no Turkish fighter jets had flown in the area recently.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-21-dd8704eaf3",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-denies-reports-its-f-16s-bombed-somali-forces-230810",
+     "title": "Türkiye denies reports its F-16s bombed Somali forces"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Fidan warns of global security risks if Iran war reignites",
+   "title_tr": "Fidan warns of global security risks if Iran war reignites",
+   "summary_en": "Foreign Minister Hakan Fidan warned on Dec. 20 that renewed fighting in the U.S.-Israeli war with Iran would threaten regional stability and global security.",
+   "summary_tr": "Foreign Minister Hakan Fidan warned on Dec. 20 that renewed fighting in the U.S.-Israeli war with Iran would threaten regional stability and global security.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-21-a254e6fdd5",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/fidan-warns-of-global-security-risks-if-iran-war-reignites-230808",
+     "title": "Fidan warns of global security risks if Iran war reignites"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Bahçeli sets February date for MHP’s next convention",
+   "title_tr": "Bahçeli sets February date for MHP’s next convention",
+   "summary_en": "The Nationalist Movement Party (MHP) will hold its 15th ordinary convention on Feb. 7, 2027, leader Devlet Bahçeli has announced.",
+   "summary_tr": "The Nationalist Movement Party (MHP) will hold its 15th ordinary convention on Feb. 7, 2027, leader Devlet Bahçeli has announced.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-21-e7b057a728",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/bahceli-sets-february-date-for-mhps-next-convention-230805",
+     "title": "Bahçeli sets February date for MHP’s next convention"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Storm to cause 'problems with Christmas travel' in the US",
+   "title_tr": "Storm to cause 'problems with Christmas travel' in the US",
+   "summary_en": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+   "summary_tr": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-21-1875b98e0f",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+     "title": "Storm to cause 'problems with Christmas travel' in the US"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Discovering birdsong's secret language during my painful year",
+   "title_tr": "Discovering birdsong's secret language during my painful year",
+   "summary_en": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+   "summary_tr": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-21-c743032f3c",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+     "title": "Discovering birdsong's secret language during my painful year"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Sunrise vigil remembers trees felled by developers",
+   "title_tr": "Sunrise vigil remembers trees felled by developers",
+   "summary_en": "A protest has taken place after trees and hedgerows were cut down to make room for a cycle path.",
+   "summary_tr": "A protest has taken place after trees and hedgerows were cut down to make room for a cycle path.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-21-d558eba6e6",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo?at_medium=RSS&at_campaign=rss",
+     "title": "Sunrise vigil remembers trees felled by developers"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Beavers return to Castle Howard estate",
+   "title_tr": "Beavers return to Castle Howard estate",
+   "summary_en": "The mother and three kits have been transported from Scotland.",
+   "summary_tr": "The mother and three kits have been transported from Scotland.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-21-0db0038232",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
+     "title": "Beavers return to Castle Howard estate"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+   "title_tr": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+   "summary_en": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+   "summary_tr": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-21-5a7c258ae3",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+     "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve"
+    }
+   ]
+  }
+ ]
+}
