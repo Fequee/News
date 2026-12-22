@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T09:57:44.205338+00:00",
+ "next_refresh": "2026-12-23T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "title_tr": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "summary_en": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "summary_tr": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-22-136142cde5",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "title_tr": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "summary_en": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "summary_tr": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-22-8fe9cdc3ee",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+     "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "title_tr": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "summary_en": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+   "summary_tr": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-22-c122ce984b",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "India bans foreigners from joining anti-government protests",
+   "title_tr": "India bans foreigners from joining anti-government protests",
+   "summary_en": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+   "summary_tr": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-22-e3ae41b918",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "title": "India bans foreigners from joining anti-government protests"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "title_tr": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "summary_en": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "summary_tr": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-22-84f0f4fa66",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Singapore jails man who punched passenger for reclining seat on flight",
+   "title_tr": "Singapore jails man who punched passenger for reclining seat on flight",
+   "summary_en": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+   "summary_tr": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-22-529b7a503a",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+     "title": "Singapore jails man who punched passenger for reclining seat on flight"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "title_tr": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "summary_en": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+   "summary_tr": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-22-c607a1f336",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+     "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Prosecutor delivers final opinion, seeks 377 years for İmamoğlu",
+   "title_tr": "Prosecutor delivers final opinion, seeks 377 years for İmamoğlu",
+   "summary_en": "An Istanbul prosecutor has sought a prison sentence of up to 377 years for jailed Istanbul Mayor Ekrem İmamoğlu in a corruption case targeting the Istanbul Municipality, delivering the final opinion on the merits of the case.",
+   "summary_tr": "An Istanbul prosecutor has sought a prison sentence of up to 377 years for jailed Istanbul Mayor Ekrem İmamoğlu in a corruption case targeting the Istanbul Municipality, delivering the final opinion on the merits of the case.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-22-b242c25212",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/prosecutor-delivers-final-opinion-seeks-377-years-for-imamoglu-230870",
+     "title": "Prosecutor delivers final opinion, seeks 377 years for İmamoğlu"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "One dead, 11 rescued in central Türkiye building collapse",
+   "title_tr": "One dead, 11 rescued in central Türkiye building collapse",
+   "summary_en": "A woman has died and 11 people, including two children, have been rescued after a six-story residential building partially collapsed in the Central Anatolian province of Konya, where crews are searching for the last person trapped.",
+   "summary_tr": "A woman has died and 11 people, including two children, have been rescued after a six-story residential building partially collapsed in the Central Anatolian province of Konya, where crews are searching for the last person trapped.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-22-ff15ae3176",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/one-dead-11-rescued-in-central-turkiye-building-collapse-230865",
+     "title": "One dead, 11 rescued in central Türkiye building collapse"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Erdoğan: Excluding Türkiye from 'Made in EU' policy would hurt Europe",
+   "title_tr": "Erdoğan: Excluding Türkiye from 'Made in EU' policy would hurt Europe",
+   "summary_en": "Excluding Türkiye from the EU's proposed \"Made in Europe\" industrial rules would create new problems for the bloc rather than solve existing ones, Turkish President Recep Tayyip Erdoğan warned on Dec. 21.",
+   "summary_tr": "Excluding Türkiye from the EU's proposed \"Made in Europe\" industrial rules would create new problems for the bloc rather than solve existing ones, Turkish President Recep Tayyip Erdoğan warned on Dec. 21.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-22-3fd3636dcd",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/erdogan-excluding-turkiye-from-made-in-eu-policy-would-hurt-europe-230860",
+     "title": "Erdoğan: Excluding Türkiye from 'Made in EU' policy would hurt Europe"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Galata Bridge to host Gaza rally",
+   "title_tr": "Galata Bridge to host Gaza rally",
+   "summary_en": "Istanbul will host a large-scale march on Jan. 1, 2027, for the fourth consecutive year, condemning Israel’s attacks and expressing support for Palestinians, organizers announced on Dec. 21.",
+   "summary_tr": "Istanbul will host a large-scale march on Jan. 1, 2027, for the fourth consecutive year, condemning Israel’s attacks and expressing support for Palestinians, organizers announced on Dec. 21.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-22-09ec995956",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/galata-bridge-to-host-gaza-rally-230850",
+     "title": "Galata Bridge to host Gaza rally"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Magnitude 5.4 quake hits Van a day after stronger tremor",
+   "title_tr": "Magnitude 5.4 quake hits Van a day after stronger tremor",
+   "summary_en": "A magnitude 5.4 earthquake struck the eastern province of Van on Dec. 21, a day after a magnitude 5.7 quake injured five people and damaged several homes in the province.",
+   "summary_tr": "A magnitude 5.4 earthquake struck the eastern province of Van on Dec. 21, a day after a magnitude 5.7 quake injured five people and damaged several homes in the province.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-22-13d6d5e739",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/magnitude-5-4-quake-hits-van-a-day-after-stronger-tremor-230852",
+     "title": "Magnitude 5.4 quake hits Van a day after stronger tremor"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Erdoğan says new charter must shed ‘coup residue’",
+   "title_tr": "Erdoğan says new charter must shed ‘coup residue’",
+   "summary_en": "President Recep Tayyip Erdoğan has renewed his call for a new constitution, saying the country “must rid its charter of the residue” of the 1980 military coup.",
+   "summary_tr": "President Recep Tayyip Erdoğan has renewed his call for a new constitution, saying the country “must rid its charter of the residue” of the 1980 military coup.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-22-334e48d128",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/erdogan-says-new-charter-must-shed-coup-residue-230842",
+     "title": "Erdoğan says new charter must shed ‘coup residue’"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Kılıçdaroğlu meets reinstated mayor in Mardin",
+   "title_tr": "Kılıçdaroğlu meets reinstated mayor in Mardin",
+   "summary_en": "Opposition Republican People’s Party (CHP) leader Kemal Kılıçdaroğlu visited Mardin Mayor Ahmet Türk on Dec. 21, calling for an end to the practice of replacing elected mayors with government-appointed trustees.",
+   "summary_tr": "Opposition Republican People’s Party (CHP) leader Kemal Kılıçdaroğlu visited Mardin Mayor Ahmet Türk on Dec. 21, calling for an end to the practice of replacing elected mayors with government-appointed trustees.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-22-b1fc52bf39",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/kilicdaroglu-meets-reinstated-mayor-in-mardin-230839",
+     "title": "Kılıçdaroğlu meets reinstated mayor in Mardin"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "California woman's Doctor Doom collection earns world record",
+   "title_tr": "California woman's Doctor Doom collection earns world record",
+   "summary_en": "A Marvel Comics fan from California earned a Guinness World Records title for her collection of 4,884 pieces of Doctor Doom memorabilia.",
+   "summary_tr": "A Marvel Comics fan from California earned a Guinness World Records title for her collection of 4,884 pieces of Doctor Doom memorabilia.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-22-88b83d84f1",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/21/guinness-world-records-doctor-doom/2271797874500/",
+     "title": "California woman's Doctor Doom collection earns world record"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Md. man collects his second big lottery prize in 4 years",
+   "title_tr": "Md. man collects his second big lottery prize in 4 years",
+   "summary_en": "A Maryland man collected a $50,000 prize from a scratch-off lottery ticket less than four years after winning $30,734 from another game.",
+   "summary_tr": "A Maryland man collected a $50,000 prize from a scratch-off lottery ticket less than four years after winning $30,734 from another game.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-22-f35ab313c3",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/21/lotto-maryland-lottery-second-big-win-four-years/4241797874031/",
+     "title": "Md. man collects his second big lottery prize in 4 years"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Neighborhood's Christmas tradition started with an abandoned toilet",
+   "title_tr": "Neighborhood's Christmas tradition started with an abandoned toilet",
+   "summary_en": "A Missouri neighborhood's unusual \"Magic Potty\" tradition has returned for a 10th year after starting with a forgotten portable toilet.",
+   "summary_tr": "A Missouri neighborhood's unusual \"Magic Potty\" tradition has returned for a 10th year after starting with a forgotten portable toilet.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-22-d721592314",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/",
+     "title": "Neighborhood's Christmas tradition started with an abandoned toilet"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Look: Second missing capybara recovered in Thailand",
+   "title_tr": "Look: Second missing capybara recovered in Thailand",
+   "summary_en": "An animal rescue group in Thailand said the second of two capybaras that escaped last week has been located and brought home.",
+   "summary_tr": "An animal rescue group in Thailand said the second of two capybaras that escaped last week has been located and brought home.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-22-0a6f7896fb",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/21/thailand-escaped-capybaras-found/3431797872419/",
+     "title": "Look: Second missing capybara recovered in Thailand"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Man throws table tennis ball into a cup from 53 feet away",
+   "title_tr": "Watch: Man throws table tennis ball into a cup from 53 feet away",
+   "summary_en": "A serial record-breaker from Idaho said it took him 354 tries to throw a table tennis ball into a cup from a distance of nearly 53 feet away.",
+   "summary_tr": "A serial record-breaker from Idaho said it took him 354 tries to throw a table tennis ball into a cup from a distance of nearly 53 feet away.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-22-2498f09a9d",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/21/guinness-world-records-david-rush-ping-pong-ball-cup-distance/1291797863254/",
+     "title": "Watch: Man throws table tennis ball into a cup from 53 feet away"
+    }
+   ]
+  }
+ ]
+}
