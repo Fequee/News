@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T09:57:44.205338+00:00",
- "next_refresh": "2026-12-23T03:00:00+00:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T09:44:35.590795+00:00",
+ "next_refresh": "2026-12-24T03:00:00+00:00",
  "ai_summaries": false,
  "chaos": {
   "score": 5,
@@ -11,10 +11,10 @@
  "stories": [
   {
    "section": "world",
-   "title_en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "title_tr": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary_en": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "summary_tr": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "title_en": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "title_tr": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "summary_en": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "summary_tr": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -23,21 +23,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-22-136142cde5",
+   "id": "2026-12-23-7531dd23c1",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump confirms deal to sell historic property near White House to his library foundation"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "title_tr": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "summary_en": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-   "summary_tr": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "title_en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "title_tr": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "summary_en": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "summary_tr": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -46,21 +46,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-22-8fe9cdc3ee",
+   "id": "2026-12-23-d64a7f86b5",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-     "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions"
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "title_tr": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "summary_en": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-   "summary_tr": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+   "title_en": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "title_tr": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "summary_en": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "summary_tr": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -69,21 +69,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-22-c122ce984b",
+   "id": "2026-12-23-3df07e9a02",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes"
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "India bans foreigners from joining anti-government protests",
-   "title_tr": "India bans foreigners from joining anti-government protests",
-   "summary_en": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-   "summary_tr": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+   "title_en": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+   "title_tr": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+   "summary_en": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+   "summary_tr": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -92,21 +92,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-22-e3ae41b918",
+   "id": "2026-12-23-1ebbbb48f0",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-     "title": "India bans foreigners from joining anti-government protests"
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+     "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "title_tr": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "summary_en": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-   "summary_tr": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "title_en": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "title_tr": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "summary_en": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+   "summary_tr": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -115,21 +115,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-22-84f0f4fa66",
+   "id": "2026-12-23-6bfb9aea6f",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace"
+     "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Singapore jails man who punched passenger for reclining seat on flight",
-   "title_tr": "Singapore jails man who punched passenger for reclining seat on flight",
-   "summary_en": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-   "summary_tr": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+   "title_en": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "title_tr": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "summary_en": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+   "summary_tr": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -138,21 +138,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-22-529b7a503a",
+   "id": "2026-12-23-e165bfb352",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-     "title": "Singapore jails man who punched passenger for reclining seat on flight"
+     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-   "title_tr": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-   "summary_en": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-   "summary_tr": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+   "title_en": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+   "title_tr": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+   "summary_en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+   "summary_tr": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -161,21 +161,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-22-c607a1f336",
+   "id": "2026-12-23-101213cbec",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-     "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great"
+     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+     "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Prosecutor delivers final opinion, seeks 377 years for İmamoğlu",
-   "title_tr": "Prosecutor delivers final opinion, seeks 377 years for İmamoğlu",
-   "summary_en": "An Istanbul prosecutor has sought a prison sentence of up to 377 years for jailed Istanbul Mayor Ekrem İmamoğlu in a corruption case targeting the Istanbul Municipality, delivering the final opinion on the merits of the case.",
-   "summary_tr": "An Istanbul prosecutor has sought a prison sentence of up to 377 years for jailed Istanbul Mayor Ekrem İmamoğlu in a corruption case targeting the Istanbul Municipality, delivering the final opinion on the merits of the case.",
+   "title_en": "Eisenkot says Israel has no interest in making Türkiye an enemy",
+   "title_tr": "Eisenkot says Israel has no interest in making Türkiye an enemy",
+   "summary_en": "Israeli Prime Minister Gadi Eisenkot said it was not in Israel’s interest to turn Türkiye into an enemy but voiced concern over Ankara’s role in Syria following talks with U.S. President Donald Trump on Dec. 22.",
+   "summary_tr": "Israeli Prime Minister Gadi Eisenkot said it was not in Israel’s interest to turn Türkiye into an enemy but voiced concern over Ankara’s role in Syria following talks with U.S. President Donald Trump on Dec. 22.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -184,21 +184,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-22-b242c25212",
+   "id": "2026-12-23-38f0e70622",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/prosecutor-delivers-final-opinion-seeks-377-years-for-imamoglu-230870",
-     "title": "Prosecutor delivers final opinion, seeks 377 years for İmamoğlu"
+     "url": "https://www.hurriyetdailynews.com/eisenkot-says-israel-has-no-interest-in-making-turkiye-an-enemy-230912",
+     "title": "Eisenkot says Israel has no interest in making Türkiye an enemy"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "One dead, 11 rescued in central Türkiye building collapse",
-   "title_tr": "One dead, 11 rescued in central Türkiye building collapse",
-   "summary_en": "A woman has died and 11 people, including two children, have been rescued after a six-story residential building partially collapsed in the Central Anatolian province of Konya, where crews are searching for the last person trapped.",
-   "summary_tr": "A woman has died and 11 people, including two children, have been rescued after a six-story residential building partially collapsed in the Central Anatolian province of Konya, where crews are searching for the last person trapped.",
+   "title_en": "Türkiye, Saudi Arabia seek closer defense ties through joint production",
+   "title_tr": "Türkiye, Saudi Arabia seek closer defense ties through joint production",
+   "summary_en": "Türkiye and Saudi Arabia discussed opportunities for joint production and closer cooperation in the defense industry during a series of meetings in Ankara, Türkiye’s Defense Industries Agency said on Dec. 22.",
+   "summary_tr": "Türkiye and Saudi Arabia discussed opportunities for joint production and closer cooperation in the defense industry during a series of meetings in Ankara, Türkiye’s Defense Industries Agency said on Dec. 22.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -207,21 +207,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-22-ff15ae3176",
+   "id": "2026-12-23-12420a5c3e",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/one-dead-11-rescued-in-central-turkiye-building-collapse-230865",
-     "title": "One dead, 11 rescued in central Türkiye building collapse"
+     "url": "https://www.hurriyetdailynews.com/turkiye-saudi-arabia-seek-closer-defense-ties-through-joint-production-230898",
+     "title": "Türkiye, Saudi Arabia seek closer defense ties through joint production"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Erdoğan: Excluding Türkiye from 'Made in EU' policy would hurt Europe",
-   "title_tr": "Erdoğan: Excluding Türkiye from 'Made in EU' policy would hurt Europe",
-   "summary_en": "Excluding Türkiye from the EU's proposed \"Made in Europe\" industrial rules would create new problems for the bloc rather than solve existing ones, Turkish President Recep Tayyip Erdoğan warned on Dec. 21.",
-   "summary_tr": "Excluding Türkiye from the EU's proposed \"Made in Europe\" industrial rules would create new problems for the bloc rather than solve existing ones, Turkish President Recep Tayyip Erdoğan warned on Dec. 21.",
+   "title_en": "Türkiye’s unmanned fighter jet fleet grows to five",
+   "title_tr": "Türkiye’s unmanned fighter jet fleet grows to five",
+   "summary_en": "Turkish defense company Baykar delivered two more Bayraktar Kızılelma unmanned fighter jets to Türkiye’s security forces on Dec. 22, bringing the number of aircraft in the country’s inventory to five.",
+   "summary_tr": "Turkish defense company Baykar delivered two more Bayraktar Kızılelma unmanned fighter jets to Türkiye’s security forces on Dec. 22, bringing the number of aircraft in the country’s inventory to five.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -230,21 +230,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-22-3fd3636dcd",
+   "id": "2026-12-23-f55bf21131",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/erdogan-excluding-turkiye-from-made-in-eu-policy-would-hurt-europe-230860",
-     "title": "Erdoğan: Excluding Türkiye from 'Made in EU' policy would hurt Europe"
+     "url": "https://www.hurriyetdailynews.com/turkiyes-unmanned-fighter-jet-fleet-grows-to-five-230897",
+     "title": "Türkiye’s unmanned fighter jet fleet grows to five"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Galata Bridge to host Gaza rally",
-   "title_tr": "Galata Bridge to host Gaza rally",
-   "summary_en": "Istanbul will host a large-scale march on Jan. 1, 2027, for the fourth consecutive year, condemning Israel’s attacks and expressing support for Palestinians, organizers announced on Dec. 21.",
-   "summary_tr": "Istanbul will host a large-scale march on Jan. 1, 2027, for the fourth consecutive year, condemning Israel’s attacks and expressing support for Palestinians, organizers announced on Dec. 21.",
+   "title_en": "Trump praises Türkiye’s regional role after Eisenkot talks",
+   "title_tr": "Trump praises Türkiye’s regional role after Eisenkot talks",
+   "summary_en": "U.S. President Donald Trump expressed optimism about relations between Türkiye and Israel on Dec. 22, praising President Recep Tayyip Erdoğan and Ankara’s role in Syria after his first meeting with Israeli Prime Minister Gadi Eisenkot.",
+   "summary_tr": "U.S. President Donald Trump expressed optimism about relations between Türkiye and Israel on Dec. 22, praising President Recep Tayyip Erdoğan and Ankara’s role in Syria after his first meeting with Israeli Prime Minister Gadi Eisenkot.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -253,21 +253,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-22-09ec995956",
+   "id": "2026-12-23-69c5d9c692",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/galata-bridge-to-host-gaza-rally-230850",
-     "title": "Galata Bridge to host Gaza rally"
+     "url": "https://www.hurriyetdailynews.com/trump-praises-turkiyes-regional-role-after-eisenkot-talks-230896",
+     "title": "Trump praises Türkiye’s regional role after Eisenkot talks"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Magnitude 5.4 quake hits Van a day after stronger tremor",
-   "title_tr": "Magnitude 5.4 quake hits Van a day after stronger tremor",
-   "summary_en": "A magnitude 5.4 earthquake struck the eastern province of Van on Dec. 21, a day after a magnitude 5.7 quake injured five people and damaged several homes in the province.",
-   "summary_tr": "A magnitude 5.4 earthquake struck the eastern province of Van on Dec. 21, a day after a magnitude 5.7 quake injured five people and damaged several homes in the province.",
+   "title_en": "Türkiye condemns Houthi attacks on Saudi Arabia",
+   "title_tr": "Türkiye condemns Houthi attacks on Saudi Arabia",
+   "summary_en": "Türkiye has once again condemned Yemen-based Houthis over the group’s attacks against Saudi Arabia and Yemen and its targeting of civilians and civilian infrastructure in both countries.",
+   "summary_tr": "Türkiye has once again condemned Yemen-based Houthis over the group’s attacks against Saudi Arabia and Yemen and its targeting of civilians and civilian infrastructure in both countries.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -276,21 +276,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-22-13d6d5e739",
+   "id": "2026-12-23-4d63fcf701",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/magnitude-5-4-quake-hits-van-a-day-after-stronger-tremor-230852",
-     "title": "Magnitude 5.4 quake hits Van a day after stronger tremor"
+     "url": "https://www.hurriyetdailynews.com/turkiye-condemns-houthi-attacks-on-saudi-arabia-230881",
+     "title": "Türkiye condemns Houthi attacks on Saudi Arabia"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Erdoğan says new charter must shed ‘coup residue’",
-   "title_tr": "Erdoğan says new charter must shed ‘coup residue’",
-   "summary_en": "President Recep Tayyip Erdoğan has renewed his call for a new constitution, saying the country “must rid its charter of the residue” of the 1980 military coup.",
-   "summary_tr": "President Recep Tayyip Erdoğan has renewed his call for a new constitution, saying the country “must rid its charter of the residue” of the 1980 military coup.",
+   "title_en": "Turkish business groups warn of ‘Made in Türkiye’ response to EU",
+   "title_tr": "Turkish business groups warn of ‘Made in Türkiye’ response to EU",
+   "summary_en": "Türkiye’s leading business groups are stepping up pressure on the European Union to ensure it is not excluded from the bloc’s proposed “Made in Europe” framework, warning that such a move prompts Ankara to pursue reciprocal measures.",
+   "summary_tr": "Türkiye’s leading business groups are stepping up pressure on the European Union to ensure it is not excluded from the bloc’s proposed “Made in Europe” framework, warning that such a move prompts Ankara to pursue reciprocal measures.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -299,21 +299,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-22-334e48d128",
+   "id": "2026-12-23-663a41eeb0",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/erdogan-says-new-charter-must-shed-coup-residue-230842",
-     "title": "Erdoğan says new charter must shed ‘coup residue’"
+     "url": "https://www.hurriyetdailynews.com/turkish-business-groups-warn-of-made-in-turkiye-response-to-eu-230883",
+     "title": "Turkish business groups warn of ‘Made in Türkiye’ response to EU"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Kılıçdaroğlu meets reinstated mayor in Mardin",
-   "title_tr": "Kılıçdaroğlu meets reinstated mayor in Mardin",
-   "summary_en": "Opposition Republican People’s Party (CHP) leader Kemal Kılıçdaroğlu visited Mardin Mayor Ahmet Türk on Dec. 21, calling for an end to the practice of replacing elected mayors with government-appointed trustees.",
-   "summary_tr": "Opposition Republican People’s Party (CHP) leader Kemal Kılıçdaroğlu visited Mardin Mayor Ahmet Türk on Dec. 21, calling for an end to the practice of replacing elected mayors with government-appointed trustees.",
+   "title_en": "Main opposition to lobby for Türkiye’s inclusion into ‘Made in EU’",
+   "title_tr": "Main opposition to lobby for Türkiye’s inclusion into ‘Made in EU’",
+   "summary_en": "Main opposition New Party leader Özgür Özel said on Dec. 22 that his party will step up diplomatic efforts to secure Türkiye’s inclusion in the EU’s Made in Europe initiative, criticizing the government for delayed action to this end.",
+   "summary_tr": "Main opposition New Party leader Özgür Özel said on Dec. 22 that his party will step up diplomatic efforts to secure Türkiye’s inclusion in the EU’s Made in Europe initiative, criticizing the government for delayed action to this end.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -322,21 +322,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-22-b1fc52bf39",
+   "id": "2026-12-23-0f867b250e",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/kilicdaroglu-meets-reinstated-mayor-in-mardin-230839",
-     "title": "Kılıçdaroğlu meets reinstated mayor in Mardin"
+     "url": "https://www.hurriyetdailynews.com/main-opposition-to-lobby-for-turkiyes-inclusion-into-made-in-eu-230880",
+     "title": "Main opposition to lobby for Türkiye’s inclusion into ‘Made in EU’"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "California woman's Doctor Doom collection earns world record",
-   "title_tr": "California woman's Doctor Doom collection earns world record",
-   "summary_en": "A Marvel Comics fan from California earned a Guinness World Records title for her collection of 4,884 pieces of Doctor Doom memorabilia.",
-   "summary_tr": "A Marvel Comics fan from California earned a Guinness World Records title for her collection of 4,884 pieces of Doctor Doom memorabilia.",
+   "title_en": "Look: Owl attempts to grab chihuahua, crashes into parked car",
+   "title_tr": "Look: Owl attempts to grab chihuahua, crashes into parked car",
+   "summary_en": "Animal rescuers in Georgia were called out to help an owl that attempted to grab a chihuahua but instead wound up stuck in the front grille of a car.",
+   "summary_tr": "Animal rescuers in Georgia were called out to help an owl that attempted to grab a chihuahua but instead wound up stuck in the front grille of a car.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -345,21 +345,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-22-88b83d84f1",
+   "id": "2026-12-23-8c4399eb29",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/21/guinness-world-records-doctor-doom/2271797874500/",
-     "title": "California woman's Doctor Doom collection earns world record"
+     "url": "https://www.upi.com/Odd_News/2026/12/22/owl-chihuahua-front-grille-car-georgia/2041797954379/",
+     "title": "Look: Owl attempts to grab chihuahua, crashes into parked car"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Md. man collects his second big lottery prize in 4 years",
-   "title_tr": "Md. man collects his second big lottery prize in 4 years",
-   "summary_en": "A Maryland man collected a $50,000 prize from a scratch-off lottery ticket less than four years after winning $30,734 from another game.",
-   "summary_tr": "A Maryland man collected a $50,000 prize from a scratch-off lottery ticket less than four years after winning $30,734 from another game.",
+   "title_en": "Ohio woman's $100,000 lottery ticket was a birthday present",
+   "title_tr": "Ohio woman's $100,000 lottery ticket was a birthday present",
+   "summary_en": "An Ohio woman scored a $100,000 prize from a scratch-off lottery ticket she received as a birthday gift.",
+   "summary_tr": "An Ohio woman scored a $100,000 prize from a scratch-off lottery ticket she received as a birthday gift.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -368,21 +368,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-22-f35ab313c3",
+   "id": "2026-12-23-1f1a3c3057",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/21/lotto-maryland-lottery-second-big-win-four-years/4241797874031/",
-     "title": "Md. man collects his second big lottery prize in 4 years"
+     "url": "https://www.upi.com/Odd_News/2026/12/22/lotto-ohio-lottery-birthday-present/8611797953970/",
+     "title": "Ohio woman's $100,000 lottery ticket was a birthday present"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Neighborhood's Christmas tradition started with an abandoned toilet",
-   "title_tr": "Neighborhood's Christmas tradition started with an abandoned toilet",
-   "summary_en": "A Missouri neighborhood's unusual \"Magic Potty\" tradition has returned for a 10th year after starting with a forgotten portable toilet.",
-   "summary_tr": "A Missouri neighborhood's unusual \"Magic Potty\" tradition has returned for a 10th year after starting with a forgotten portable toilet.",
+   "title_en": "Watch: Loose pig dubbed 'Yogurt' by California deputies",
+   "title_tr": "Watch: Loose pig dubbed 'Yogurt' by California deputies",
+   "summary_en": "Authorities in California are trying to find the owner of a loose pig wandering in Bellflower, a city in Los Angeles County.",
+   "summary_tr": "Authorities in California are trying to find the owner of a loose pig wandering in Bellflower, a city in Los Angeles County.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -391,21 +391,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-22-d721592314",
+   "id": "2026-12-23-cb50305097",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/",
-     "title": "Neighborhood's Christmas tradition started with an abandoned toilet"
+     "url": "https://www.upi.com/Odd_News/2026/12/22/los-angeles-county-loose-pig-yogurt/5511797951939/",
+     "title": "Watch: Loose pig dubbed 'Yogurt' by California deputies"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Look: Second missing capybara recovered in Thailand",
-   "title_tr": "Look: Second missing capybara recovered in Thailand",
-   "summary_en": "An animal rescue group in Thailand said the second of two capybaras that escaped last week has been located and brought home.",
-   "summary_tr": "An animal rescue group in Thailand said the second of two capybaras that escaped last week has been located and brought home.",
+   "title_en": "Watch: Stranded dog rescued from canal bed in Texas",
+   "title_tr": "Watch: Stranded dog rescued from canal bed in Texas",
+   "summary_en": "Authorities in Texas rescued a basset hound that wandered into a canal bed and was unable to find his way out without help.",
+   "summary_tr": "Authorities in Texas rescued a basset hound that wandered into a canal bed and was unable to find his way out without help.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -414,21 +414,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-22-0a6f7896fb",
+   "id": "2026-12-23-fdcb8afea4",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/21/thailand-escaped-capybaras-found/3431797872419/",
-     "title": "Look: Second missing capybara recovered in Thailand"
+     "url": "https://www.upi.com/Odd_News/2026/12/22/el-paso-canal-bed-basset-hound/4901797951560/",
+     "title": "Watch: Stranded dog rescued from canal bed in Texas"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Watch: Man throws table tennis ball into a cup from 53 feet away",
-   "title_tr": "Watch: Man throws table tennis ball into a cup from 53 feet away",
-   "summary_en": "A serial record-breaker from Idaho said it took him 354 tries to throw a table tennis ball into a cup from a distance of nearly 53 feet away.",
-   "summary_tr": "A serial record-breaker from Idaho said it took him 354 tries to throw a table tennis ball into a cup from a distance of nearly 53 feet away.",
+   "title_en": "Watch: Deaf cat named Donut is the loudest in the world",
+   "title_tr": "Watch: Deaf cat named Donut is the loudest in the world",
+   "summary_en": "A British couple's deaf cat, named Donut, is officially the loudest in the world, with a meow that was officially measured at 82.7 decibels.",
+   "summary_tr": "A British couple's deaf cat, named Donut, is officially the loudest in the world, with a meow that was officially measured at 82.7 decibels.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -437,12 +437,12 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-22-2498f09a9d",
+   "id": "2026-12-23-21e5f1603c",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/21/guinness-world-records-david-rush-ping-pong-ball-cup-distance/1291797863254/",
-     "title": "Watch: Man throws table tennis ball into a cup from 53 feet away"
+     "url": "https://www.upi.com/Odd_News/2026/12/22/guinness-world-records-loudest-cat/8321797948063/",
+     "title": "Watch: Deaf cat named Donut is the loudest in the world"
     }
    ]
   }
