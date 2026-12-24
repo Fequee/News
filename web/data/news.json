@@ -1,7 +1,7 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-23T09:44:35.590795+00:00",
- "next_refresh": "2026-12-24T03:00:00+00:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T09:59:16.613463+00:00",
+ "next_refresh": "2026-12-25T03:00:00+00:00",
  "ai_summaries": false,
  "chaos": {
   "score": 5,
@@ -11,10 +11,10 @@
  "stories": [
   {
    "section": "world",
-   "title_en": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "title_tr": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "summary_en": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "summary_tr": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "title_en": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "title_tr": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "summary_en": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "summary_tr": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -23,21 +23,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-23-7531dd23c1",
+   "id": "2026-12-24-7f0a411641",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-     "title": "Trump confirms deal to sell historic property near White House to his library foundation"
+     "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+     "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "title_tr": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "summary_en": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "summary_tr": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "title_en": "US and China agree to extend trade truce by six months",
+   "title_tr": "US and China agree to extend trade truce by six months",
+   "summary_en": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "summary_tr": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -46,21 +46,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-23-d64a7f86b5",
+   "id": "2026-12-24-5ef70ff6e8",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "title": "US and China agree to extend trade truce by six months"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "title_tr": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "summary_en": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "summary_tr": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "title_en": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "title_tr": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "summary_en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "summary_tr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -69,21 +69,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-23-3df07e9a02",
+   "id": "2026-12-24-a2520e54bd",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire"
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-   "title_tr": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-   "summary_en": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-   "summary_tr": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+   "title_en": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "title_tr": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "summary_en": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+   "summary_tr": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -92,21 +92,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-23-1ebbbb48f0",
+   "id": "2026-12-24-e7d57849eb",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-     "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić"
+     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "title": "Severe weather sweeps across US on busiest travel day before Christmas"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-   "title_tr": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-   "summary_en": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-   "summary_tr": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+   "title_en": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+   "title_tr": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+   "summary_en": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+   "summary_tr": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -115,21 +115,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-23-6bfb9aea6f",
+   "id": "2026-12-24-ed47893dd7",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?"
+     "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+     "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-   "title_tr": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-   "summary_en": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-   "summary_tr": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+   "title_en": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "title_tr": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "summary_en": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+   "summary_tr": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -138,21 +138,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-23-e165bfb352",
+   "id": "2026-12-24-acc0127a9c",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return"
+     "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+     "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-   "title_tr": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-   "summary_en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-   "summary_tr": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+   "title_en": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "title_tr": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "summary_en": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+   "summary_tr": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -161,21 +161,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-23-101213cbec",
+   "id": "2026-12-24-d6c22989c1",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-     "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation"
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Eisenkot says Israel has no interest in making Türkiye an enemy",
-   "title_tr": "Eisenkot says Israel has no interest in making Türkiye an enemy",
-   "summary_en": "Israeli Prime Minister Gadi Eisenkot said it was not in Israel’s interest to turn Türkiye into an enemy but voiced concern over Ankara’s role in Syria following talks with U.S. President Donald Trump on Dec. 22.",
-   "summary_tr": "Israeli Prime Minister Gadi Eisenkot said it was not in Israel’s interest to turn Türkiye into an enemy but voiced concern over Ankara’s role in Syria following talks with U.S. President Donald Trump on Dec. 22.",
+   "title_en": "Türkiye moves to give up S-400s in bid for F-35s",
+   "title_tr": "Türkiye moves to give up S-400s in bid for F-35s",
+   "summary_en": "Efforts to lift U.S. sanctions and clear legal hurdles to an F-35 purchase could proceed in parallel once the transfer is complete, the Defense Ministry says.",
+   "summary_tr": "Efforts to lift U.S. sanctions and clear legal hurdles to an F-35 purchase could proceed in parallel once the transfer is complete, the Defense Ministry says.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -184,21 +184,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-23-38f0e70622",
+   "id": "2026-12-24-344e0c117a",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/eisenkot-says-israel-has-no-interest-in-making-turkiye-an-enemy-230912",
-     "title": "Eisenkot says Israel has no interest in making Türkiye an enemy"
+     "url": "https://www.hurriyetdailynews.com/turkiye-moves-to-give-up-s-400s-in-bid-for-f-35s-230954",
+     "title": "Türkiye moves to give up S-400s in bid for F-35s"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Türkiye, Saudi Arabia seek closer defense ties through joint production",
-   "title_tr": "Türkiye, Saudi Arabia seek closer defense ties through joint production",
-   "summary_en": "Türkiye and Saudi Arabia discussed opportunities for joint production and closer cooperation in the defense industry during a series of meetings in Ankara, Türkiye’s Defense Industries Agency said on Dec. 22.",
-   "summary_tr": "Türkiye and Saudi Arabia discussed opportunities for joint production and closer cooperation in the defense industry during a series of meetings in Ankara, Türkiye’s Defense Industries Agency said on Dec. 22.",
+   "title_en": "Türkiye’s 80 sites await UNESCO World Heritage listing",
+   "title_tr": "Türkiye’s 80 sites await UNESCO World Heritage listing",
+   "summary_en": "Across Türkiye, 80 heritage sites remain on UNESCO’s Tentative List as Istanbul prepares to host the World Heritage Committee’s 49th session from June 27 to July 7, 2027.",
+   "summary_tr": "Across Türkiye, 80 heritage sites remain on UNESCO’s Tentative List as Istanbul prepares to host the World Heritage Committee’s 49th session from June 27 to July 7, 2027.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -207,21 +207,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-23-12420a5c3e",
+   "id": "2026-12-24-8a12642b0d",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-saudi-arabia-seek-closer-defense-ties-through-joint-production-230898",
-     "title": "Türkiye, Saudi Arabia seek closer defense ties through joint production"
+     "url": "https://www.hurriyetdailynews.com/turkiyes-80-sites-await-unesco-world-heritage-listing-230917",
+     "title": "Türkiye’s 80 sites await UNESCO World Heritage listing"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Türkiye’s unmanned fighter jet fleet grows to five",
-   "title_tr": "Türkiye’s unmanned fighter jet fleet grows to five",
-   "summary_en": "Turkish defense company Baykar delivered two more Bayraktar Kızılelma unmanned fighter jets to Türkiye’s security forces on Dec. 22, bringing the number of aircraft in the country’s inventory to five.",
-   "summary_tr": "Turkish defense company Baykar delivered two more Bayraktar Kızılelma unmanned fighter jets to Türkiye’s security forces on Dec. 22, bringing the number of aircraft in the country’s inventory to five.",
+   "title_en": "Climbers spot elusive chamois at 3,000 meters in Tunceli",
+   "title_tr": "Climbers spot elusive chamois at 3,000 meters in Tunceli",
+   "summary_en": "High in the eastern province of Tunceli, mountaineers braving snowy summits at 3,000 meters are encountering rare chamois, the sure-footed goat-antelopes famed for navigating sheer cliffs.",
+   "summary_tr": "High in the eastern province of Tunceli, mountaineers braving snowy summits at 3,000 meters are encountering rare chamois, the sure-footed goat-antelopes famed for navigating sheer cliffs.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -230,21 +230,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-23-f55bf21131",
+   "id": "2026-12-24-b35443c9ab",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiyes-unmanned-fighter-jet-fleet-grows-to-five-230897",
-     "title": "Türkiye’s unmanned fighter jet fleet grows to five"
+     "url": "https://www.hurriyetdailynews.com/climbers-spot-elusive-chamois-at-3-000-meters-in-tunceli-230916",
+     "title": "Climbers spot elusive chamois at 3,000 meters in Tunceli"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Trump praises Türkiye’s regional role after Eisenkot talks",
-   "title_tr": "Trump praises Türkiye’s regional role after Eisenkot talks",
-   "summary_en": "U.S. President Donald Trump expressed optimism about relations between Türkiye and Israel on Dec. 22, praising President Recep Tayyip Erdoğan and Ankara’s role in Syria after his first meeting with Israeli Prime Minister Gadi Eisenkot.",
-   "summary_tr": "U.S. President Donald Trump expressed optimism about relations between Türkiye and Israel on Dec. 22, praising President Recep Tayyip Erdoğan and Ankara’s role in Syria after his first meeting with Israeli Prime Minister Gadi Eisenkot.",
+   "title_en": "Türkiye’s medical curriculum calls for early patient contact",
+   "title_tr": "Türkiye’s medical curriculum calls for early patient contact",
+   "summary_en": "Medical students in Türkiye would meet patients and gain exposure to scientific research from their first year of study under a new curriculum announced by Higher Education Board (YÖK) President Erol Özvar.",
+   "summary_tr": "Medical students in Türkiye would meet patients and gain exposure to scientific research from their first year of study under a new curriculum announced by Higher Education Board (YÖK) President Erol Özvar.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -253,21 +253,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-23-69c5d9c692",
+   "id": "2026-12-24-6e880c7af2",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/trump-praises-turkiyes-regional-role-after-eisenkot-talks-230896",
-     "title": "Trump praises Türkiye’s regional role after Eisenkot talks"
+     "url": "https://www.hurriyetdailynews.com/turkiyes-medical-curriculum-calls-for-early-patient-contact-230915",
+     "title": "Türkiye’s medical curriculum calls for early patient contact"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Türkiye condemns Houthi attacks on Saudi Arabia",
-   "title_tr": "Türkiye condemns Houthi attacks on Saudi Arabia",
-   "summary_en": "Türkiye has once again condemned Yemen-based Houthis over the group’s attacks against Saudi Arabia and Yemen and its targeting of civilians and civilian infrastructure in both countries.",
-   "summary_tr": "Türkiye has once again condemned Yemen-based Houthis over the group’s attacks against Saudi Arabia and Yemen and its targeting of civilians and civilian infrastructure in both countries.",
+   "title_en": "Türkiye’s holiday flower exports hit $15 million across 70 countries",
+   "title_tr": "Türkiye’s holiday flower exports hit $15 million across 70 countries",
+   "summary_en": "Working around the clock since early December, flower growers in the Mediterranean province of Antalya and across Türkiye have harvested, packed and shipped cut blooms to over 70 countries for the Christmas and New Year holidays.",
+   "summary_tr": "Working around the clock since early December, flower growers in the Mediterranean province of Antalya and across Türkiye have harvested, packed and shipped cut blooms to over 70 countries for the Christmas and New Year holidays.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -276,21 +276,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-23-4d63fcf701",
+   "id": "2026-12-24-f4e8186aec",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-condemns-houthi-attacks-on-saudi-arabia-230881",
-     "title": "Türkiye condemns Houthi attacks on Saudi Arabia"
+     "url": "https://www.hurriyetdailynews.com/turkiyes-holiday-flower-exports-hit-15-million-across-70-countries-230914",
+     "title": "Türkiye’s holiday flower exports hit $15 million across 70 countries"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Turkish business groups warn of ‘Made in Türkiye’ response to EU",
-   "title_tr": "Turkish business groups warn of ‘Made in Türkiye’ response to EU",
-   "summary_en": "Türkiye’s leading business groups are stepping up pressure on the European Union to ensure it is not excluded from the bloc’s proposed “Made in Europe” framework, warning that such a move prompts Ankara to pursue reciprocal measures.",
-   "summary_tr": "Türkiye’s leading business groups are stepping up pressure on the European Union to ensure it is not excluded from the bloc’s proposed “Made in Europe” framework, warning that such a move prompts Ankara to pursue reciprocal measures.",
+   "title_en": "AKP to present ‘Made in Turkic States’ proposal next week",
+   "title_tr": "AKP to present ‘Made in Turkic States’ proposal next week",
+   "summary_en": "The ruling Justice and Development Party (AKP) will submit a proposal for joint production and investment to the Organization of Turkic States (OTS) next week, party deputy leader Kürşad Zorlu said on Dec. 23.",
+   "summary_tr": "The ruling Justice and Development Party (AKP) will submit a proposal for joint production and investment to the Organization of Turkic States (OTS) next week, party deputy leader Kürşad Zorlu said on Dec. 23.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -299,21 +299,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-23-663a41eeb0",
+   "id": "2026-12-24-b8b70f3946",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkish-business-groups-warn-of-made-in-turkiye-response-to-eu-230883",
-     "title": "Turkish business groups warn of ‘Made in Türkiye’ response to EU"
+     "url": "https://www.hurriyetdailynews.com/akp-to-present-made-in-turkic-states-proposal-next-week-230943",
+     "title": "AKP to present ‘Made in Turkic States’ proposal next week"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Main opposition to lobby for Türkiye’s inclusion into ‘Made in EU’",
-   "title_tr": "Main opposition to lobby for Türkiye’s inclusion into ‘Made in EU’",
-   "summary_en": "Main opposition New Party leader Özgür Özel said on Dec. 22 that his party will step up diplomatic efforts to secure Türkiye’s inclusion in the EU’s Made in Europe initiative, criticizing the government for delayed action to this end.",
-   "summary_tr": "Main opposition New Party leader Özgür Özel said on Dec. 22 that his party will step up diplomatic efforts to secure Türkiye’s inclusion in the EU’s Made in Europe initiative, criticizing the government for delayed action to this end.",
+   "title_en": "Türkiye, Iraq reach preliminary deal on Development Road financing",
+   "title_tr": "Türkiye, Iraq reach preliminary deal on Development Road financing",
+   "summary_en": "Türkiye and Iraq have signed a preliminary agreement on how to finance the Development Road project, Iraqi Deputy Prime Minister Mohsen al-Mandalawi said on Dec. 23.",
+   "summary_tr": "Türkiye and Iraq have signed a preliminary agreement on how to finance the Development Road project, Iraqi Deputy Prime Minister Mohsen al-Mandalawi said on Dec. 23.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -322,21 +322,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-23-0f867b250e",
+   "id": "2026-12-24-f6674ba87c",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/main-opposition-to-lobby-for-turkiyes-inclusion-into-made-in-eu-230880",
-     "title": "Main opposition to lobby for Türkiye’s inclusion into ‘Made in EU’"
+     "url": "https://www.hurriyetdailynews.com/turkiye-iraq-reach-preliminary-deal-on-development-road-financing-230942",
+     "title": "Türkiye, Iraq reach preliminary deal on Development Road financing"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Look: Owl attempts to grab chihuahua, crashes into parked car",
-   "title_tr": "Look: Owl attempts to grab chihuahua, crashes into parked car",
-   "summary_en": "Animal rescuers in Georgia were called out to help an owl that attempted to grab a chihuahua but instead wound up stuck in the front grille of a car.",
-   "summary_tr": "Animal rescuers in Georgia were called out to help an owl that attempted to grab a chihuahua but instead wound up stuck in the front grille of a car.",
+   "title_en": "Look: Central Florida Zoo introduces Micco, second orphaned Florida panther",
+   "title_tr": "Look: Central Florida Zoo introduces Micco, second orphaned Florida panther",
+   "summary_en": "The Central Florida Zoo & Botanical Gardens in Sanford, Fla., is now home to Miccochoobe, a second orphaned Florida panther, who joins Peppercorn.",
+   "summary_tr": "The Central Florida Zoo & Botanical Gardens in Sanford, Fla., is now home to Miccochoobe, a second orphaned Florida panther, who joins Peppercorn.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -345,21 +345,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-23-8c4399eb29",
+   "id": "2026-12-24-a3ddb1d4b0",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/22/owl-chihuahua-front-grille-car-georgia/2041797954379/",
-     "title": "Look: Owl attempts to grab chihuahua, crashes into parked car"
+     "url": "https://www.upi.com/Odd_News/2026/12/23/florida-panther-zoo/1161798052654/",
+     "title": "Look: Central Florida Zoo introduces Micco, second orphaned Florida panther"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Ohio woman's $100,000 lottery ticket was a birthday present",
-   "title_tr": "Ohio woman's $100,000 lottery ticket was a birthday present",
-   "summary_en": "An Ohio woman scored a $100,000 prize from a scratch-off lottery ticket she received as a birthday gift.",
-   "summary_tr": "An Ohio woman scored a $100,000 prize from a scratch-off lottery ticket she received as a birthday gift.",
+   "title_en": "Kitten rescued after 24 hours stranded in tree",
+   "title_tr": "Kitten rescued after 24 hours stranded in tree",
+   "summary_en": "Firefighters in England responded to a neighborhood to rescue a young kitten that climbed high up in a tree and became stranded for over 24 hours.",
+   "summary_tr": "Firefighters in England responded to a neighborhood to rescue a young kitten that climbed high up in a tree and became stranded for over 24 hours.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -368,21 +368,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-23-1f1a3c3057",
+   "id": "2026-12-24-905e12e338",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/22/lotto-ohio-lottery-birthday-present/8611797953970/",
-     "title": "Ohio woman's $100,000 lottery ticket was a birthday present"
+     "url": "https://www.upi.com/Odd_News/2026/12/23/devon-and-somerset-taunton-kitten-tree/4271798038062/",
+     "title": "Kitten rescued after 24 hours stranded in tree"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Watch: Loose pig dubbed 'Yogurt' by California deputies",
-   "title_tr": "Watch: Loose pig dubbed 'Yogurt' by California deputies",
-   "summary_en": "Authorities in California are trying to find the owner of a loose pig wandering in Bellflower, a city in Los Angeles County.",
-   "summary_tr": "Authorities in California are trying to find the owner of a loose pig wandering in Bellflower, a city in Los Angeles County.",
+   "title_en": "Look: Calf's sinkhole rescue leads to underground cave discovery in Tenn.",
+   "title_tr": "Look: Calf's sinkhole rescue leads to underground cave discovery in Tenn.",
+   "summary_en": "A calf's unexpected trip into a Tennessee sinkhole led rescuers to an unexpected discovery: a previously-unknown underground cave system.",
+   "summary_tr": "A calf's unexpected trip into a Tennessee sinkhole led rescuers to an unexpected discovery: a previously-unknown underground cave system.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -391,21 +391,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-23-cb50305097",
+   "id": "2026-12-24-9fe24749de",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/22/los-angeles-county-loose-pig-yogurt/5511797951939/",
-     "title": "Watch: Loose pig dubbed 'Yogurt' by California deputies"
+     "url": "https://www.upi.com/Odd_News/2026/12/23/calf-rescue-sinkhole-cave-system/3791798033938/",
+     "title": "Look: Calf's sinkhole rescue leads to underground cave discovery in Tenn."
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Watch: Stranded dog rescued from canal bed in Texas",
-   "title_tr": "Watch: Stranded dog rescued from canal bed in Texas",
-   "summary_en": "Authorities in Texas rescued a basset hound that wandered into a canal bed and was unable to find his way out without help.",
-   "summary_tr": "Authorities in Texas rescued a basset hound that wandered into a canal bed and was unable to find his way out without help.",
+   "title_en": "Final and biggest supermoon of 2026 brightens night sky around the world",
+   "title_tr": "Final and biggest supermoon of 2026 brightens night sky around the world",
+   "summary_en": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+   "summary_tr": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -414,21 +414,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-23-fdcb8afea4",
+   "id": "2026-12-24-ed8e22876d",
    "sources": [
     {
-     "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/22/el-paso-canal-bed-basset-hound/4901797951560/",
-     "title": "Watch: Stranded dog rescued from canal bed in Texas"
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+     "title": "Final and biggest supermoon of 2026 brightens night sky around the world"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Watch: Deaf cat named Donut is the loudest in the world",
-   "title_tr": "Watch: Deaf cat named Donut is the loudest in the world",
-   "summary_en": "A British couple's deaf cat, named Donut, is officially the loudest in the world, with a meow that was officially measured at 82.7 decibels.",
-   "summary_tr": "A British couple's deaf cat, named Donut, is officially the loudest in the world, with a meow that was officially measured at 82.7 decibels.",
+   "title_en": "Severe weather threatens busy US holiday travel",
+   "title_tr": "Severe weather threatens busy US holiday travel",
+   "summary_en": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+   "summary_tr": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -437,12 +437,12 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-23-21e5f1603c",
+   "id": "2026-12-24-d71de3749b",
    "sources": [
     {
-     "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/22/guinness-world-records-loudest-cat/8321797948063/",
-     "title": "Watch: Deaf cat named Donut is the loudest in the world"
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+     "title": "Severe weather threatens busy US holiday travel"
     }
    ]
   }
