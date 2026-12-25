@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T10:04:16.826306+00:00",
+ "next_refresh": "2026-12-26T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "title_tr": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "summary_en": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "summary_tr": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-25-41a8603904",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "title_tr": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "summary_en": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "summary_tr": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-25-14c26cde58",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "title_tr": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "summary_en": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "summary_tr": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-25-b7e698f168",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "title": "Christmas Eve storms bring flight chaos and flood warnings to US"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "title_tr": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "summary_en": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+   "summary_tr": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-25-b75fdfd58d",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Demand for cash jumps in Canada after cyber-attack warning",
+   "title_tr": "Demand for cash jumps in Canada after cyber-attack warning",
+   "summary_en": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "summary_tr": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-25-b6f5e3af8c",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "title": "Demand for cash jumps in Canada after cyber-attack warning"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Belgium's king uses Christmas message to call for end to political crisis",
+   "title_tr": "Belgium's king uses Christmas message to call for end to political crisis",
+   "summary_en": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+   "summary_tr": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-25-f43ffdb9da",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+     "title": "Belgium's king uses Christmas message to call for end to political crisis"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "title_tr": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "summary_en": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+   "summary_tr": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-25-bca165aaa5",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "New KAAN prototype reaches 10,000 feet on maiden flight",
+   "title_tr": "New KAAN prototype reaches 10,000 feet on maiden flight",
+   "summary_en": "The latest prototype of Türkiye’s fifth-generation KAAN fighter jet reached an altitude of 10,000 feet and a speed of 230 knots during its 15-minute maiden flight on Dec. 24, defense industry chief Haluk Görgün said.",
+   "summary_tr": "The latest prototype of Türkiye’s fifth-generation KAAN fighter jet reached an altitude of 10,000 feet and a speed of 230 knots during its 15-minute maiden flight on Dec. 24, defense industry chief Haluk Görgün said.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-25-f3cfb713f6",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/new-kaan-prototype-reaches-10-000-feet-on-maiden-flight-230991",
+     "title": "New KAAN prototype reaches 10,000 feet on maiden flight"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye starts shipping S-400s to Indonesia, reports say",
+   "title_tr": "Türkiye starts shipping S-400s to Indonesia, reports say",
+   "summary_en": "Türkiye began shipping components of its Russian-made S-400 air defense systems to Indonesia on the evening of Dec. 24, Turkish media reported.",
+   "summary_tr": "Türkiye began shipping components of its Russian-made S-400 air defense systems to Indonesia on the evening of Dec. 24, Turkish media reported.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-25-1f3308cce1",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-starts-shipping-s-400s-to-indonesia-reports-say-230990",
+     "title": "Türkiye starts shipping S-400s to Indonesia, reports say"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "New KAAN fighter prototype makes maiden flight",
+   "title_tr": "New KAAN fighter prototype makes maiden flight",
+   "summary_en": "The P1 prototype of Türkiye’s domestically developed fifth-generation fighter jet KAAN completed its maiden flight in Ankara on Dec. 24.",
+   "summary_tr": "The P1 prototype of Türkiye’s domestically developed fifth-generation fighter jet KAAN completed its maiden flight in Ankara on Dec. 24.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-25-8a5b43016a",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/new-kaan-fighter-prototype-makes-maiden-flight-230984",
+     "title": "New KAAN fighter prototype makes maiden flight"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye sets sights on top 20 in LA 2028 Olympics",
+   "title_tr": "Türkiye sets sights on top 20 in LA 2028 Olympics",
+   "summary_en": "Türkiye is targeting a top-20 finish in the medal table at the Los Angeles 2028 Olympics after finishing the Paris 2024 Olympic Games in 64th place with eight medals, a senior official has said.",
+   "summary_tr": "Türkiye is targeting a top-20 finish in the medal table at the Los Angeles 2028 Olympics after finishing the Paris 2024 Olympic Games in 64th place with eight medals, a senior official has said.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-25-8822bb7440",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-sets-sights-on-top-20-in-la-2028-olympics-230983",
+     "title": "Türkiye sets sights on top 20 in LA 2028 Olympics"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Ankara to host Türkiye’s medical device manufacturing hub",
+   "title_tr": "Ankara to host Türkiye’s medical device manufacturing hub",
+   "summary_en": "The capital Ankara is set to host Türkiye’s new medical device manufacturing hub, with a 6,466-hectare area designated as the Türkiye Health Valley Industrial Zone under a presidential decree.",
+   "summary_tr": "The capital Ankara is set to host Türkiye’s new medical device manufacturing hub, with a 6,466-hectare area designated as the Türkiye Health Valley Industrial Zone under a presidential decree.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-25-01a3087185",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/ankara-to-host-turkiyes-medical-device-manufacturing-hub-230982",
+     "title": "Ankara to host Türkiye’s medical device manufacturing hub"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye unveils 5 candidates for word of year",
+   "title_tr": "Türkiye unveils 5 candidates for word of year",
+   "summary_en": "The Turkish Language Association (TDK) announced five candidates for its 2026 Word of the Year selection on Dec. 23, with the winner to be determined through a public vote.",
+   "summary_tr": "The Turkish Language Association (TDK) announced five candidates for its 2026 Word of the Year selection on Dec. 23, with the winner to be determined through a public vote.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-25-9f65e41978",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-unveils-5-candidates-for-word-of-year-230981",
+     "title": "Türkiye unveils 5 candidates for word of year"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Turkish eastern city pushes for hunting ban after backlash",
+   "title_tr": "Turkish eastern city pushes for hunting ban after backlash",
+   "summary_en": "Local authorities in Bingöl have called for a review of hunting tourism in the eastern province and a ban on hunting certain vulnerable species after footage of a Russian trophy hunter shooting a wild mountain goat sparked widespread public outrage.",
+   "summary_tr": "Local authorities in Bingöl have called for a review of hunting tourism in the eastern province and a ban on hunting certain vulnerable species after footage of a Russian trophy hunter shooting a wild mountain goat sparked widespread public outrage.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-25-91e537ae2c",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkish-eastern-city-pushes-for-hunting-ban-after-backlash-230980",
+     "title": "Turkish eastern city pushes for hunting ban after backlash"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: 'Poo Poo Pee Pee House' brings holiday levity to Minneapolis",
+   "title_tr": "Watch: 'Poo Poo Pee Pee House' brings holiday levity to Minneapolis",
+   "summary_en": "A Minnesota woman's annual humorous holiday display has earned her home an unusual nickname: \"The Poo Poo Pee Pee House.\"",
+   "summary_tr": "A Minnesota woman's annual humorous holiday display has earned her home an unusual nickname: \"The Poo Poo Pee Pee House.\"",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-25-ac0e64b580",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/24/minneapolis-christmas-poo-poo-pee-pee-house/3521798129845/",
+     "title": "Watch: 'Poo Poo Pee Pee House' brings holiday levity to Minneapolis"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "NORAD tracks Santa Claus' journey for a 71st year",
+   "title_tr": "NORAD tracks Santa Claus' journey for a 71st year",
+   "summary_en": "The North American Aerospace Defense Command, or NORAD, kicked off its 71st annual mission to track Santa Claus' journey across the globe.",
+   "summary_tr": "The North American Aerospace Defense Command, or NORAD, kicked off its 71st annual mission to track Santa Claus' journey across the globe.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-25-62e7418a07",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/24/norad-santa-tracker-live/2141798119139/",
+     "title": "NORAD tracks Santa Claus' journey for a 71st year"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Car mileage numbers earn Va. man a $100,000 lottery prize",
+   "title_tr": "Car mileage numbers earn Va. man a $100,000 lottery prize",
+   "summary_en": "A Virginia man used the mileage on his car when he chose his numbers for a Pick 5 lottery drawing and the digits earned him a $100,000 prize.",
+   "summary_tr": "A Virginia man used the mileage on his car when he chose his numbers for a Pick 5 lottery drawing and the digits earned him a $100,000 prize.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-25-28f6369ac5",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/24/lotto-virginia-lottery-mileage-pick-5/4181798118692/",
+     "title": "Car mileage numbers earn Va. man a $100,000 lottery prize"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Squirrel spotted eating slice of pizza in Ontario tree",
+   "title_tr": "Watch: Squirrel spotted eating slice of pizza in Ontario tree",
+   "summary_en": "An Ontario man captured video when he spotted a squirrel sitting in a tree and enjoying an unusual lunch -- an entire slice of pizza.",
+   "summary_tr": "An Ontario man captured video when he spotted a squirrel sitting in a tree and enjoying an unusual lunch -- an entire slice of pizza.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-25-bc2bc6150f",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/24/canada-squirrel-pizza-hamilton-ontario/9091798117721/",
+     "title": "Watch: Squirrel spotted eating slice of pizza in Ontario tree"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Japanese robot solves Rubik's cube in .081 seconds",
+   "title_tr": "Watch: Japanese robot solves Rubik's cube in .081 seconds",
+   "summary_en": "The Mitsubishi Electric Corporation recaptured a Guinness World Records title when its robot solved a Rubik's cube in .081 seconds.",
+   "summary_tr": "The Mitsubishi Electric Corporation recaptured a Guinness World Records title when its robot solved a Rubik's cube in .081 seconds.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-25-b13ecfc4e9",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/24/japan-guinness-world-records-robot-puzzle-cube/9321798117045/",
+     "title": "Watch: Japanese robot solves Rubik's cube in .081 seconds"
+    }
+   ]
+  }
+ ]
+}
