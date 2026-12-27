@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T09:36:56.868971+00:00",
- "next_refresh": "2026-12-27T03:00:00+00:00",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T09:58:26.618021+00:00",
+ "next_refresh": "2026-12-28T03:00:00+00:00",
  "ai_summaries": false,
  "chaos": {
   "score": 5,
@@ -11,10 +11,10 @@
  "stories": [
   {
    "section": "world",
-   "title_en": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "title_tr": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "summary_en": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-   "summary_tr": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "title_en": "Hezbollah's top military commander killed in Israeli air strike",
+   "title_tr": "Hezbollah's top military commander killed in Israeli air strike",
+   "summary_en": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "summary_tr": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -23,21 +23,90 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-26-05a0d75891",
+   "id": "2026-12-27-668a1404ec",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "title": "Hezbollah's top military commander killed in Israeli air strike"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "title_tr": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "summary_en": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "summary_tr": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-27-96af39270c",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "title_tr": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary_en": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "summary_tr": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-27-89ef7fbc1a",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "title_tr": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "summary_en": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "summary_tr": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-27-f4090c1984",
    "sources": [
     {
      "name": "BBC News",
      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "title": "Russia resumes strikes across Ukraine after ceasefire ends"
+     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "title_tr": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "summary_en": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "summary_tr": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "title_en": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "title_tr": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "summary_en": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "summary_tr": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -46,21 +115,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-26-242d116883",
+   "id": "2026-12-27-009a090926",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says"
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "China warns of global economic chaos over US chip law",
-   "title_tr": "China warns of global economic chaos over US chip law",
-   "summary_en": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "summary_tr": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "title_en": "Beirut flights to resume after street protests stopped air travel",
+   "title_tr": "Beirut flights to resume after street protests stopped air travel",
+   "summary_en": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "summary_tr": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -69,21 +138,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-26-017344086d",
+   "id": "2026-12-27-618034c988",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "title": "China warns of global economic chaos over US chip law"
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "title": "Beirut flights to resume after street protests stopped air travel"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "title_tr": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "summary_en": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-   "summary_tr": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+   "title_en": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "title_tr": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "summary_en": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+   "summary_tr": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -92,81 +161,81 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-26-38b7ca6c79",
+   "id": "2026-12-27-a8310554d1",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "title": "US storms leave thousands without power and travel disrupted on Christmas Day"
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert"
     }
    ]
   },
   {
-   "section": "world",
-   "title_en": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "title_tr": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "summary_en": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "summary_tr": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "section": "turkey",
+   "title_en": "Turkish Cyprus parties agree to form coalition government",
+   "title_tr": "Turkish Cyprus parties agree to form coalition government",
+   "summary_en": "The Republican Turkish Party (CTP) in Turkish Cyprus has approved forming a coalition government with the Social Democratic Party (TDP) following the Dec. 6 parliamentary elections.",
+   "summary_tr": "The Republican Turkish Party (CTP) in Turkish Cyprus has approved forming a coalition government with the Social Democratic Party (TDP) following the Dec. 6 parliamentary elections.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
    "gif_query": "thinking",
    "emoji": "📰",
    "tags": [
-    "world"
+    "turkey"
    ],
-   "id": "2026-12-26-e347d74cb3",
+   "id": "2026-12-27-13b83b7355",
    "sources": [
     {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg"
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkish-cyprus-parties-agree-to-form-coalition-government-231055",
+     "title": "Turkish Cyprus parties agree to form coalition government"
     }
    ]
   },
   {
-   "section": "world",
-   "title_en": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "title_tr": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "summary_en": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-   "summary_tr": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+   "section": "turkey",
+   "title_en": "Erdoğan unveils new projects for İzmir, vows ‘service mobilization’",
+   "title_tr": "Erdoğan unveils new projects for İzmir, vows ‘service mobilization’",
+   "summary_en": "President Recep Tayyip Erdoğan has unveiled a series of infrastructure, urban transformation and public investment projects for İzmir, pledging a new “service mobilization” for the western city following the transfer of its mayor to his ruling Justice and Development Party (AKP).",
+   "summary_tr": "President Recep Tayyip Erdoğan has unveiled a series of infrastructure, urban transformation and public investment projects for İzmir, pledging a new “service mobilization” for the western city following the transfer of its mayor to his ruling Justice and Development Party (AKP).",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
    "gif_query": "thinking",
    "emoji": "📰",
    "tags": [
-    "world"
+    "turkey"
    ],
-   "id": "2026-12-26-c4098bb552",
+   "id": "2026-12-27-f660e55cde",
    "sources": [
     {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence"
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/erdogan-unveils-housing-and-infrastructure-plans-for-izmir-231041",
+     "title": "Erdoğan unveils new projects for İzmir, vows ‘service mobilization’"
     }
    ]
   },
   {
-   "section": "world",
-   "title_en": "Harry Potter fans and critics give their verdicts on new TV show",
-   "title_tr": "Harry Potter fans and critics give their verdicts on new TV show",
-   "summary_en": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-   "summary_tr": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+   "section": "turkey",
+   "title_en": "Türkiye probes pricing at restaurant and coffee chains",
+   "title_tr": "Türkiye probes pricing at restaurant and coffee chains",
+   "summary_en": "Türkiye’s Competition Board has opened an investigation into 27 food and beverage companies over suspected restrictions on franchisees’ pricing decisions and possible coordination between rival businesses.",
+   "summary_tr": "Türkiye’s Competition Board has opened an investigation into 27 food and beverage companies over suspected restrictions on franchisees’ pricing decisions and possible coordination between rival businesses.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
    "gif_query": "thinking",
    "emoji": "📰",
    "tags": [
-    "world"
+    "turkey"
    ],
-   "id": "2026-12-26-e7f1dac307",
+   "id": "2026-12-27-3582c1f622",
    "sources": [
     {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-     "title": "Harry Potter fans and critics give their verdicts on new TV show"
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-probes-pricing-at-restaurant-and-coffee-chains-231040",
+     "title": "Türkiye probes pricing at restaurant and coffee chains"
     }
    ]
   },
@@ -184,7 +253,7 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-26-f6dfb63667",
+   "id": "2026-12-27-7bc352c84f",
    "sources": [
     {
      "name": "Hürriyet Daily News",
@@ -207,7 +276,7 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-26-f004bd7efa",
+   "id": "2026-12-27-9300fe9525",
    "sources": [
     {
      "name": "Hürriyet Daily News",
@@ -230,7 +299,7 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-26-87f43c57a9",
+   "id": "2026-12-27-610969bfd2",
    "sources": [
     {
      "name": "Hürriyet Daily News",
@@ -253,7 +322,7 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-26-773cf4598b",
+   "id": "2026-12-27-19cc7c7e1b",
    "sources": [
     {
      "name": "Hürriyet Daily News",
@@ -263,80 +332,11 @@
    ]
   },
   {
-   "section": "turkey",
-   "title_en": "Flu cases surge earlier than usual across Türkiye",
-   "title_tr": "Flu cases surge earlier than usual across Türkiye",
-   "summary_en": "An early rise in influenza cases across Türkiye is putting pressure on emergency departments and increasing hospital admissions, but the Health Ministry says this is not an epidemic.",
-   "summary_tr": "An early rise in influenza cases across Türkiye is putting pressure on emergency departments and increasing hospital admissions, but the Health Ministry says this is not an epidemic.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "turkey"
-   ],
-   "id": "2026-12-26-c39c63a775",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/flu-cases-surge-earlier-than-usual-across-turkiye-231018",
-     "title": "Flu cases surge earlier than usual across Türkiye"
-    }
-   ]
-  },
-  {
-   "section": "turkey",
-   "title_en": "Erdoğan discusses Gaza, Sudan with Guterres",
-   "title_tr": "Erdoğan discusses Gaza, Sudan with Guterres",
-   "summary_en": "President Recep Tayyip Erdoğan discussed the humanitarian crises in Gaza and Sudan with outgoing U.N. Secretary-General António Guterres in a phone call on Dec. 25.",
-   "summary_tr": "President Recep Tayyip Erdoğan discussed the humanitarian crises in Gaza and Sudan with outgoing U.N. Secretary-General António Guterres in a phone call on Dec. 25.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "turkey"
-   ],
-   "id": "2026-12-26-ed58b30e93",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/erdogan-discusses-gaza-sudan-with-guterres-231032",
-     "title": "Erdoğan discusses Gaza, Sudan with Guterres"
-    }
-   ]
-  },
-  {
-   "section": "turkey",
-   "title_en": "Türkiye champions ‘regional ownership’ through new alliances: Duran",
-   "title_tr": "Türkiye champions ‘regional ownership’ through new alliances: Duran",
-   "summary_en": "Türkiye emerged as a key regional player throughout 2026, hosting major international summits and assuming an active role in alliances, while promoting its approach of “regional ownership,” Communications Director Burhanettin Duran said on Dec. 25.",
-   "summary_tr": "Türkiye emerged as a key regional player throughout 2026, hosting major international summits and assuming an active role in alliances, while promoting its approach of “regional ownership,” Communications Director Burhanettin Duran said on Dec. 25.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "turkey"
-   ],
-   "id": "2026-12-26-4fbc76c723",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-champions-regional-ownership-through-new-alliances-duran-231030",
-     "title": "Türkiye champions ‘regional ownership’ through new alliances: Duran"
-    }
-   ]
-  },
-  {
    "section": "interesting",
-   "title_en": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "title_tr": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "summary_en": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-   "summary_tr": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+   "title_en": "Can putting away digital screens make for a happier life?",
+   "title_tr": "Can putting away digital screens make for a happier life?",
+   "summary_en": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+   "summary_tr": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -345,21 +345,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-26-0bc2451ef7",
+   "id": "2026-12-27-4ccdee7eea",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-     "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs"
+     "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+     "title": "Can putting away digital screens make for a happier life?"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "title_tr": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "summary_en": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "summary_tr": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "title_en": "US storm continues to disrupt holiday travel",
+   "title_tr": "US storm continues to disrupt holiday travel",
+   "summary_en": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+   "summary_tr": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -368,21 +368,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-26-696398bbb1",
+   "id": "2026-12-27-c76e74d40b",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-     "title": "Christmas Eve storms bring flight chaos and flood warnings to US"
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "title": "US storm continues to disrupt holiday travel"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "How the West's new animal arrivals are settling in",
-   "title_tr": "How the West's new animal arrivals are settling in",
-   "summary_en": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
-   "summary_tr": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+   "title_en": "New Manx scheme could pay landowners to help nature",
+   "title_tr": "New Manx scheme could pay landowners to help nature",
+   "summary_en": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+   "summary_tr": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -391,21 +391,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-26-c9b7eea921",
+   "id": "2026-12-27-f45e946ad8",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-     "title": "How the West's new animal arrivals are settling in"
+     "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+     "title": "New Manx scheme could pay landowners to help nature"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "German voice actors who fear being dubbed out of existence by AI",
-   "title_tr": "German voice actors who fear being dubbed out of existence by AI",
-   "summary_en": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-   "summary_tr": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "title_en": "Beavers and their baby create new wetland habitat",
+   "title_tr": "Beavers and their baby create new wetland habitat",
+   "summary_en": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+   "summary_tr": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -414,21 +414,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-26-f19a993d2c",
+   "id": "2026-12-27-659ff5e480",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-     "title": "German voice actors who fear being dubbed out of existence by AI"
+     "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+     "title": "Beavers and their baby create new wetland habitat"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
-   "title_tr": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
-   "summary_en": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile. For me, that means saying “cheese” for the 14th family photo and squealing “Oh, you shouldn’t have!” at the gifts people genuinely shouldn’t have. For my daughter, it means forcing a grin through a 10-hour minimum-wage shift in a cafe. Even when “Greg from the council” sends back his gingerbread matcha for being too spicy and tells her to “cheer up, it’s Christ",
-   "summary_tr": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile. For me, that means saying “cheese” for the 14th family photo and squealing “Oh, you shouldn’t have!” at the gifts people genuinely shouldn’t have. For my daughter, it means forcing a grin through a 10-hour minimum-wage shift in a cafe. Even when “Greg from the council” sends back his gingerbread matcha for being too spicy and tells her to “cheer up, it’s Christ",
+   "title_en": "Rise in rare bird sightings part of climate change",
+   "title_tr": "Rise in rare bird sightings part of climate change",
+   "summary_en": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+   "summary_tr": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -437,12 +437,12 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-26-e9bedc87ba",
+   "id": "2026-12-27-efba4d34e8",
    "sources": [
     {
-     "name": "Science | The Guardian",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
-     "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher"
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+     "title": "Rise in rare bird sightings part of climate change"
     }
    ]
   }

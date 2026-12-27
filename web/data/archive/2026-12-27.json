@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T09:58:26.618021+00:00",
+ "next_refresh": "2026-12-28T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "Hezbollah's top military commander killed in Israeli air strike",
+   "title_tr": "Hezbollah's top military commander killed in Israeli air strike",
+   "summary_en": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "summary_tr": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-27-668a1404ec",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "title": "Hezbollah's top military commander killed in Israeli air strike"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "title_tr": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "summary_en": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "summary_tr": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-27-96af39270c",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "title_tr": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary_en": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "summary_tr": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-27-89ef7fbc1a",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "title_tr": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "summary_en": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "summary_tr": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-27-f4090c1984",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "title_tr": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "summary_en": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "summary_tr": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-27-009a090926",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Beirut flights to resume after street protests stopped air travel",
+   "title_tr": "Beirut flights to resume after street protests stopped air travel",
+   "summary_en": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "summary_tr": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-27-618034c988",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "title": "Beirut flights to resume after street protests stopped air travel"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "title_tr": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "summary_en": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+   "summary_tr": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-27-a8310554d1",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Turkish Cyprus parties agree to form coalition government",
+   "title_tr": "Turkish Cyprus parties agree to form coalition government",
+   "summary_en": "The Republican Turkish Party (CTP) in Turkish Cyprus has approved forming a coalition government with the Social Democratic Party (TDP) following the Dec. 6 parliamentary elections.",
+   "summary_tr": "The Republican Turkish Party (CTP) in Turkish Cyprus has approved forming a coalition government with the Social Democratic Party (TDP) following the Dec. 6 parliamentary elections.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-27-13b83b7355",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkish-cyprus-parties-agree-to-form-coalition-government-231055",
+     "title": "Turkish Cyprus parties agree to form coalition government"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Erdoğan unveils new projects for İzmir, vows ‘service mobilization’",
+   "title_tr": "Erdoğan unveils new projects for İzmir, vows ‘service mobilization’",
+   "summary_en": "President Recep Tayyip Erdoğan has unveiled a series of infrastructure, urban transformation and public investment projects for İzmir, pledging a new “service mobilization” for the western city following the transfer of its mayor to his ruling Justice and Development Party (AKP).",
+   "summary_tr": "President Recep Tayyip Erdoğan has unveiled a series of infrastructure, urban transformation and public investment projects for İzmir, pledging a new “service mobilization” for the western city following the transfer of its mayor to his ruling Justice and Development Party (AKP).",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-27-f660e55cde",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/erdogan-unveils-housing-and-infrastructure-plans-for-izmir-231041",
+     "title": "Erdoğan unveils new projects for İzmir, vows ‘service mobilization’"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye probes pricing at restaurant and coffee chains",
+   "title_tr": "Türkiye probes pricing at restaurant and coffee chains",
+   "summary_en": "Türkiye’s Competition Board has opened an investigation into 27 food and beverage companies over suspected restrictions on franchisees’ pricing decisions and possible coordination between rival businesses.",
+   "summary_tr": "Türkiye’s Competition Board has opened an investigation into 27 food and beverage companies over suspected restrictions on franchisees’ pricing decisions and possible coordination between rival businesses.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-27-3582c1f622",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-probes-pricing-at-restaurant-and-coffee-chains-231040",
+     "title": "Türkiye probes pricing at restaurant and coffee chains"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "The homegrown technology behind Türkiye’s KAAN fighter jet",
+   "title_tr": "The homegrown technology behind Türkiye’s KAAN fighter jet",
+   "summary_en": "Computers developed by Turkish engineers manage the engines of Türkiye’s KAAN fighter jet, process radar data and generate images for the pilot’s helmet-mounted display.",
+   "summary_tr": "Computers developed by Turkish engineers manage the engines of Türkiye’s KAAN fighter jet, process radar data and generate images for the pilot’s helmet-mounted display.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-27-7bc352c84f",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/the-homegrown-technology-behind-turkiyes-kaan-fighter-jet-231035",
+     "title": "The homegrown technology behind Türkiye’s KAAN fighter jet"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Erzurum to bring 50 reindeer from Finland to Palandöken",
+   "title_tr": "Erzurum to bring 50 reindeer from Finland to Palandöken",
+   "summary_en": "Authorities in Türkiye’s eastern province of Erzurum plan to fly 50 reindeer from Finland to Palandöken Ski Resort to expand winter tourism as permit talks continue with the Agriculture and Forestry Ministry.",
+   "summary_tr": "Authorities in Türkiye’s eastern province of Erzurum plan to fly 50 reindeer from Finland to Palandöken Ski Resort to expand winter tourism as permit talks continue with the Agriculture and Forestry Ministry.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-27-9300fe9525",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/erzurum-to-bring-50-reindeer-from-finland-to-palandoken-231022",
+     "title": "Erzurum to bring 50 reindeer from Finland to Palandöken"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "AI, falling enrollment threaten Turkish universities",
+   "title_tr": "AI, falling enrollment threaten Turkish universities",
+   "summary_en": "Türkiye’s universities could face closures and “ghost campuses” without reform as artificial intelligence transforms education and the youth population shrinks, think tank Enstitü Sosyal said Dec. 24.",
+   "summary_tr": "Türkiye’s universities could face closures and “ghost campuses” without reform as artificial intelligence transforms education and the youth population shrinks, think tank Enstitü Sosyal said Dec. 24.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-27-610969bfd2",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/ai-falling-enrollment-threaten-turkish-universities-231020",
+     "title": "AI, falling enrollment threaten Turkish universities"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Seven Black Sea provinces plan joint tourism route",
+   "title_tr": "Seven Black Sea provinces plan joint tourism route",
+   "summary_en": "Seven provinces in Türkiye’s western Black Sea region are developing a joint tourism route to draw more visitors and increase overnight stays.",
+   "summary_tr": "Seven provinces in Türkiye’s western Black Sea region are developing a joint tourism route to draw more visitors and increase overnight stays.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-27-19cc7c7e1b",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/seven-black-sea-provinces-plan-joint-tourism-route-231019",
+     "title": "Seven Black Sea provinces plan joint tourism route"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Can putting away digital screens make for a happier life?",
+   "title_tr": "Can putting away digital screens make for a happier life?",
+   "summary_en": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+   "summary_tr": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-27-4ccdee7eea",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+     "title": "Can putting away digital screens make for a happier life?"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "US storm continues to disrupt holiday travel",
+   "title_tr": "US storm continues to disrupt holiday travel",
+   "summary_en": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+   "summary_tr": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-27-c76e74d40b",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "title": "US storm continues to disrupt holiday travel"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "New Manx scheme could pay landowners to help nature",
+   "title_tr": "New Manx scheme could pay landowners to help nature",
+   "summary_en": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+   "summary_tr": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-27-f45e946ad8",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+     "title": "New Manx scheme could pay landowners to help nature"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Beavers and their baby create new wetland habitat",
+   "title_tr": "Beavers and their baby create new wetland habitat",
+   "summary_en": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+   "summary_tr": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-27-659ff5e480",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+     "title": "Beavers and their baby create new wetland habitat"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Rise in rare bird sightings part of climate change",
+   "title_tr": "Rise in rare bird sightings part of climate change",
+   "summary_en": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+   "summary_tr": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-27-efba4d34e8",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+     "title": "Rise in rare bird sightings part of climate change"
+    }
+   ]
+  }
+ ]
+}
