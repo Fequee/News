@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T10:40:07.854546+00:00",
+ "next_refresh": "2026-12-30T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "title_tr": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "summary_en": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+   "summary_tr": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-29-0de07e06e4",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+     "title": "Democrats push war powers measure after Trump's strikes on Cuba"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "title_tr": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "summary_en": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+   "summary_tr": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-29-ba99a6998d",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Putin admits Russian cruise missile entered Finnish airspace",
+   "title_tr": "Putin admits Russian cruise missile entered Finnish airspace",
+   "summary_en": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+   "summary_tr": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-29-fbd3dcb0bb",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+     "title": "Putin admits Russian cruise missile entered Finnish airspace"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "title_tr": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "summary_en": "One survivor was recovered after the plane came down on Monday, authorities say.",
+   "summary_tr": "One survivor was recovered after the plane came down on Monday, authorities say.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-29-7c50bad537",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+     "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "title_tr": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "summary_en": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "summary_tr": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-29-5cda9d6745",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "title_tr": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "summary_en": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+   "summary_tr": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-29-3a35ce896c",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+     "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Serbia's student-led movement declares victory in presidential election",
+   "title_tr": "Serbia's student-led movement declares victory in presidential election",
+   "summary_en": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "summary_tr": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-29-45765ec74e",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "title": "Serbia's student-led movement declares victory in presidential election"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Drone washed ashore in Sakarya sent to Ankara for review",
+   "title_tr": "Drone washed ashore in Sakarya sent to Ankara for review",
+   "summary_en": "An unmanned aerial vehicle (UAV) that washed ashore on the Black Sea coast in the northwestern province of Sakarya’s Kocaali district was transported to Ankara on Dec. 28 for a thorough inspection to identify its origin.",
+   "summary_tr": "An unmanned aerial vehicle (UAV) that washed ashore on the Black Sea coast in the northwestern province of Sakarya’s Kocaali district was transported to Ankara on Dec. 28 for a thorough inspection to identify its origin.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-29-a3e25f011a",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/drone-washed-ashore-in-sakarya-sent-to-ankara-for-review-231141",
+     "title": "Drone washed ashore in Sakarya sent to Ankara for review"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye establishes council to prevent workplace accidents",
+   "title_tr": "Türkiye establishes council to prevent workplace accidents",
+   "summary_en": "Türkiye has established a National Occupational Health and Safety Council through a presidential circular published in the Official Gazette, aiming to prevent workplace accidents and occupational diseases and ensure healthy and safe work environments.",
+   "summary_tr": "Türkiye has established a National Occupational Health and Safety Council through a presidential circular published in the Official Gazette, aiming to prevent workplace accidents and occupational diseases and ensure healthy and safe work environments.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-29-c44715891c",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-establishes-council-to-prevent-workplace-accidents-231123",
+     "title": "Türkiye establishes council to prevent workplace accidents"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye’s zero-waste drive generates 365 bln liras over 9 years",
+   "title_tr": "Türkiye’s zero-waste drive generates 365 bln liras over 9 years",
+   "summary_en": "Türkiye’s Zero Waste Project has added 365 billion Turkish Liras ($7.1 billion) to the economy since 2017 by cutting waste and recycling nationwide, the Environment, Urbanization and Climate Change Ministry data has shown.",
+   "summary_tr": "Türkiye’s Zero Waste Project has added 365 billion Turkish Liras ($7.1 billion) to the economy since 2017 by cutting waste and recycling nationwide, the Environment, Urbanization and Climate Change Ministry data has shown.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-29-893bc83322",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiyes-zero-waste-drive-generates-365-bln-liras-over-9-years-231107",
+     "title": "Türkiye’s zero-waste drive generates 365 bln liras over 9 years"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye plans ecotourism at Nemrut Caldera",
+   "title_tr": "Türkiye plans ecotourism at Nemrut Caldera",
+   "summary_en": "Officials in Türkiye’s eastern province of Bitlis plan to open Nemrut Caldera National Park to nature tourism while protecting its ecology, Governor Ahmet Dilsiz said on Dec. 28.",
+   "summary_tr": "Officials in Türkiye’s eastern province of Bitlis plan to open Nemrut Caldera National Park to nature tourism while protecting its ecology, Governor Ahmet Dilsiz said on Dec. 28.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-29-e0ad7f665d",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-plans-ecotourism-at-nemrut-caldera-231106",
+     "title": "Türkiye plans ecotourism at Nemrut Caldera"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Crews install container homes for quake-hit Van residents",
+   "title_tr": "Crews install container homes for quake-hit Van residents",
+   "summary_en": "Teams are setting up container homes for quake-hit residents in the eastern province of Van, where a new magnitude 4.4 earthquake struck the Muradiye district on Dec. 28.",
+   "summary_tr": "Teams are setting up container homes for quake-hit residents in the eastern province of Van, where a new magnitude 4.4 earthquake struck the Muradiye district on Dec. 28.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-29-0e30cc9c55",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/crews-install-container-homes-for-quake-hit-van-residents-231105",
+     "title": "Crews install container homes for quake-hit Van residents"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Violations at Istanbul zoo trigger order to move animals",
+   "title_tr": "Violations at Istanbul zoo trigger order to move animals",
+   "summary_en": "Türkiye’s wildlife authority said on Dec. 27 it has ordered animal transfers from Istanbul’s Aslan Park zoo after inspectors found regulatory violations following public backlash over footage of big cats pacing in cramped enclosures.",
+   "summary_tr": "Türkiye’s wildlife authority said on Dec. 27 it has ordered animal transfers from Istanbul’s Aslan Park zoo after inspectors found regulatory violations following public backlash over footage of big cats pacing in cramped enclosures.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-29-c768db5e69",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/violations-at-istanbul-zoo-trigger-order-to-move-animals-231104",
+     "title": "Violations at Istanbul zoo trigger order to move animals"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Fish farmers break ice to harvest trout at minus 20 degrees in Türkiye",
+   "title_tr": "Fish farmers break ice to harvest trout at minus 20 degrees in Türkiye",
+   "summary_en": "Fish farmers in the eastern province of Erzincan are breaking ice with boats to harvest trout for Turkish salmon production as air temperatures at Tercan Dam Lake drop to minus 20 degrees Celsius.",
+   "summary_tr": "Fish farmers in the eastern province of Erzincan are breaking ice with boats to harvest trout for Turkish salmon production as air temperatures at Tercan Dam Lake drop to minus 20 degrees Celsius.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-29-f525888b97",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/fish-farmers-break-ice-to-harvest-trout-at-minus-20-degrees-in-turkiye-231103",
+     "title": "Fish farmers break ice to harvest trout at minus 20 degrees in Türkiye"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Letter mailed in 1967 finally arrives at Toronto address",
+   "title_tr": "Letter mailed in 1967 finally arrives at Toronto address",
+   "summary_en": "Employees at a bedding store in Toronto were left baffled when a letter mailed in 1967 arrived at the shop earlier this month.",
+   "summary_tr": "Employees at a bedding store in Toronto were left baffled when a letter mailed in 1967 arrived at the shop earlier this month.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-29-137ffc52b0",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/28/canada-toronto-letter-1967-late-delivery/6101798474691/",
+     "title": "Letter mailed in 1967 finally arrives at Toronto address"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Routine gas station stop leads to $500,000 lottery prize",
+   "title_tr": "Routine gas station stop leads to $500,000 lottery prize",
+   "summary_en": "An Ohio man said what began as a routine stop at a gas station ended with a $500,000 prize from a scratch-off lottery ticket.",
+   "summary_tr": "An Ohio man said what began as a routine stop at a gas station ended with a $500,000 prize from a scratch-off lottery ticket.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-29-7f9bd81d18",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/28/lotto-ohio-lottery-gas-station-stop/6491798470174/",
+     "title": "Routine gas station stop leads to $500,000 lottery prize"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Look: Stranded dolphin rescued from beach in England",
+   "title_tr": "Look: Stranded dolphin rescued from beach in England",
+   "summary_en": "Maritime rescuers in Britain came to the rescue of a stranded dolphin found on a River Dee beach in Merseyside, England.",
+   "summary_tr": "Maritime rescuers in Britain came to the rescue of a stranded dolphin found on a River Dee beach in Merseyside, England.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-29-1dc99e6d08",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/28/RNLI-Hoylake-dolphin-beach-rescue/4041798468906/",
+     "title": "Look: Stranded dolphin rescued from beach in England"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Look: Dog rescued from abandoned well in New Jersey",
+   "title_tr": "Look: Dog rescued from abandoned well in New Jersey",
+   "summary_en": "Firefighters in New Jersey came to the rescue of a dog that went walking in a field and fell into a 40-foot-deep abandoned well.",
+   "summary_tr": "Firefighters in New Jersey came to the rescue of a dog that went walking in a field and fell into a 40-foot-deep abandoned well.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-29-5b91e30d95",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/28/dog-well-Chester-New-Jersey-rescue/9561798467118/",
+     "title": "Look: Dog rescued from abandoned well in New Jersey"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Swimming elephant rescued from the sea in Sri Lanka",
+   "title_tr": "Watch: Swimming elephant rescued from the sea in Sri Lanka",
+   "summary_en": "The Sri Lanka Navy conducted an unusual rescue operation involving an elephant that wandered out to sea and was struggling to remain afloat.",
+   "summary_tr": "The Sri Lanka Navy conducted an unusual rescue operation involving an elephant that wandered out to sea and was struggling to remain afloat.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-29-60d8557d61",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/28/srilanka-elephant-rescue-sri-lanka-navy/4301798465616/",
+     "title": "Watch: Swimming elephant rescued from the sea in Sri Lanka"
+    }
+   ]
+  }
+ ]
+}
