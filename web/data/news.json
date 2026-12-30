@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T10:40:07.854546+00:00",
- "next_refresh": "2026-12-30T03:00:00+00:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T10:28:42.639509+00:00",
+ "next_refresh": "2026-12-31T03:00:00+00:00",
  "ai_summaries": false,
  "chaos": {
   "score": 5,
@@ -11,10 +11,10 @@
  "stories": [
   {
    "section": "world",
-   "title_en": "Democrats push war powers measure after Trump's strikes on Cuba",
-   "title_tr": "Democrats push war powers measure after Trump's strikes on Cuba",
-   "summary_en": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-   "summary_tr": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+   "title_en": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "title_tr": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "summary_en": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+   "summary_tr": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -23,21 +23,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-29-0de07e06e4",
+   "id": "2026-12-30-9f933ff9b3",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-     "title": "Democrats push war powers measure after Trump's strikes on Cuba"
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says US talking to Cuba 'on daily basis' after strikes"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "title_tr": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "summary_en": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-   "summary_tr": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+   "title_en": "Cuba backlash puts distance between US and European allies",
+   "title_tr": "Cuba backlash puts distance between US and European allies",
+   "summary_en": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "summary_tr": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -46,21 +46,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-29-ba99a6998d",
+   "id": "2026-12-30-6eda0e24eb",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh"
+     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+     "title": "Cuba backlash puts distance between US and European allies"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Putin admits Russian cruise missile entered Finnish airspace",
-   "title_tr": "Putin admits Russian cruise missile entered Finnish airspace",
-   "summary_en": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-   "summary_tr": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+   "title_en": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "title_tr": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "summary_en": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+   "summary_tr": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -69,21 +69,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-29-fbd3dcb0bb",
+   "id": "2026-12-30-b2bc27132a",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-     "title": "Putin admits Russian cruise missile entered Finnish airspace"
+     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+     "title": "Cubans tell of anxiety and fears over what could follow US strikes"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "title_tr": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "summary_en": "One survivor was recovered after the plane came down on Monday, authorities say.",
-   "summary_tr": "One survivor was recovered after the plane came down on Monday, authorities say.",
+   "title_en": "Google says cutting-edge AI code stolen in Christmas hack",
+   "title_tr": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary_en": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "summary_tr": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -92,21 +92,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-29-7c50bad537",
+   "id": "2026-12-30-b2963a42b3",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-     "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport"
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "title": "Google says cutting-edge AI code stolen in Christmas hack"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "title_tr": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "summary_en": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-   "summary_tr": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "title_en": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+   "title_tr": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+   "summary_en": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+   "summary_tr": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -115,21 +115,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-29-5cda9d6745",
+   "id": "2026-12-30-6141382e85",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
+     "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+     "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-   "title_tr": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-   "summary_en": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-   "summary_tr": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+   "title_en": "The end of the world? Why some experts are worried - and others aren't",
+   "title_tr": "The end of the world? Why some experts are worried - and others aren't",
+   "summary_en": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "summary_tr": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -138,21 +138,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-29-3a35ce896c",
+   "id": "2026-12-30-4bddcf9691",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-     "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly"
+     "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+     "title": "The end of the world? Why some experts are worried - and others aren't"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Serbia's student-led movement declares victory in presidential election",
-   "title_tr": "Serbia's student-led movement declares victory in presidential election",
-   "summary_en": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "summary_tr": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "title_en": "Four dead after storms in US northeast as West Coast braces for severe weather",
+   "title_tr": "Four dead after storms in US northeast as West Coast braces for severe weather",
+   "summary_en": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "summary_tr": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -161,21 +161,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-29-45765ec74e",
+   "id": "2026-12-30-329336698d",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-     "title": "Serbia's student-led movement declares victory in presidential election"
+     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+     "title": "Four dead after storms in US northeast as West Coast braces for severe weather"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Drone washed ashore in Sakarya sent to Ankara for review",
-   "title_tr": "Drone washed ashore in Sakarya sent to Ankara for review",
-   "summary_en": "An unmanned aerial vehicle (UAV) that washed ashore on the Black Sea coast in the northwestern province of Sakarya’s Kocaali district was transported to Ankara on Dec. 28 for a thorough inspection to identify its origin.",
-   "summary_tr": "An unmanned aerial vehicle (UAV) that washed ashore on the Black Sea coast in the northwestern province of Sakarya’s Kocaali district was transported to Ankara on Dec. 28 for a thorough inspection to identify its origin.",
+   "title_en": "Van quake reconstruction to begin in spring: Minister",
+   "title_tr": "Van quake reconstruction to begin in spring: Minister",
+   "summary_en": "Authorities will begin construction of permanent homes for residents affected by earthquakes in the eastern province of Van next spring and aim to hand over the keys starting in September 2027, Interior Minister Mustafa Çiftçi said on Dec. 29.",
+   "summary_tr": "Authorities will begin construction of permanent homes for residents affected by earthquakes in the eastern province of Van next spring and aim to hand over the keys starting in September 2027, Interior Minister Mustafa Çiftçi said on Dec. 29.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -184,21 +184,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-29-a3e25f011a",
+   "id": "2026-12-30-9c83b291fd",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/drone-washed-ashore-in-sakarya-sent-to-ankara-for-review-231141",
-     "title": "Drone washed ashore in Sakarya sent to Ankara for review"
+     "url": "https://www.hurriyetdailynews.com/van-quake-reconstruction-to-begin-in-spring-minister-231190",
+     "title": "Van quake reconstruction to begin in spring: Minister"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Türkiye establishes council to prevent workplace accidents",
-   "title_tr": "Türkiye establishes council to prevent workplace accidents",
-   "summary_en": "Türkiye has established a National Occupational Health and Safety Council through a presidential circular published in the Official Gazette, aiming to prevent workplace accidents and occupational diseases and ensure healthy and safe work environments.",
-   "summary_tr": "Türkiye has established a National Occupational Health and Safety Council through a presidential circular published in the Official Gazette, aiming to prevent workplace accidents and occupational diseases and ensure healthy and safe work environments.",
+   "title_en": "Türkiye confirms S-400s have left the country",
+   "title_tr": "Türkiye confirms S-400s have left the country",
+   "summary_en": "Türkiye’s Russian-made S-400 air defense systems have left the country, the Defense Ministry announced on Dec. 30, as Ankara seeks to rejoin the U.S.-led F-35 fighter jet program.",
+   "summary_tr": "Türkiye’s Russian-made S-400 air defense systems have left the country, the Defense Ministry announced on Dec. 30, as Ankara seeks to rejoin the U.S.-led F-35 fighter jet program.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -207,21 +207,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-29-c44715891c",
+   "id": "2026-12-30-d5b5f578ae",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-establishes-council-to-prevent-workplace-accidents-231123",
-     "title": "Türkiye establishes council to prevent workplace accidents"
+     "url": "https://www.hurriyetdailynews.com/turkiye-confirms-s-400s-have-left-the-country-231187",
+     "title": "Türkiye confirms S-400s have left the country"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Türkiye’s zero-waste drive generates 365 bln liras over 9 years",
-   "title_tr": "Türkiye’s zero-waste drive generates 365 bln liras over 9 years",
-   "summary_en": "Türkiye’s Zero Waste Project has added 365 billion Turkish Liras ($7.1 billion) to the economy since 2017 by cutting waste and recycling nationwide, the Environment, Urbanization and Climate Change Ministry data has shown.",
-   "summary_tr": "Türkiye’s Zero Waste Project has added 365 billion Turkish Liras ($7.1 billion) to the economy since 2017 by cutting waste and recycling nationwide, the Environment, Urbanization and Climate Change Ministry data has shown.",
+   "title_en": "Türkiye to introduce risk-based inspections for hospitals",
+   "title_tr": "Türkiye to introduce risk-based inspections for hospitals",
+   "summary_en": "Türkiye will introduce a risk-based inspection system for public, university and private healthcare facilities from Jan. 1, 2027, under a new regulation published in the Official Gazette by the Health Ministry.",
+   "summary_tr": "Türkiye will introduce a risk-based inspection system for public, university and private healthcare facilities from Jan. 1, 2027, under a new regulation published in the Official Gazette by the Health Ministry.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -230,21 +230,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-29-893bc83322",
+   "id": "2026-12-30-4cccba4f39",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiyes-zero-waste-drive-generates-365-bln-liras-over-9-years-231107",
-     "title": "Türkiye’s zero-waste drive generates 365 bln liras over 9 years"
+     "url": "https://www.hurriyetdailynews.com/turkiye-to-introduce-risk-based-inspections-for-hospitals-231159",
+     "title": "Türkiye to introduce risk-based inspections for hospitals"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Türkiye plans ecotourism at Nemrut Caldera",
-   "title_tr": "Türkiye plans ecotourism at Nemrut Caldera",
-   "summary_en": "Officials in Türkiye’s eastern province of Bitlis plan to open Nemrut Caldera National Park to nature tourism while protecting its ecology, Governor Ahmet Dilsiz said on Dec. 28.",
-   "summary_tr": "Officials in Türkiye’s eastern province of Bitlis plan to open Nemrut Caldera National Park to nature tourism while protecting its ecology, Governor Ahmet Dilsiz said on Dec. 28.",
+   "title_en": "Trabzon names street after Egyptian football star Mohamed Salah",
+   "title_tr": "Trabzon names street after Egyptian football star Mohamed Salah",
+   "summary_en": "A street in Türkiye’s northeastern province of Trabzon has been renamed after Egyptian football star Mohamed Salah, following a unanimous decision by the municipal council in Yomra district, where the Trabzonspor player resides.",
+   "summary_tr": "A street in Türkiye’s northeastern province of Trabzon has been renamed after Egyptian football star Mohamed Salah, following a unanimous decision by the municipal council in Yomra district, where the Trabzonspor player resides.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -253,21 +253,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-29-e0ad7f665d",
+   "id": "2026-12-30-8aa75529b5",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-plans-ecotourism-at-nemrut-caldera-231106",
-     "title": "Türkiye plans ecotourism at Nemrut Caldera"
+     "url": "https://www.hurriyetdailynews.com/trabzon-names-street-after-egyptian-football-star-mohamed-salah-231158",
+     "title": "Trabzon names street after Egyptian football star Mohamed Salah"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Crews install container homes for quake-hit Van residents",
-   "title_tr": "Crews install container homes for quake-hit Van residents",
-   "summary_en": "Teams are setting up container homes for quake-hit residents in the eastern province of Van, where a new magnitude 4.4 earthquake struck the Muradiye district on Dec. 28.",
-   "summary_tr": "Teams are setting up container homes for quake-hit residents in the eastern province of Van, where a new magnitude 4.4 earthquake struck the Muradiye district on Dec. 28.",
+   "title_en": "Istanbul steps up security ahead of New Year’s celebrations",
+   "title_tr": "Istanbul steps up security ahead of New Year’s celebrations",
+   "summary_en": "Istanbul is stepping up security measures ahead of New Year’s celebrations, deploying more than 52,000 personnel across the city as authorities prepare for large crowds at public squares, shopping malls, transport hubs and entertainment venues.",
+   "summary_tr": "Istanbul is stepping up security measures ahead of New Year’s celebrations, deploying more than 52,000 personnel across the city as authorities prepare for large crowds at public squares, shopping malls, transport hubs and entertainment venues.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -276,21 +276,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-29-0e30cc9c55",
+   "id": "2026-12-30-dd3a3cb040",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/crews-install-container-homes-for-quake-hit-van-residents-231105",
-     "title": "Crews install container homes for quake-hit Van residents"
+     "url": "https://www.hurriyetdailynews.com/istanbul-steps-up-security-ahead-of-new-years-celebrations-231157",
+     "title": "Istanbul steps up security ahead of New Year’s celebrations"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Violations at Istanbul zoo trigger order to move animals",
-   "title_tr": "Violations at Istanbul zoo trigger order to move animals",
-   "summary_en": "Türkiye’s wildlife authority said on Dec. 27 it has ordered animal transfers from Istanbul’s Aslan Park zoo after inspectors found regulatory violations following public backlash over footage of big cats pacing in cramped enclosures.",
-   "summary_tr": "Türkiye’s wildlife authority said on Dec. 27 it has ordered animal transfers from Istanbul’s Aslan Park zoo after inspectors found regulatory violations following public backlash over footage of big cats pacing in cramped enclosures.",
+   "title_en": "Tayfun Block-3 ballistic missile enters service",
+   "title_tr": "Tayfun Block-3 ballistic missile enters service",
+   "summary_en": "The domestically developed Tayfun Block-3 ballistic missile has entered service with the Turkish Armed Forces, with missile deliveries reaching nearly three times the initial target for 2026.",
+   "summary_tr": "The domestically developed Tayfun Block-3 ballistic missile has entered service with the Turkish Armed Forces, with missile deliveries reaching nearly three times the initial target for 2026.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -299,21 +299,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-29-c768db5e69",
+   "id": "2026-12-30-e2ccf97da1",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/violations-at-istanbul-zoo-trigger-order-to-move-animals-231104",
-     "title": "Violations at Istanbul zoo trigger order to move animals"
+     "url": "https://www.hurriyetdailynews.com/tayfun-block-3-ballistic-missile-enters-service-231176",
+     "title": "Tayfun Block-3 ballistic missile enters service"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Fish farmers break ice to harvest trout at minus 20 degrees in Türkiye",
-   "title_tr": "Fish farmers break ice to harvest trout at minus 20 degrees in Türkiye",
-   "summary_en": "Fish farmers in the eastern province of Erzincan are breaking ice with boats to harvest trout for Turkish salmon production as air temperatures at Tercan Dam Lake drop to minus 20 degrees Celsius.",
-   "summary_tr": "Fish farmers in the eastern province of Erzincan are breaking ice with boats to harvest trout for Turkish salmon production as air temperatures at Tercan Dam Lake drop to minus 20 degrees Celsius.",
+   "title_en": "Türkiye sees fresh push for peace talks on Ukraine, Iran in 2027",
+   "title_tr": "Türkiye sees fresh push for peace talks on Ukraine, Iran in 2027",
+   "summary_en": "Türkiye is working behind the scenes to help end the wars in Ukraine and Iran, Communications Director Burhanettin Duran said on Dec. 29, predicting a renewed push for negotiations in 2027.",
+   "summary_tr": "Türkiye is working behind the scenes to help end the wars in Ukraine and Iran, Communications Director Burhanettin Duran said on Dec. 29, predicting a renewed push for negotiations in 2027.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -322,21 +322,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-29-f525888b97",
+   "id": "2026-12-30-fb88421098",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/fish-farmers-break-ice-to-harvest-trout-at-minus-20-degrees-in-turkiye-231103",
-     "title": "Fish farmers break ice to harvest trout at minus 20 degrees in Türkiye"
+     "url": "https://www.hurriyetdailynews.com/turkiye-sees-fresh-push-for-peace-talks-on-ukraine-iran-in-2027-231172",
+     "title": "Türkiye sees fresh push for peace talks on Ukraine, Iran in 2027"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Letter mailed in 1967 finally arrives at Toronto address",
-   "title_tr": "Letter mailed in 1967 finally arrives at Toronto address",
-   "summary_en": "Employees at a bedding store in Toronto were left baffled when a letter mailed in 1967 arrived at the shop earlier this month.",
-   "summary_tr": "Employees at a bedding store in Toronto were left baffled when a letter mailed in 1967 arrived at the shop earlier this month.",
+   "title_en": "Man apprehended after parachuting from Leaning Tower of Pisa",
+   "title_tr": "Man apprehended after parachuting from Leaning Tower of Pisa",
+   "summary_en": "Italian police apprehended a 32-year-old man after he parachuted from the Leaning Tower of Pisa and fled the scene in front of astonished tourists.",
+   "summary_tr": "Italian police apprehended a 32-year-old man after he parachuted from the Leaning Tower of Pisa and fled the scene in front of astonished tourists.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -345,21 +345,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-29-137ffc52b0",
+   "id": "2026-12-30-431a84a4db",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/28/canada-toronto-letter-1967-late-delivery/6101798474691/",
-     "title": "Letter mailed in 1967 finally arrives at Toronto address"
+     "url": "https://www.upi.com/Odd_News/2026/12/29/italy-leaning-tower-pisa-BASE-jump/9481798584228/",
+     "title": "Man apprehended after parachuting from Leaning Tower of Pisa"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Routine gas station stop leads to $500,000 lottery prize",
-   "title_tr": "Routine gas station stop leads to $500,000 lottery prize",
-   "summary_en": "An Ohio man said what began as a routine stop at a gas station ended with a $500,000 prize from a scratch-off lottery ticket.",
-   "summary_tr": "An Ohio man said what began as a routine stop at a gas station ended with a $500,000 prize from a scratch-off lottery ticket.",
+   "title_en": "Watch: Virginia zoo seeks help naming newborn pygmy hippo",
+   "title_tr": "Watch: Virginia zoo seeks help naming newborn pygmy hippo",
+   "summary_en": "The Metro Richmond Zoo in Virginia is asking the public for help naming its newest arrival: a male pygmy hippo.",
+   "summary_tr": "The Metro Richmond Zoo in Virginia is asking the public for help naming its newest arrival: a male pygmy hippo.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -368,21 +368,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-29-7f9bd81d18",
+   "id": "2026-12-30-0f82873059",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/28/lotto-ohio-lottery-gas-station-stop/6491798470174/",
-     "title": "Routine gas station stop leads to $500,000 lottery prize"
+     "url": "https://www.upi.com/Odd_News/2026/12/29/metro-richmond-zoo-pygmy-hippo-baby-name/6641798561038/",
+     "title": "Watch: Virginia zoo seeks help naming newborn pygmy hippo"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Look: Stranded dolphin rescued from beach in England",
-   "title_tr": "Look: Stranded dolphin rescued from beach in England",
-   "summary_en": "Maritime rescuers in Britain came to the rescue of a stranded dolphin found on a River Dee beach in Merseyside, England.",
-   "summary_tr": "Maritime rescuers in Britain came to the rescue of a stranded dolphin found on a River Dee beach in Merseyside, England.",
+   "title_en": "Man collects $300,000 lottery prize 8 years after $1M win",
+   "title_tr": "Man collects $300,000 lottery prize 8 years after $1M win",
+   "summary_en": "An Ohio man scored a $300,000 prize from a scratch-off lottery ticket just eight years after collecting a $1 million prize from another lottery game.",
+   "summary_tr": "An Ohio man scored a $300,000 prize from a scratch-off lottery ticket just eight years after collecting a $1 million prize from another lottery game.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -391,21 +391,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-29-1dc99e6d08",
+   "id": "2026-12-30-4e53e5d119",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/28/RNLI-Hoylake-dolphin-beach-rescue/4041798468906/",
-     "title": "Look: Stranded dolphin rescued from beach in England"
+     "url": "https://www.upi.com/Odd_News/2026/12/29/lotto-ohio-lottery-second-big-jackpot-8-years/3761798560295/",
+     "title": "Man collects $300,000 lottery prize 8 years after $1M win"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Look: Dog rescued from abandoned well in New Jersey",
-   "title_tr": "Look: Dog rescued from abandoned well in New Jersey",
-   "summary_en": "Firefighters in New Jersey came to the rescue of a dog that went walking in a field and fell into a 40-foot-deep abandoned well.",
-   "summary_tr": "Firefighters in New Jersey came to the rescue of a dog that went walking in a field and fell into a 40-foot-deep abandoned well.",
+   "title_en": "Baby born aboard plane offered 18 years of free flights",
+   "title_tr": "Baby born aboard plane offered 18 years of free flights",
+   "summary_en": "A French Caribbean airline announced a baby boy born aboard a plane this month will receive one free long-haul flight a year for 18 years.",
+   "summary_tr": "A French Caribbean airline announced a baby boy born aboard a plane this month will receive one free long-haul flight a year for 18 years.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -414,21 +414,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-29-5b91e30d95",
+   "id": "2026-12-30-f38b88d032",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/28/dog-well-Chester-New-Jersey-rescue/9561798467118/",
-     "title": "Look: Dog rescued from abandoned well in New Jersey"
+     "url": "https://www.upi.com/Odd_News/2026/12/29/france-air-caraibes-baby-born-on-plane-free-flights/4121798559241/",
+     "title": "Baby born aboard plane offered 18 years of free flights"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Watch: Swimming elephant rescued from the sea in Sri Lanka",
-   "title_tr": "Watch: Swimming elephant rescued from the sea in Sri Lanka",
-   "summary_en": "The Sri Lanka Navy conducted an unusual rescue operation involving an elephant that wandered out to sea and was struggling to remain afloat.",
-   "summary_tr": "The Sri Lanka Navy conducted an unusual rescue operation involving an elephant that wandered out to sea and was struggling to remain afloat.",
+   "title_en": "Dentist accepts Pokémon cards as payment for procedures",
+   "title_tr": "Dentist accepts Pokémon cards as payment for procedures",
+   "summary_en": "A dentist in Mexico is encouraging patients to prioritize their health by accepting an unusual form of payment for procedures: Pokémon cards.",
+   "summary_tr": "A dentist in Mexico is encouraging patients to prioritize their health by accepting an unusual form of payment for procedures: Pokémon cards.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -437,12 +437,12 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-29-60d8557d61",
+   "id": "2026-12-30-fb128a1d32",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/28/srilanka-elephant-rescue-sri-lanka-navy/4301798465616/",
-     "title": "Watch: Swimming elephant rescued from the sea in Sri Lanka"
+     "url": "https://www.upi.com/Odd_News/2026/12/29/latam-mexico-dentist-pokemon-cards/5191798556971/",
+     "title": "Dentist accepts Pokémon cards as payment for procedures"
     }
    ]
   }
