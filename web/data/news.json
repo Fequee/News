@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T10:28:42.639509+00:00",
- "next_refresh": "2026-12-31T03:00:00+00:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T10:27:24.402748+00:00",
+ "next_refresh": "2027-01-01T03:00:00+00:00",
  "ai_summaries": false,
  "chaos": {
   "score": 5,
@@ -11,10 +11,10 @@
  "stories": [
   {
    "section": "world",
-   "title_en": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "title_tr": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "summary_en": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
-   "summary_tr": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+   "title_en": "Dozens feared dead after avalanche buries Kashmir village",
+   "title_tr": "Dozens feared dead after avalanche buries Kashmir village",
+   "summary_en": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+   "summary_tr": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -23,21 +23,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-30-9f933ff9b3",
+   "id": "2026-12-31-535e49603b",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "title": "Trump says US talking to Cuba 'on daily basis' after strikes"
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "title": "Dozens feared dead after avalanche buries Kashmir village"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Cuba backlash puts distance between US and European allies",
-   "title_tr": "Cuba backlash puts distance between US and European allies",
-   "summary_en": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-   "summary_tr": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "title_en": "New year ceasefire between Russia and Ukraine appears to be holding",
+   "title_tr": "New year ceasefire between Russia and Ukraine appears to be holding",
+   "summary_en": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "summary_tr": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -46,21 +46,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-30-6eda0e24eb",
+   "id": "2026-12-31-337b8cf9dc",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-     "title": "Cuba backlash puts distance between US and European allies"
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "title": "New year ceasefire between Russia and Ukraine appears to be holding"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Cubans tell of anxiety and fears over what could follow US strikes",
-   "title_tr": "Cubans tell of anxiety and fears over what could follow US strikes",
-   "summary_en": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-   "summary_tr": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+   "title_en": "Trump signs legislation to ban Chinese cars from US market",
+   "title_tr": "Trump signs legislation to ban Chinese cars from US market",
+   "summary_en": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "summary_tr": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -69,21 +69,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-30-b2bc27132a",
+   "id": "2026-12-31-63fd83263c",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-     "title": "Cubans tell of anxiety and fears over what could follow US strikes"
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump signs legislation to ban Chinese cars from US market"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Google says cutting-edge AI code stolen in Christmas hack",
-   "title_tr": "Google says cutting-edge AI code stolen in Christmas hack",
-   "summary_en": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "summary_tr": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "title_en": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "title_tr": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "summary_en": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "summary_tr": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -92,21 +92,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-30-b2963a42b3",
+   "id": "2026-12-31-dd4b0d965d",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "title": "Google says cutting-edge AI code stolen in Christmas hack"
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-   "title_tr": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-   "summary_en": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-   "summary_tr": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+   "title_en": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "title_tr": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "summary_en": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+   "summary_tr": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -115,21 +115,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-30-6141382e85",
+   "id": "2026-12-31-a47bbca9cf",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-     "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years"
+     "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "The end of the world? Why some experts are worried - and others aren't",
-   "title_tr": "The end of the world? Why some experts are worried - and others aren't",
-   "summary_en": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-   "summary_tr": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "title_en": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "title_tr": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "summary_en": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "summary_tr": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -138,21 +138,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-30-4bddcf9691",
+   "id": "2026-12-31-2daeca2d97",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-     "title": "The end of the world? Why some experts are worried - and others aren't"
+     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
     }
    ]
   },
   {
    "section": "world",
-   "title_en": "Four dead after storms in US northeast as West Coast braces for severe weather",
-   "title_tr": "Four dead after storms in US northeast as West Coast braces for severe weather",
-   "summary_en": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "summary_tr": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "title_en": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "title_tr": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "summary_en": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "summary_tr": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -161,21 +161,21 @@
    "tags": [
     "world"
    ],
-   "id": "2026-12-30-329336698d",
+   "id": "2026-12-31-3b32a70496",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-     "title": "Four dead after storms in US northeast as West Coast braces for severe weather"
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Van quake reconstruction to begin in spring: Minister",
-   "title_tr": "Van quake reconstruction to begin in spring: Minister",
-   "summary_en": "Authorities will begin construction of permanent homes for residents affected by earthquakes in the eastern province of Van next spring and aim to hand over the keys starting in September 2027, Interior Minister Mustafa Çiftçi said on Dec. 29.",
-   "summary_tr": "Authorities will begin construction of permanent homes for residents affected by earthquakes in the eastern province of Van next spring and aim to hand over the keys starting in September 2027, Interior Minister Mustafa Çiftçi said on Dec. 29.",
+   "title_en": "US signals renewed F-35 cooperation with Türkiye amid S-400 progress",
+   "title_tr": "US signals renewed F-35 cooperation with Türkiye amid S-400 progress",
+   "summary_en": "The U.S. on Dec. 30 welcomed Türkiye’s announcement that its Russian-made S-400 air defense systems have left Turkish territory, saying progress on the issue was paving the way for “renewed cooperation” on F-35 fighter jets.",
+   "summary_tr": "The U.S. on Dec. 30 welcomed Türkiye’s announcement that its Russian-made S-400 air defense systems have left Turkish territory, saying progress on the issue was paving the way for “renewed cooperation” on F-35 fighter jets.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -184,21 +184,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-30-9c83b291fd",
+   "id": "2026-12-31-bbbc9190f1",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/van-quake-reconstruction-to-begin-in-spring-minister-231190",
-     "title": "Van quake reconstruction to begin in spring: Minister"
+     "url": "https://www.hurriyetdailynews.com/us-signals-renewed-f-35-cooperation-with-turkiye-amid-s-400-progress-231223",
+     "title": "US signals renewed F-35 cooperation with Türkiye amid S-400 progress"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Türkiye confirms S-400s have left the country",
-   "title_tr": "Türkiye confirms S-400s have left the country",
-   "summary_en": "Türkiye’s Russian-made S-400 air defense systems have left the country, the Defense Ministry announced on Dec. 30, as Ankara seeks to rejoin the U.S.-led F-35 fighter jet program.",
-   "summary_tr": "Türkiye’s Russian-made S-400 air defense systems have left the country, the Defense Ministry announced on Dec. 30, as Ankara seeks to rejoin the U.S.-led F-35 fighter jet program.",
+   "title_en": "23 killed as tour bus plunges into ravine in eastern Türkiye",
+   "title_tr": "23 killed as tour bus plunges into ravine in eastern Türkiye",
+   "summary_en": "At least 23 people have died and 26 others have been injured after a tour bus travelling from Diyarbakır to Georgia plunged into a ravine in eastern Türkiye, with six of the injured reported to be in critical condition.",
+   "summary_tr": "At least 23 people have died and 26 others have been injured after a tour bus travelling from Diyarbakır to Georgia plunged into a ravine in eastern Türkiye, with six of the injured reported to be in critical condition.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -207,21 +207,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-30-d5b5f578ae",
+   "id": "2026-12-31-d5046a0c79",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-confirms-s-400s-have-left-the-country-231187",
-     "title": "Türkiye confirms S-400s have left the country"
+     "url": "https://www.hurriyetdailynews.com/23-killed-25-injured-as-tour-bus-plunges-off-cliff-in-eastern-turkiye-231221",
+     "title": "23 killed as tour bus plunges into ravine in eastern Türkiye"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Türkiye to introduce risk-based inspections for hospitals",
-   "title_tr": "Türkiye to introduce risk-based inspections for hospitals",
-   "summary_en": "Türkiye will introduce a risk-based inspection system for public, university and private healthcare facilities from Jan. 1, 2027, under a new regulation published in the Official Gazette by the Health Ministry.",
-   "summary_tr": "Türkiye will introduce a risk-based inspection system for public, university and private healthcare facilities from Jan. 1, 2027, under a new regulation published in the Official Gazette by the Health Ministry.",
+   "title_en": "Türkiye denies reports of F-16 withdrawal from Somalia",
+   "title_tr": "Türkiye denies reports of F-16 withdrawal from Somalia",
+   "summary_en": "Türkiye on Dec. 30 dismissed as “completely unfounded” reports that it had withdrawn its F-16 fighter jets from Somalia.",
+   "summary_tr": "Türkiye on Dec. 30 dismissed as “completely unfounded” reports that it had withdrawn its F-16 fighter jets from Somalia.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -230,21 +230,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-30-4cccba4f39",
+   "id": "2026-12-31-2c3973516c",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-to-introduce-risk-based-inspections-for-hospitals-231159",
-     "title": "Türkiye to introduce risk-based inspections for hospitals"
+     "url": "https://www.hurriyetdailynews.com/turkiye-denies-reports-of-f-16-withdrawal-from-somalia-231220",
+     "title": "Türkiye denies reports of F-16 withdrawal from Somalia"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Trabzon names street after Egyptian football star Mohamed Salah",
-   "title_tr": "Trabzon names street after Egyptian football star Mohamed Salah",
-   "summary_en": "A street in Türkiye’s northeastern province of Trabzon has been renamed after Egyptian football star Mohamed Salah, following a unanimous decision by the municipal council in Yomra district, where the Trabzonspor player resides.",
-   "summary_tr": "A street in Türkiye’s northeastern province of Trabzon has been renamed after Egyptian football star Mohamed Salah, following a unanimous decision by the municipal council in Yomra district, where the Trabzonspor player resides.",
+   "title_en": "Putin sends New Year greetings to Erdoğan",
+   "title_tr": "Putin sends New Year greetings to Erdoğan",
+   "summary_en": "Russian President Vladimir Putin has sent New Year greetings to President Recep Tayyip Erdoğan, the Kremlin said on Dec. 30.",
+   "summary_tr": "Russian President Vladimir Putin has sent New Year greetings to President Recep Tayyip Erdoğan, the Kremlin said on Dec. 30.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -253,21 +253,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-30-8aa75529b5",
+   "id": "2026-12-31-b28012b6a4",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/trabzon-names-street-after-egyptian-football-star-mohamed-salah-231158",
-     "title": "Trabzon names street after Egyptian football star Mohamed Salah"
+     "url": "https://www.hurriyetdailynews.com/putin-sends-new-year-greetings-to-erdogan-231217",
+     "title": "Putin sends New Year greetings to Erdoğan"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Istanbul steps up security ahead of New Year’s celebrations",
-   "title_tr": "Istanbul steps up security ahead of New Year’s celebrations",
-   "summary_en": "Istanbul is stepping up security measures ahead of New Year’s celebrations, deploying more than 52,000 personnel across the city as authorities prepare for large crowds at public squares, shopping malls, transport hubs and entertainment venues.",
-   "summary_tr": "Istanbul is stepping up security measures ahead of New Year’s celebrations, deploying more than 52,000 personnel across the city as authorities prepare for large crowds at public squares, shopping malls, transport hubs and entertainment venues.",
+   "title_en": "Mine collapse kills one worker",
+   "title_tr": "Mine collapse kills one worker",
+   "summary_en": "One miner was killed and another remained trapped after a collapse at an unlicensed coal mine in the northern province of Zonguldak on Dec. 30, local authorities said.",
+   "summary_tr": "One miner was killed and another remained trapped after a collapse at an unlicensed coal mine in the northern province of Zonguldak on Dec. 30, local authorities said.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -276,21 +276,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-30-dd3a3cb040",
+   "id": "2026-12-31-1066898a3c",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/istanbul-steps-up-security-ahead-of-new-years-celebrations-231157",
-     "title": "Istanbul steps up security ahead of New Year’s celebrations"
+     "url": "https://www.hurriyetdailynews.com/mine-collapse-kills-one-worker-231216",
+     "title": "Mine collapse kills one worker"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Tayfun Block-3 ballistic missile enters service",
-   "title_tr": "Tayfun Block-3 ballistic missile enters service",
-   "summary_en": "The domestically developed Tayfun Block-3 ballistic missile has entered service with the Turkish Armed Forces, with missile deliveries reaching nearly three times the initial target for 2026.",
-   "summary_tr": "The domestically developed Tayfun Block-3 ballistic missile has entered service with the Turkish Armed Forces, with missile deliveries reaching nearly three times the initial target for 2026.",
+   "title_en": "İmralı subcommittee holds inaugural meeting",
+   "title_tr": "İmralı subcommittee holds inaugural meeting",
+   "summary_en": "A subcommittee established as part of what the government calls the “terror-free Türkiye” process has held its first meeting on İmralı island, where jailed PKK leader Abdullah Öcalan is imprisoned, the Peoples’ Equality and Democracy Party (DEM Party) announced Dec. 29.",
+   "summary_tr": "A subcommittee established as part of what the government calls the “terror-free Türkiye” process has held its first meeting on İmralı island, where jailed PKK leader Abdullah Öcalan is imprisoned, the Peoples’ Equality and Democracy Party (DEM Party) announced Dec. 29.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -299,21 +299,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-30-e2ccf97da1",
+   "id": "2026-12-31-c9455e9aff",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/tayfun-block-3-ballistic-missile-enters-service-231176",
-     "title": "Tayfun Block-3 ballistic missile enters service"
+     "url": "https://www.hurriyetdailynews.com/imrali-subcommittee-holds-inaugural-meeting-231214",
+     "title": "İmralı subcommittee holds inaugural meeting"
     }
    ]
   },
   {
    "section": "turkey",
-   "title_en": "Türkiye sees fresh push for peace talks on Ukraine, Iran in 2027",
-   "title_tr": "Türkiye sees fresh push for peace talks on Ukraine, Iran in 2027",
-   "summary_en": "Türkiye is working behind the scenes to help end the wars in Ukraine and Iran, Communications Director Burhanettin Duran said on Dec. 29, predicting a renewed push for negotiations in 2027.",
-   "summary_tr": "Türkiye is working behind the scenes to help end the wars in Ukraine and Iran, Communications Director Burhanettin Duran said on Dec. 29, predicting a renewed push for negotiations in 2027.",
+   "title_en": "Mucilage continues to threaten marine life in Marmara Sea",
+   "title_tr": "Mucilage continues to threaten marine life in Marmara Sea",
+   "summary_en": "Marine mucilage remains widespread beneath the Marmara Sea, with high concentrations detected at depths of 5 to 12 meters off the northwestern province of Kocaeli’s Karamürsel district, a marine scientist has said, warning that the threat persists despite being invisible from the surface.",
+   "summary_tr": "Marine mucilage remains widespread beneath the Marmara Sea, with high concentrations detected at depths of 5 to 12 meters off the northwestern province of Kocaeli’s Karamürsel district, a marine scientist has said, warning that the threat persists despite being invisible from the surface.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -322,21 +322,21 @@
    "tags": [
     "turkey"
    ],
-   "id": "2026-12-30-fb88421098",
+   "id": "2026-12-31-b36b3bda60",
    "sources": [
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-sees-fresh-push-for-peace-talks-on-ukraine-iran-in-2027-231172",
-     "title": "Türkiye sees fresh push for peace talks on Ukraine, Iran in 2027"
+     "url": "https://www.hurriyetdailynews.com/mucilage-continues-to-threaten-marine-life-in-marmara-sea-231196",
+     "title": "Mucilage continues to threaten marine life in Marmara Sea"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Man apprehended after parachuting from Leaning Tower of Pisa",
-   "title_tr": "Man apprehended after parachuting from Leaning Tower of Pisa",
-   "summary_en": "Italian police apprehended a 32-year-old man after he parachuted from the Leaning Tower of Pisa and fled the scene in front of astonished tourists.",
-   "summary_tr": "Italian police apprehended a 32-year-old man after he parachuted from the Leaning Tower of Pisa and fled the scene in front of astonished tourists.",
+   "title_en": "2026's 'most memorable' power outages include 'ghost' tangled in lines",
+   "title_tr": "2026's 'most memorable' power outages include 'ghost' tangled in lines",
+   "summary_en": "A British Columbia utility company revealed the seven \"most memorable\" power outages of the year, including a supernatural \"pole-tergeist.\"",
+   "summary_tr": "A British Columbia utility company revealed the seven \"most memorable\" power outages of the year, including a supernatural \"pole-tergeist.\"",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -345,21 +345,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-30-431a84a4db",
+   "id": "2026-12-31-4fa463c96a",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/29/italy-leaning-tower-pisa-BASE-jump/9481798584228/",
-     "title": "Man apprehended after parachuting from Leaning Tower of Pisa"
+     "url": "https://www.upi.com/Odd_News/2026/12/30/canada-british-columbia-hydro-most-memorable-outages/7061798652074/",
+     "title": "2026's 'most memorable' power outages include 'ghost' tangled in lines"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Watch: Virginia zoo seeks help naming newborn pygmy hippo",
-   "title_tr": "Watch: Virginia zoo seeks help naming newborn pygmy hippo",
-   "summary_en": "The Metro Richmond Zoo in Virginia is asking the public for help naming its newest arrival: a male pygmy hippo.",
-   "summary_tr": "The Metro Richmond Zoo in Virginia is asking the public for help naming its newest arrival: a male pygmy hippo.",
+   "title_en": "Coffee craving leads Maryland man to $1M lottery prize",
+   "title_tr": "Coffee craving leads Maryland man to $1M lottery prize",
+   "summary_en": "A Maryland man credited a craving for coffee with earning him a $1 million prize from a scratch-off lottery ticket.",
+   "summary_tr": "A Maryland man credited a craving for coffee with earning him a $1 million prize from a scratch-off lottery ticket.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -368,21 +368,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-30-0f82873059",
+   "id": "2026-12-31-bb4fdf6606",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/29/metro-richmond-zoo-pygmy-hippo-baby-name/6641798561038/",
-     "title": "Watch: Virginia zoo seeks help naming newborn pygmy hippo"
+     "url": "https://www.upi.com/Odd_News/2026/12/30/lotto-maryland-lottery-coffee-craving/2331798650755/",
+     "title": "Coffee craving leads Maryland man to $1M lottery prize"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Man collects $300,000 lottery prize 8 years after $1M win",
-   "title_tr": "Man collects $300,000 lottery prize 8 years after $1M win",
-   "summary_en": "An Ohio man scored a $300,000 prize from a scratch-off lottery ticket just eight years after collecting a $1 million prize from another lottery game.",
-   "summary_tr": "An Ohio man scored a $300,000 prize from a scratch-off lottery ticket just eight years after collecting a $1 million prize from another lottery game.",
+   "title_en": "Watch: British Columbia's most unsual 911 calls include raccoon being chased",
+   "title_tr": "Watch: British Columbia's most unsual 911 calls include raccoon being chased",
+   "summary_en": "British Columbia's 911 operator revealed the most unusual emergency calls of 2026, including a lost earbud and a raccoon being chased by crows.",
+   "summary_tr": "British Columbia's 911 operator revealed the most unusual emergency calls of 2026, including a lost earbud and a raccoon being chased by crows.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -391,21 +391,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-30-4e53e5d119",
+   "id": "2026-12-31-e4fba62446",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/29/lotto-ohio-lottery-second-big-jackpot-8-years/3761798560295/",
-     "title": "Man collects $300,000 lottery prize 8 years after $1M win"
+     "url": "https://www.upi.com/Odd_News/2026/12/30/canada-e-comm-british-columbia-most-usual-911-calls/1851798643503/",
+     "title": "Watch: British Columbia's most unsual 911 calls include raccoon being chased"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Baby born aboard plane offered 18 years of free flights",
-   "title_tr": "Baby born aboard plane offered 18 years of free flights",
-   "summary_en": "A French Caribbean airline announced a baby boy born aboard a plane this month will receive one free long-haul flight a year for 18 years.",
-   "summary_tr": "A French Caribbean airline announced a baby boy born aboard a plane this month will receive one free long-haul flight a year for 18 years.",
+   "title_en": "Look: Goose stuck to ice rescued from Nebraska retention pond",
+   "title_tr": "Look: Goose stuck to ice rescued from Nebraska retention pond",
+   "summary_en": "Firefighters in Nebraska responded to a frozen retention pond in Grand Island to rescue a goose stick out on the ice.",
+   "summary_tr": "Firefighters in Nebraska responded to a frozen retention pond in Grand Island to rescue a goose stick out on the ice.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -414,21 +414,21 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-30-f38b88d032",
+   "id": "2026-12-31-a3f1d91563",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/29/france-air-caraibes-baby-born-on-plane-free-flights/4121798559241/",
-     "title": "Baby born aboard plane offered 18 years of free flights"
+     "url": "https://www.upi.com/Odd_News/2026/12/30/goose-stuck-to-ice-frozen-pond-nebraska/8531798642055/",
+     "title": "Look: Goose stuck to ice rescued from Nebraska retention pond"
     }
    ]
   },
   {
    "section": "interesting",
-   "title_en": "Dentist accepts Pokémon cards as payment for procedures",
-   "title_tr": "Dentist accepts Pokémon cards as payment for procedures",
-   "summary_en": "A dentist in Mexico is encouraging patients to prioritize their health by accepting an unusual form of payment for procedures: Pokémon cards.",
-   "summary_tr": "A dentist in Mexico is encouraging patients to prioritize their health by accepting an unusual form of payment for procedures: Pokémon cards.",
+   "title_en": "Watch: Teenager writes record-breaking 369 words on a sticky note",
+   "title_tr": "Watch: Teenager writes record-breaking 369 words on a sticky note",
+   "summary_en": "A 15-year-old boy from China broke a Guinness World Record by etching 369 different English words on a single standard-sized sticky note.",
+   "summary_tr": "A 15-year-old boy from China broke a Guinness World Record by etching 369 different English words on a single standard-sized sticky note.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -437,12 +437,12 @@
    "tags": [
     "interesting"
    ],
-   "id": "2026-12-30-fb128a1d32",
+   "id": "2026-12-31-f9e6059380",
    "sources": [
     {
      "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/29/latam-mexico-dentist-pokemon-cards/5191798556971/",
-     "title": "Dentist accepts Pokémon cards as payment for procedures"
+     "url": "https://www.upi.com/Odd_News/2026/12/30/guinness-world-records-most-words-written-sticky-note/7951798638445/",
+     "title": "Watch: Teenager writes record-breaking 369 words on a sticky note"
     }
    ]
   }

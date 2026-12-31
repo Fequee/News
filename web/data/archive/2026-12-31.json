@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T10:27:24.402748+00:00",
+ "next_refresh": "2027-01-01T03:00:00+00:00",
+ "ai_summaries": false,
+ "chaos": {
+  "score": 5,
+  "quip_en": "AI summaries are off today, so you get the raw headlines.",
+  "quip_tr": "Bugün yapay zekâ izinde, ham manşetlerle idare edin."
+ },
+ "stories": [
+  {
+   "section": "world",
+   "title_en": "Dozens feared dead after avalanche buries Kashmir village",
+   "title_tr": "Dozens feared dead after avalanche buries Kashmir village",
+   "summary_en": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+   "summary_tr": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-31-535e49603b",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "title": "Dozens feared dead after avalanche buries Kashmir village"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "New year ceasefire between Russia and Ukraine appears to be holding",
+   "title_tr": "New year ceasefire between Russia and Ukraine appears to be holding",
+   "summary_en": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "summary_tr": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-31-337b8cf9dc",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "title": "New year ceasefire between Russia and Ukraine appears to be holding"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Trump signs legislation to ban Chinese cars from US market",
+   "title_tr": "Trump signs legislation to ban Chinese cars from US market",
+   "summary_en": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "summary_tr": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-31-63fd83263c",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump signs legislation to ban Chinese cars from US market"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "title_tr": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "summary_en": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "summary_tr": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-31-dd4b0d965d",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "title_tr": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "summary_en": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+   "summary_tr": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-31-a47bbca9cf",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "title_tr": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "summary_en": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "summary_tr": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-31-2daeca2d97",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "title_tr": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "summary_en": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "summary_tr": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2026-12-31-3b32a70496",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "US signals renewed F-35 cooperation with Türkiye amid S-400 progress",
+   "title_tr": "US signals renewed F-35 cooperation with Türkiye amid S-400 progress",
+   "summary_en": "The U.S. on Dec. 30 welcomed Türkiye’s announcement that its Russian-made S-400 air defense systems have left Turkish territory, saying progress on the issue was paving the way for “renewed cooperation” on F-35 fighter jets.",
+   "summary_tr": "The U.S. on Dec. 30 welcomed Türkiye’s announcement that its Russian-made S-400 air defense systems have left Turkish territory, saying progress on the issue was paving the way for “renewed cooperation” on F-35 fighter jets.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-31-bbbc9190f1",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/us-signals-renewed-f-35-cooperation-with-turkiye-amid-s-400-progress-231223",
+     "title": "US signals renewed F-35 cooperation with Türkiye amid S-400 progress"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "23 killed as tour bus plunges into ravine in eastern Türkiye",
+   "title_tr": "23 killed as tour bus plunges into ravine in eastern Türkiye",
+   "summary_en": "At least 23 people have died and 26 others have been injured after a tour bus travelling from Diyarbakır to Georgia plunged into a ravine in eastern Türkiye, with six of the injured reported to be in critical condition.",
+   "summary_tr": "At least 23 people have died and 26 others have been injured after a tour bus travelling from Diyarbakır to Georgia plunged into a ravine in eastern Türkiye, with six of the injured reported to be in critical condition.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-31-d5046a0c79",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/23-killed-25-injured-as-tour-bus-plunges-off-cliff-in-eastern-turkiye-231221",
+     "title": "23 killed as tour bus plunges into ravine in eastern Türkiye"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye denies reports of F-16 withdrawal from Somalia",
+   "title_tr": "Türkiye denies reports of F-16 withdrawal from Somalia",
+   "summary_en": "Türkiye on Dec. 30 dismissed as “completely unfounded” reports that it had withdrawn its F-16 fighter jets from Somalia.",
+   "summary_tr": "Türkiye on Dec. 30 dismissed as “completely unfounded” reports that it had withdrawn its F-16 fighter jets from Somalia.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-31-2c3973516c",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-denies-reports-of-f-16-withdrawal-from-somalia-231220",
+     "title": "Türkiye denies reports of F-16 withdrawal from Somalia"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Putin sends New Year greetings to Erdoğan",
+   "title_tr": "Putin sends New Year greetings to Erdoğan",
+   "summary_en": "Russian President Vladimir Putin has sent New Year greetings to President Recep Tayyip Erdoğan, the Kremlin said on Dec. 30.",
+   "summary_tr": "Russian President Vladimir Putin has sent New Year greetings to President Recep Tayyip Erdoğan, the Kremlin said on Dec. 30.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-31-b28012b6a4",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/putin-sends-new-year-greetings-to-erdogan-231217",
+     "title": "Putin sends New Year greetings to Erdoğan"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Mine collapse kills one worker",
+   "title_tr": "Mine collapse kills one worker",
+   "summary_en": "One miner was killed and another remained trapped after a collapse at an unlicensed coal mine in the northern province of Zonguldak on Dec. 30, local authorities said.",
+   "summary_tr": "One miner was killed and another remained trapped after a collapse at an unlicensed coal mine in the northern province of Zonguldak on Dec. 30, local authorities said.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-31-1066898a3c",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/mine-collapse-kills-one-worker-231216",
+     "title": "Mine collapse kills one worker"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "İmralı subcommittee holds inaugural meeting",
+   "title_tr": "İmralı subcommittee holds inaugural meeting",
+   "summary_en": "A subcommittee established as part of what the government calls the “terror-free Türkiye” process has held its first meeting on İmralı island, where jailed PKK leader Abdullah Öcalan is imprisoned, the Peoples’ Equality and Democracy Party (DEM Party) announced Dec. 29.",
+   "summary_tr": "A subcommittee established as part of what the government calls the “terror-free Türkiye” process has held its first meeting on İmralı island, where jailed PKK leader Abdullah Öcalan is imprisoned, the Peoples’ Equality and Democracy Party (DEM Party) announced Dec. 29.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-31-c9455e9aff",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/imrali-subcommittee-holds-inaugural-meeting-231214",
+     "title": "İmralı subcommittee holds inaugural meeting"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Mucilage continues to threaten marine life in Marmara Sea",
+   "title_tr": "Mucilage continues to threaten marine life in Marmara Sea",
+   "summary_en": "Marine mucilage remains widespread beneath the Marmara Sea, with high concentrations detected at depths of 5 to 12 meters off the northwestern province of Kocaeli’s Karamürsel district, a marine scientist has said, warning that the threat persists despite being invisible from the surface.",
+   "summary_tr": "Marine mucilage remains widespread beneath the Marmara Sea, with high concentrations detected at depths of 5 to 12 meters off the northwestern province of Kocaeli’s Karamürsel district, a marine scientist has said, warning that the threat persists despite being invisible from the surface.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2026-12-31-b36b3bda60",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/mucilage-continues-to-threaten-marine-life-in-marmara-sea-231196",
+     "title": "Mucilage continues to threaten marine life in Marmara Sea"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "2026's 'most memorable' power outages include 'ghost' tangled in lines",
+   "title_tr": "2026's 'most memorable' power outages include 'ghost' tangled in lines",
+   "summary_en": "A British Columbia utility company revealed the seven \"most memorable\" power outages of the year, including a supernatural \"pole-tergeist.\"",
+   "summary_tr": "A British Columbia utility company revealed the seven \"most memorable\" power outages of the year, including a supernatural \"pole-tergeist.\"",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-31-4fa463c96a",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/30/canada-british-columbia-hydro-most-memorable-outages/7061798652074/",
+     "title": "2026's 'most memorable' power outages include 'ghost' tangled in lines"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Coffee craving leads Maryland man to $1M lottery prize",
+   "title_tr": "Coffee craving leads Maryland man to $1M lottery prize",
+   "summary_en": "A Maryland man credited a craving for coffee with earning him a $1 million prize from a scratch-off lottery ticket.",
+   "summary_tr": "A Maryland man credited a craving for coffee with earning him a $1 million prize from a scratch-off lottery ticket.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-31-bb4fdf6606",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/30/lotto-maryland-lottery-coffee-craving/2331798650755/",
+     "title": "Coffee craving leads Maryland man to $1M lottery prize"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: British Columbia's most unsual 911 calls include raccoon being chased",
+   "title_tr": "Watch: British Columbia's most unsual 911 calls include raccoon being chased",
+   "summary_en": "British Columbia's 911 operator revealed the most unusual emergency calls of 2026, including a lost earbud and a raccoon being chased by crows.",
+   "summary_tr": "British Columbia's 911 operator revealed the most unusual emergency calls of 2026, including a lost earbud and a raccoon being chased by crows.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-31-e4fba62446",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/30/canada-e-comm-british-columbia-most-usual-911-calls/1851798643503/",
+     "title": "Watch: British Columbia's most unsual 911 calls include raccoon being chased"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Look: Goose stuck to ice rescued from Nebraska retention pond",
+   "title_tr": "Look: Goose stuck to ice rescued from Nebraska retention pond",
+   "summary_en": "Firefighters in Nebraska responded to a frozen retention pond in Grand Island to rescue a goose stick out on the ice.",
+   "summary_tr": "Firefighters in Nebraska responded to a frozen retention pond in Grand Island to rescue a goose stick out on the ice.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-31-a3f1d91563",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/30/goose-stuck-to-ice-frozen-pond-nebraska/8531798642055/",
+     "title": "Look: Goose stuck to ice rescued from Nebraska retention pond"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Watch: Teenager writes record-breaking 369 words on a sticky note",
+   "title_tr": "Watch: Teenager writes record-breaking 369 words on a sticky note",
+   "summary_en": "A 15-year-old boy from China broke a Guinness World Record by etching 369 different English words on a single standard-sized sticky note.",
+   "summary_tr": "A 15-year-old boy from China broke a Guinness World Record by etching 369 different English words on a single standard-sized sticky note.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2026-12-31-f9e6059380",
+   "sources": [
+    {
+     "name": "Odd News - UPI.com",
+     "url": "https://www.upi.com/Odd_News/2026/12/30/guinness-world-records-most-words-written-sticky-note/7951798638445/",
+     "title": "Watch: Teenager writes record-breaking 369 words on a sticky note"
+    }
+   ]
+  }
+ ]
+}
