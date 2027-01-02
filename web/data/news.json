@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T10:51:03.127895+00:00",
- "next_refresh": "2027-01-02T03:00:00+00:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T10:04:30.155504+00:00",
+ "next_refresh": "2027-01-03T03:00:00+00:00",
  "ai_summaries": false,
  "chaos": {
   "score": 5,
@@ -11,10 +11,10 @@
  "stories": [
   {
    "section": "world",
-   "title_en": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "title_tr": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "summary_en": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "summary_tr": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+   "title_en": "What we know about US and Israel's latest strikes on Iran",
+   "title_tr": "What we know about US and Israel's latest strikes on Iran",
+   "summary_en": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "summary_tr": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
    "hot_take_en": "Discuss. Politely. Or at least creatively.",
    "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
    "spice": 2,
@@ -23,426 +23,426 @@
    "tags": [
     "world"
    ],
-   "id": "2027-01-01-e4b1b359b4",
+   "id": "2027-01-02-c8870a3526",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "title": "What we know about US and Israel's latest strikes on Iran"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "title_tr": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "summary_en": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "summary_tr": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2027-01-02-950c5a67f7",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+     "title": "Analysis: Trump reignites Iran war and readies for fight with Congress"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "title_tr": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "summary_en": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "summary_tr": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2027-01-02-d8cb79c959",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+     "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "title_tr": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary_en": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "summary_tr": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2027-01-02-11133d663f",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "title_tr": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "summary_en": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "summary_tr": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2027-01-02-c57c5774c2",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "title_tr": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "summary_en": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "summary_tr": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2027-01-02-5b5a3b85f7",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title_en": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "title_tr": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "summary_en": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+   "summary_tr": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "world"
+   ],
+   "id": "2027-01-02-df48c5e4f8",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+     "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Istanbul high school museum preserves maritime heritage",
+   "title_tr": "Istanbul high school museum preserves maritime heritage",
+   "summary_en": "A vocational high school in Istanbul’s Beykoz district is using its museum to teach students about marine biodiversity, seafaring traditions and ecosystem protection.",
+   "summary_tr": "A vocational high school in Istanbul’s Beykoz district is using its museum to teach students about marine biodiversity, seafaring traditions and ecosystem protection.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2027-01-02-eb82f08c0d",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/istanbul-high-school-museum-preserves-maritime-heritage-231304",
+     "title": "Istanbul high school museum preserves maritime heritage"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Chain of negligence emerges in deadly bus crash",
+   "title_tr": "Chain of negligence emerges in deadly bus crash",
+   "summary_en": "Allegations of widespread negligence have emerged following a tour bus crash in eastern Türkiye that killed 23 people and injured 26 others, prompting investigations into the circumstances of the accident.",
+   "summary_tr": "Allegations of widespread negligence have emerged following a tour bus crash in eastern Türkiye that killed 23 people and injured 26 others, prompting investigations into the circumstances of the accident.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2027-01-02-5dd9a72c8f",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/chain-of-negligence-emerges-in-deadly-bus-crash-231303",
+     "title": "Chain of negligence emerges in deadly bus crash"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye records a quake every 15 minutes in 2026",
+   "title_tr": "Türkiye records a quake every 15 minutes in 2026",
+   "summary_en": "Türkiye recorded 37,834 earthquakes in 2026, averaging one every 15 minutes, according to data from the Disaster and Emergency Management Presidency (AFAD).",
+   "summary_tr": "Türkiye recorded 37,834 earthquakes in 2026, averaging one every 15 minutes, according to data from the Disaster and Emergency Management Presidency (AFAD).",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2027-01-02-f97c25ce14",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-records-a-quake-every-15-minutes-in-2026-231301",
+     "title": "Türkiye records a quake every 15 minutes in 2026"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Turkish Coast Guard intercepts nearly 10,000 migrants in 2026",
+   "title_tr": "Turkish Coast Guard intercepts nearly 10,000 migrants in 2026",
+   "summary_en": "Turkish Coast Guard teams intercepted 9,929 irregular migrants at sea in 2026, while apprehending 221 suspected migrant smugglers, according to official figures.",
+   "summary_tr": "Turkish Coast Guard teams intercepted 9,929 irregular migrants at sea in 2026, while apprehending 221 suspected migrant smugglers, according to official figures.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2027-01-02-eba2a0b255",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkish-coast-guard-intercepts-nearly-10-000-migrants-in-2026-231298",
+     "title": "Turkish Coast Guard intercepts nearly 10,000 migrants in 2026"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Italy’s Meloni spends New Year holiday in Istanbul",
+   "title_tr": "Italy’s Meloni spends New Year holiday in Istanbul",
+   "summary_en": "Italian Prime Minister Giorgia Meloni visited Istanbul’s Grand Bazaar with her family during the New Year holiday, daily Hürriyet reported.",
+   "summary_tr": "Italian Prime Minister Giorgia Meloni visited Istanbul’s Grand Bazaar with her family during the New Year holiday, daily Hürriyet reported.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2027-01-02-832f833703",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/italys-meloni-spends-new-year-holiday-in-istanbul-231295",
+     "title": "Italy’s Meloni spends New Year holiday in Istanbul"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "Türkiye condemns Israel’s deadly New Year’s Day attacks on Gaza",
+   "title_tr": "Türkiye condemns Israel’s deadly New Year’s Day attacks on Gaza",
+   "summary_en": "Türkiye has condemned Israel’s New Year’s Day attacks on the Gaza Strip, saying they undermine international efforts to implement the Gaza peace plan and deepen instability in the region.",
+   "summary_tr": "Türkiye has condemned Israel’s New Year’s Day attacks on the Gaza Strip, saying they undermine international efforts to implement the Gaza peace plan and deepen instability in the region.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2027-01-02-e07e9e772d",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-condemns-israels-deadly-new-years-day-attacks-on-gaza-231294",
+     "title": "Türkiye condemns Israel’s deadly New Year’s Day attacks on Gaza"
+    }
+   ]
+  },
+  {
+   "section": "turkey",
+   "title_en": "KAAN’s new prototype conducts 2nd maiden flight",
+   "title_tr": "KAAN’s new prototype conducts 2nd maiden flight",
+   "summary_en": "Türkiye’s fifth-generation homegrown fighter jet KAAN successfully completed a new test flight on Dec. 31, 2026, retracting its landing gear and reaching an altitude of 15,000 feet, a top defense official has announced.",
+   "summary_tr": "Türkiye’s fifth-generation homegrown fighter jet KAAN successfully completed a new test flight on Dec. 31, 2026, retracting its landing gear and reaching an altitude of 15,000 feet, a top defense official has announced.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "turkey"
+   ],
+   "id": "2027-01-02-2fc8967113",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/kaans-new-prototype-conducts-2nd-maiden-flight-231283",
+     "title": "KAAN’s new prototype conducts 2nd maiden flight"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Storm Eric brings snow and ice for parts of the UK",
+   "title_tr": "Storm Eric brings snow and ice for parts of the UK",
+   "summary_en": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+   "summary_tr": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2027-01-02-539de7545e",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+     "title": "Storm Eric brings snow and ice for parts of the UK"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Turbulent times for farming and environment - but what's ahead?",
+   "title_tr": "Turbulent times for farming and environment - but what's ahead?",
+   "summary_en": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+   "summary_tr": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2027-01-02-faf7fead77",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+     "title": "Turbulent times for farming and environment - but what's ahead?"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "title_tr": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "summary_en": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+   "summary_tr": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2027-01-02-d4a6eb04fb",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+     "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "title_tr": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "summary_en": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+   "summary_tr": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2027-01-02-c5e4758c59",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+     "title": "Kashmir's locals become lifeline for tourists stranded in snowfall"
+    }
+   ]
+  },
+  {
+   "section": "interesting",
+   "title_en": "Kashmir avalanches kill at least 72 people",
+   "title_tr": "Kashmir avalanches kill at least 72 people",
+   "summary_en": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+   "summary_tr": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+   "hot_take_en": "Discuss. Politely. Or at least creatively.",
+   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
+   "spice": 2,
+   "gif_query": "thinking",
+   "emoji": "📰",
+   "tags": [
+    "interesting"
+   ],
+   "id": "2027-01-02-bf7ff7ca41",
    "sources": [
     {
      "name": "BBC News",
      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-     "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "title_en": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "title_tr": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary_en": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "summary_tr": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "world"
-   ],
-   "id": "2027-01-01-faa5580b3c",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "title_en": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "title_tr": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary_en": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "summary_tr": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "world"
-   ],
-   "id": "2027-01-01-e62f04466b",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "title_en": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "title_tr": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "summary_en": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "summary_tr": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "world"
-   ],
-   "id": "2027-01-01-2c7a5450fe",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-     "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "title_en": "'The toughest year for Cubans' - BBC reports from Havana",
-   "title_tr": "'The toughest year for Cubans' - BBC reports from Havana",
-   "summary_en": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-   "summary_tr": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "world"
-   ],
-   "id": "2027-01-01-6b4ab1c67d",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-     "title": "'The toughest year for Cubans' - BBC reports from Havana"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "title_en": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "title_tr": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "summary_en": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "summary_tr": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "world"
-   ],
-   "id": "2027-01-01-f6459ed293",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "title_en": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "title_tr": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "summary_en": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "summary_tr": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "world"
-   ],
-   "id": "2027-01-01-f108ff85db",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-     "title": "Tornado hits LA as powerful storm upends California New Year celebrations"
-    }
-   ]
-  },
-  {
-   "section": "turkey",
-   "title_en": "Fidan says Türkiye’s support for Palestine will not waver",
-   "title_tr": "Fidan says Türkiye’s support for Palestine will not waver",
-   "summary_en": "Foreign Minister Hakan Fidan on Jan. 1 pledged Türkiye’s continued support for Palestinians following a solidarity rally on Istanbul’s Galata Bridge that drew some 670,000 people, according to organizers.",
-   "summary_tr": "Foreign Minister Hakan Fidan on Jan. 1 pledged Türkiye’s continued support for Palestinians following a solidarity rally on Istanbul’s Galata Bridge that drew some 670,000 people, according to organizers.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "turkey"
-   ],
-   "id": "2027-01-01-b3618babcb",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/fidan-says-turkiyes-support-for-palestine-will-not-waver-231280",
-     "title": "Fidan says Türkiye’s support for Palestine will not waver"
-    }
-   ]
-  },
-  {
-   "section": "turkey",
-   "title_en": "Türkiye enters 2027 with festive celebrations",
-   "title_tr": "Türkiye enters 2027 with festive celebrations",
-   "summary_en": "Türkiye welcomed 2027 with festive celebrations across the country, as thousands gathered in major city squares and streets to ring in the new year.",
-   "summary_tr": "Türkiye welcomed 2027 with festive celebrations across the country, as thousands gathered in major city squares and streets to ring in the new year.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "turkey"
-   ],
-   "id": "2027-01-01-55be65a363",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-enters-2027-with-festive-celebrations-231279",
-     "title": "Türkiye enters 2027 with festive celebrations"
-    }
-   ]
-  },
-  {
-   "section": "turkey",
-   "title_en": "Authorities seize suspected Gustav Klimt painting in anti-smuggling op",
-   "title_tr": "Authorities seize suspected Gustav Klimt painting in anti-smuggling op",
-   "summary_en": "A painting believed to be the work of Austrian artist Gustav Klimt, carrying an estimated value of 60 million euros (roughly $63 million), has been seized by Turkish gendarmerie in an anti-smuggling raid in the northwestern province of Düzce.",
-   "summary_tr": "A painting believed to be the work of Austrian artist Gustav Klimt, carrying an estimated value of 60 million euros (roughly $63 million), has been seized by Turkish gendarmerie in an anti-smuggling raid in the northwestern province of Düzce.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "turkey"
-   ],
-   "id": "2027-01-01-977b263c07",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/authorities-seize-suspected-gustav-klimt-painting-in-anti-smuggling-op-231246",
-     "title": "Authorities seize suspected Gustav Klimt painting in anti-smuggling op"
-    }
-   ]
-  },
-  {
-   "section": "turkey",
-   "title_en": "Türkiye deploys over 310,000 security staff for New Year",
-   "title_tr": "Türkiye deploys over 310,000 security staff for New Year",
-   "summary_en": "Türkiye assigned 310,548 personnel to 18,204 checkpoints nationwide from Dec. 30 to Jan. 1 for safe New Year’s celebrations, Interior Minister Mustafa Çiftçi has announced.",
-   "summary_tr": "Türkiye assigned 310,548 personnel to 18,204 checkpoints nationwide from Dec. 30 to Jan. 1 for safe New Year’s celebrations, Interior Minister Mustafa Çiftçi has announced.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "turkey"
-   ],
-   "id": "2027-01-01-bfa02299fc",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-deploys-over-310-000-security-staff-for-new-year-231245",
-     "title": "Türkiye deploys over 310,000 security staff for New Year"
-    }
-   ]
-  },
-  {
-   "section": "turkey",
-   "title_en": "Turkish teen wins historic world blitz chess silver",
-   "title_tr": "Turkish teen wins historic world blitz chess silver",
-   "summary_en": "Turkish Grandmaster Ediz Gürel, 18, won silver at the 2026 World Rapid and Blitz Chess Championships in Istanbul after losing the blitz final to Norway’s Magnus Carlsen.",
-   "summary_tr": "Turkish Grandmaster Ediz Gürel, 18, won silver at the 2026 World Rapid and Blitz Chess Championships in Istanbul after losing the blitz final to Norway’s Magnus Carlsen.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "turkey"
-   ],
-   "id": "2027-01-01-d55326b587",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkish-teen-wins-historic-world-blitz-chess-silver-231244",
-     "title": "Turkish teen wins historic world blitz chess silver"
-    }
-   ]
-  },
-  {
-   "section": "turkey",
-   "title_en": "Türkiye names ‘reality’ its 2026 word of the year",
-   "title_tr": "Türkiye names ‘reality’ its 2026 word of the year",
-   "summary_en": "Türkiye selected “gerçeklik” (reality) as its word of the year for 2026 in a public poll drawing more than 317,000 ballots.",
-   "summary_tr": "Türkiye selected “gerçeklik” (reality) as its word of the year for 2026 in a public poll drawing more than 317,000 ballots.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "turkey"
-   ],
-   "id": "2027-01-01-ee146523c7",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-names-reality-its-2026-word-of-the-year-231243",
-     "title": "Türkiye names ‘reality’ its 2026 word of the year"
-    }
-   ]
-  },
-  {
-   "section": "turkey",
-   "title_en": "Türkiye condemns Israeli attacks in Syria, urges withdrawal",
-   "title_tr": "Türkiye condemns Israeli attacks in Syria, urges withdrawal",
-   "summary_en": "Türkiye on Dec. 31 condemned Israel’s latest attacks in the southern Syrian provinces of Daraa and Quneitra and renewed its call for Israel to withdraw from occupied Syrian territory.",
-   "summary_tr": "Türkiye on Dec. 31 condemned Israel’s latest attacks in the southern Syrian provinces of Daraa and Quneitra and renewed its call for Israel to withdraw from occupied Syrian territory.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "turkey"
-   ],
-   "id": "2027-01-01-0117a1f4f7",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-condemns-israeli-attacks-in-syria-urges-withdrawal-231270",
-     "title": "Türkiye condemns Israeli attacks in Syria, urges withdrawal"
-    }
-   ]
-  },
-  {
-   "section": "interesting",
-   "title_en": "Watch: Family finds large python hiding behind toilet paper",
-   "title_tr": "Watch: Family finds large python hiding behind toilet paper",
-   "summary_en": "An Australian reptile wrangler captured video of an unusual early morning call involving a python that found its way into a family's bathroom.",
-   "summary_tr": "An Australian reptile wrangler captured video of an unusual early morning call involving a python that found its way into a family's bathroom.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "interesting"
-   ],
-   "id": "2027-01-01-dc46787632",
-   "sources": [
-    {
-     "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/31/australia-sunshine-coast-snake-catchers-python-toilet-paper/2721798736885/",
-     "title": "Watch: Family finds large python hiding behind toilet paper"
-    }
-   ]
-  },
-  {
-   "section": "interesting",
-   "title_en": "Woman wins $100,000 lottery prize from holiday gift exchange",
-   "title_tr": "Woman wins $100,000 lottery prize from holiday gift exchange",
-   "summary_en": "A Vermont woman visiting Massachusetts for the holidays wound up winning $100,000 from a scratch-off lottery ticket she received as a gift.",
-   "summary_tr": "A Vermont woman visiting Massachusetts for the holidays wound up winning $100,000 from a scratch-off lottery ticket she received as a gift.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "interesting"
-   ],
-   "id": "2027-01-01-2cedfa7b40",
-   "sources": [
-    {
-     "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/31/lotto-massachusetts-state-lottery-christmas-gift/1181798734588/",
-     "title": "Woman wins $100,000 lottery prize from holiday gift exchange"
-    }
-   ]
-  },
-  {
-   "section": "interesting",
-   "title_en": "Watch: 'Magic: The Gathering' player collects over 150,000 of the same card",
-   "title_tr": "Watch: 'Magic: The Gathering' player collects over 150,000 of the same card",
-   "summary_en": "A dedicated fan of the card game \"Magic: The Gathering\" earned a Guinness World Record for amassing a collection of 159,156 copies of the same card.",
-   "summary_tr": "A dedicated fan of the card game \"Magic: The Gathering\" earned a Guinness World Record for amassing a collection of 159,156 copies of the same card.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "interesting"
-   ],
-   "id": "2027-01-01-29dcd89526",
-   "sources": [
-    {
-     "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/31/guinness-world-records-magic-the-gathering-single-card/8781798732633/",
-     "title": "Watch: 'Magic: The Gathering' player collects over 150,000 of the same card"
-    }
-   ]
-  },
-  {
-   "section": "interesting",
-   "title_en": "Watch: Wild horses rescued after falling through ice in Wyoming",
-   "title_tr": "Watch: Wild horses rescued after falling through ice in Wyoming",
-   "summary_en": "Volunteers dedicated to preservation of wild horses in Wyoming teamed up to rescue two equines that wandered onto a frozen lake and fell through.",
-   "summary_tr": "Volunteers dedicated to preservation of wild horses in Wyoming teamed up to rescue two equines that wandered onto a frozen lake and fell through.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "interesting"
-   ],
-   "id": "2027-01-01-48211e0c23",
-   "sources": [
-    {
-     "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/31/wyoming-wild-horses-lake-ice-rescue/1531798731895/",
-     "title": "Watch: Wild horses rescued after falling through ice in Wyoming"
-    }
-   ]
-  },
-  {
-   "section": "interesting",
-   "title_en": "Look: Two-story houseboat washes up next to Boston airport runway",
-   "title_tr": "Look: Two-story houseboat washes up next to Boston airport runway",
-   "summary_en": "Boston's Logan International Airport shared a photo of an unusual visitor brought in by this week's nor'easter -- a two-story houseboat.",
-   "summary_tr": "Boston's Logan International Airport shared a photo of an unusual visitor brought in by this week's nor'easter -- a two-story houseboat.",
-   "hot_take_en": "Discuss. Politely. Or at least creatively.",
-   "hot_take_tr": "Tartışın. Kibarca. Ya da en azından yaratıcı bir şekilde.",
-   "spice": 2,
-   "gif_query": "thinking",
-   "emoji": "📰",
-   "tags": [
-    "interesting"
-   ],
-   "id": "2027-01-01-a3af367dc6",
-   "sources": [
-    {
-     "name": "Odd News - UPI.com",
-     "url": "https://www.upi.com/Odd_News/2026/12/31/boston-logan-international-airport-houseboat/8291798729409/",
-     "title": "Look: Two-story houseboat washes up next to Boston airport runway"
+     "title": "Kashmir avalanches kill at least 72 people"
     }
    ]
   }
